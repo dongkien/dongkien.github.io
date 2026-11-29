@@ -8,6 +8,6 @@ Trang: https://dongkien.github.io/quantriso/
 Nội dung gồm tình trạng văn bản cập nhật sau mốc chốt của sách, cập nhật và đính chính, công cụ rà
 dự thảo, thuật ngữ Việt - Anh và tài liệu tham khảo. Trang không đăng toàn văn sách.
 
-Báo sai sót hoặc văn bản đã thay đổi: mở một Issue ở kho này.
+Báo sai sót hoặc văn bản đã thay đổi: mở một Issue ở kho này, ghi rõ "Quản trị số".
 
 © 2026 Bùi Thị Lý và Đỗ Ngọc Kiên.

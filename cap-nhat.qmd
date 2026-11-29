@@ -29,4 +29,4 @@ luật sửa Bộ luật Lao động, luật sửa Luật Bảo hiểm xã hội
 ## Đính chính
 
 *Chưa có đính chính.* Người đọc phát hiện sai sót xin báo cho tác giả qua mục
-[Issues](https://github.com/dongkien/quantriso/issues) của trang này.
+[Issues](https://github.com/dongkien/dongkien.github.io/issues) của trang này.
