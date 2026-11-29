@@ -36,10 +36,10 @@ rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi th�
 thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới
 (NCTH 8.10.2), thiếu lối ra định trước thì sandbox thất bại bất kể kéo dài bao lâu.
 
-Chỉ số đặt trước là điều kiện để có thể tin rằng kết quả đo được do chính quy định thử nghiệm tạo
-ra, điều mà nghiên cứu đánh giá gọi là *giá trị nội tại* (internal validity); tiêu chí công bố trước
-là đòi hỏi của nguyên tắc bình đẳng và tính hợp pháp (Ranchordás, 2021). Với kịch bản thoát, OECD
-(2025a) khuyến cáo rà soát cơ sở pháp lý ngay ở bước thiết kế.
+Chỉ số đặt trước ngăn việc chọn thước đo sau khi đã thấy kết quả, một điều kiện tối thiểu để tin
+vào kết luận đánh giá; tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng và tính hợp pháp
+(Ranchordás, 2021). Với kịch bản thoát, OECD (2025a) khuyến cáo rà soát cơ sở pháp lý ngay ở bước
+thiết kế.
 
 Bản thân các dấu hiệu này không đo được cơ chế có thực chất hay không: một cơ chế đủ cả năm vẫn có
 thể công bố số liệu đúng hạn mà không dùng chúng để sửa quy định. Muốn phân biệt thực chất với hình

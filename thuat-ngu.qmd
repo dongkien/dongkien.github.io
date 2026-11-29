@@ -22,7 +22,7 @@ tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017
 
 **Bốn tầng của tập hợp văn bản**: *four tiers of the legal corpus* (Chương 10)
 
-**Bốn thất bại của cơ chế cũ**: *four failures of the classical regulatory mechanism* (Chương 2)
+**Bốn thất bại của cơ chế cũ**: *four failures of the classical regulatory mechanism* (mục 2.3)
 
 **Cạnh tranh phi giá**: *nonprice competition*
 
@@ -67,8 +67,6 @@ duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mụ
 
 **Công nghệ vì cộng đồng**: *civic tech*
 
-**Công nhận theo thành tích tuân thủ**: *earned recognition*
-
 **Cơ chế đặt chuẩn đa bên**: *multistakeholder standard setting* (cơ chế để nhiều bên cùng soạn chuẩn, thuộc bình diện thiết chế; khác với *social norms*, phương thức chuẩn mực xã hội của Lessig)
 
 **Dịch chuyển dữ liệu**: *data portability*
@@ -87,7 +85,7 @@ duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mụ
 
 **Đa nhiệm vụ**: *multitask* (mô hình trong đó thưởng mạnh cho phần việc đo được sẽ kéo sự chú ý khỏi phần không đo được; Holmstrom và Milgrom, 1991; mục 12.3)
 
-**Điểm nghẽn**: *bottleneck* (Chương 12)
+**Điểm nghẽn**: *bottleneck* (mục 12.3)
 
 **Điều tiết bằng thuật toán**: *algorithmic regulation*
 
@@ -110,7 +108,7 @@ cơ quan theo đuổi nhiều sứ mệnh; Dewatripont và cộng sự, 1999; m�
 
 **Đơn kết nối**: *single-homing*
 
-**Gánh tải quá sớm**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt năng lực hiện có của nó; Pritchett và cộng sự, 2013; mục 12.4)
+**Gánh việc khi chưa đủ sức**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt năng lực hiện có của nó; Pritchett và cộng sự, 2013; mục 12.4)
 
 **Hạ tầng số công**: *digital public infrastructure (DPI)*
 
@@ -172,7 +170,7 @@ tăng theo số người dùng, ở cùng phía hay ở phía bên kia của n�
 
 **Mục đích / phương tiện**: *ends / means*
 
-**Năm trụ thiết kế**: *five design pillars* (Chương 11)
+**Năm trụ thiết kế**: *five design pillars* (mục 11.3)
 
 **Năng lực kiến trúc**: *architectural capability*
 
@@ -183,7 +181,7 @@ khi cả hai, chấp nhận các thủ tục, phương tiện điều tiết đ�
 tới mục tiêu chúng phục vụ; Braithwaite và cộng sự, 2007; Dẫn nhập mục 4)
 
 **Ngoại ứng**: *externality* (chi phí hay lợi ích mà một hoạt động sản xuất, tiêu dùng hay giao
-dịch gây ra cho người ngoài cuộc và không được phản ánh trong giá; mục 1.4, 3.3, 4.2, 4.3)
+dịch gây ra cho người ngoài cuộc và không được phản ánh trong giá; mục 1.4, 3.3, 4.3)
 
 **Người gác cổng**: *gatekeeper*
 
@@ -258,6 +256,9 @@ thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Cal
 
 **Tài sản mã hóa**: *crypto-assets*
 
+**Tầng nền**: *rails* (lớp hạ tầng dùng chung, như giao diện thanh toán hợp nhất UPI, mà các ứng
+dụng xây lên trên; NCTH 7.5.4, mục 7.6)
+
 **Thái độ thiết kế**: *design attitude*
 
 **Thâu tóm triệt tiêu**: *killer acquisition*
@@ -310,6 +311,8 @@ yếu để làm đẹp hồ sơ và giảm trách nhiệm pháp lý, còn cơ q
 xem mục 9.3; khác với *comply or explain*, tức tuân thủ hoặc giải trình, trong quản trị công ty)
 
 **Tự điều tiết**: *self-regulation*
+
+**Tự khai báo**: *self-reporting* (Chương 11; Kaplow và Shavell, 1994)
 
 **Tự ưu đãi**: *self-preferencing*
 
