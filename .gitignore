@@ -1,0 +1,5 @@
+/.quarto/
+shot_*.png
+*_files/
+
+**/*.quarto_ipynb

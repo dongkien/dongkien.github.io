@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Công cụ rà dự thảo – Quản trị số</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ca88c1ef08ab62f081f459136bd5e805.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Quản trị số</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Giới thiệu</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./van-ban.html"> 
+<span class="menu-text">Tình trạng văn bản</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cap-nhat.html"> 
+<span class="menu-text">Cập nhật và đính chính</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./cong-cu.html" aria-current="page"> 
+<span class="menu-text">Công cụ rà dự thảo</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./thuat-ngu.html"> 
+<span class="menu-text">Thuật ngữ</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./tai-lieu.html"> 
+<span class="menu-text">Tài liệu tham khảo</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Trong trang</h2>
+   
+  <ul>
+  <li><a href="#danh-mục-câu-hỏi-rút-gọn-in-ra-được" id="toc-danh-mục-câu-hỏi-rút-gọn-in-ra-được" class="nav-link active" data-scroll-target="#danh-mục-câu-hỏi-rút-gọn-in-ra-được">Danh mục câu hỏi rút gọn (in ra được)</a></li>
+  <li><a href="#năm-dấu-hiệu-kiểm-tra-từ-bên-ngoài" id="toc-năm-dấu-hiệu-kiểm-tra-từ-bên-ngoài" class="nav-link" data-scroll-target="#năm-dấu-hiệu-kiểm-tra-từ-bên-ngoài">Năm dấu hiệu kiểm tra từ bên ngoài</a></li>
+  <li><a href="#phép-tách-bốn-trạng-thái-mục-12.2" id="toc-phép-tách-bốn-trạng-thái-mục-12.2" class="nav-link" data-scroll-target="#phép-tách-bốn-trạng-thái-mục-12.2">Phép tách bốn trạng thái (mục 12.2)</a></li>
+  <li><a href="#các-cơ-chế-sinh-cấu-trúc-quản-trị-hình-thức-bảng-12.1" id="toc-các-cơ-chế-sinh-cấu-trúc-quản-trị-hình-thức-bảng-12.1" class="nav-link" data-scroll-target="#các-cơ-chế-sinh-cấu-trúc-quản-trị-hình-thức-bảng-12.1">Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)</a></li>
+  <li><a href="#năm-nguyên-tắc-của-lộ-trình-và-dấu-hiệu-phải-dừng-bảng-12.2" id="toc-năm-nguyên-tắc-của-lộ-trình-và-dấu-hiệu-phải-dừng-bảng-12.2" class="nav-link" data-scroll-target="#năm-nguyên-tắc-của-lộ-trình-và-dấu-hiệu-phải-dừng-bảng-12.2">Năm nguyên tắc của lộ trình và dấu hiệu phải dừng (Bảng 12.2)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Công cụ rà dự thảo</h1>
+<p class="subtitle lead">Trích nguyên văn từ mục 8.11, 12.2 và 12.4 của sách</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Ba công cụ dưới đây dùng được khi soạn, thẩm định hay góp ý một văn bản về không gian số. Câu chữ giữ nguyên như trong sách; số mục và số bảng trỏ về bản in.</p>
+<section id="danh-mục-câu-hỏi-rút-gọn-in-ra-được" class="level2">
+<h2 class="anchored" data-anchor-id="danh-mục-câu-hỏi-rút-gọn-in-ra-được">Danh mục câu hỏi rút gọn (in ra được)</h2>
+<p>Trước một cơ chế mới trong dự thảo (sandbox, danh mục, nghĩa vụ báo cáo, đánh giá tác động…):</p>
+<ol type="1">
+<li>Điều kiện tham gia có được công bố <em>trước</em>, đủ cụ thể để doanh nghiệp tự biết mình có đủ điều kiện hay không?</li>
+<li>Kết quả áp dụng có được công bố định kỳ không?</li>
+<li>Chỉ số đánh giá thành công có được đặt ra từ đầu, trước khi biết kết quả?</li>
+<li>Khi kết thúc, có báo cáo đánh giá công khai nêu cả những gì không đạt?</li>
+<li>Có kịch bản thoát và cơ sở pháp lý rõ cho kịch bản ấy?</li>
+<li>Ai kiểm chứng thông tin mà bên bị điều tiết tự khai báo?</li>
+<li>Khi văn bản này va chạm với văn bản khác, ai điều phối?</li>
+<li>Cơ quan thực thi sẽ được đo bằng đầu ra hình thức (số văn bản, số hồ sơ) hay bằng kết quả đã kiểm chứng?</li>
+</ol>
+<p>Câu 1-5 là năm dấu hiệu ở mục 8.11; câu 6-8 là ba câu hỏi ở Lời nói đầu của sách.</p>
+</section>
+<section id="năm-dấu-hiệu-kiểm-tra-từ-bên-ngoài" class="level2">
+<h2 class="anchored" data-anchor-id="năm-dấu-hiệu-kiểm-tra-từ-bên-ngoài">Năm dấu hiệu kiểm tra từ bên ngoài</h2>
+<p>Trước khi hỏi một cơ chế làm thật hay làm cho có, cần biết thông tin công khai có đủ để đánh giá hay không. Năm dấu hiệu dưới đây là năm <em>chỉ báo khả năng kiểm tra từ bên ngoài</em>, kiểm chứng được chỉ bằng thông tin công khai.</p>
+<p><em>Dấu hiệu một</em>, điều kiện tham gia được công bố <em>trước</em>, đủ cụ thể để doanh nghiệp tự biết mình có đủ điều kiện hay không. <em>Dấu hiệu hai</em>, kết quả áp dụng được công bố định kỳ; với sandbox, đó là số hồ sơ nộp và số được chấp thuận. <em>Dấu hiệu ba</em>, chỉ số đánh giá thành công của đợt thử nghiệm được đặt ra từ đầu, trước khi biết kết quả. <em>Dấu hiệu bốn</em>, có báo cáo đánh giá công khai khi đợt thử nghiệm kết thúc, nêu cả những gì không đạt. <em>Dấu hiệu năm</em>, có kịch bản thoát và cơ sở pháp lý rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi thời hạn hết: chuyển thành khung chính thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới (NCTH 8.10.2), thiếu lối ra định trước thì sandbox thất bại bất kể kéo dài bao lâu.</p>
+<p>Chỉ số đặt trước là điều kiện để kết quả của một quy định thử nghiệm có <em>tính giá trị nội tại</em> (internal validity), còn tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng và tính hợp pháp (Ranchordás, 2021). Riêng với kịch bản thoát, OECD (2025a) khuyến cáo rà soát cơ sở pháp lý cho xong ngay ở bước thiết kế.</p>
+<p>Bản thân các dấu hiệu này không đo được cơ chế có thực chất hay không. Một cơ chế đủ cả năm vẫn có thể chỉ làm cho có, chẳng hạn công bố số liệu đúng hạn mà không dùng chúng để sửa quy định. Muốn phân biệt thực chất với hình thức thì cần thêm một bước đánh giá kết quả độc lập: đối chiếu số liệu công bố với dữ liệu gốc, xem bài học của đợt thử có dẫn tới thay đổi quy định và người dùng có được bảo vệ hay không.</p>
+</section>
+<section id="phép-tách-bốn-trạng-thái-mục-12.2" class="level2">
+<h2 class="anchored" data-anchor-id="phép-tách-bốn-trạng-thái-mục-12.2">Phép tách bốn trạng thái (mục 12.2)</h2>
+<p>Khi xem xét một cơ chế qua dữ liệu công khai, hai dạng ấy dễ lẫn với hai trạng thái khác, nên cần phân biệt bốn trạng thái: <em>thiết kế thiếu</em>, khi văn bản chưa có mắt xích cần thiết; <em>chưa đủ thông tin</em>, khi cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá; <em>thực hiện không đạt</em> (dạng thứ nhất); <em>thực hiện đủ mà công cụ không hiệu quả</em> (dạng thứ hai). Phép tách này giúp tránh hai kết luận vội: không tìm thấy kết quả công khai mới chỉ cho thấy giới hạn về minh bạch, chưa chứng minh hành vi không đổi; một chỉ số xấu đi cũng chưa chứng minh thực thi kém nếu rủi ro nền đang tăng.</p>
+</section>
+<section id="các-cơ-chế-sinh-cấu-trúc-quản-trị-hình-thức-bảng-12.1" class="level2">
+<h2 class="anchored" data-anchor-id="các-cơ-chế-sinh-cấu-trúc-quản-trị-hình-thức-bảng-12.1">Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)</h2>
+<p>Bảng 12.1 tập hợp các dạng hình thức mà những chương trước đã phân tích, mỗi dạng do một cơ chế riêng sinh ra và cần một hướng chữa riêng. Cơ chế ở dòng cuối không sinh ra dạng hình thức riêng; theo giả thuyết ở mục 12.3, nó giữ cho các dạng kia tồn tại.</p>
+<table class="caption-top table">
+<caption>Bảng 12.1. Các cơ chế sinh cấu trúc quản trị hình thức. Nguồn: tác giả tổng hợp từ các chương.</caption>
+<colgroup>
+<col style="width: 21%">
+<col style="width: 40%">
+<col style="width: 11%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cơ chế</th>
+<th>Hình thức hiện ra ở đâu</th>
+<th>Mục</th>
+<th>Hướng chữa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thiếu kênh phát hiện</td>
+<td>Cho vay ngang hàng trước Nghị định 94/2025: có quy tắc, không có nghĩa vụ báo cáo dư nợ hay cơ quan được giao theo dõi</td>
+<td>2.1, NCTH 2.5.1</td>
+<td>Nghĩa vụ báo cáo, cơ quan theo dõi</td>
+</tr>
+<tr class="even">
+<td>Thủ tục bảo vệ quyền thành mẫu</td>
+<td>Lý do gỡ nội dung trong cơ sở dữ liệu DSA điền gần như bằng một câu mẫu</td>
+<td>NCTH 3.5.3</td>
+<td>Người ngoài được hỏi và được trả lời</td>
+</tr>
+<tr class="odd">
+<td>Đồng ý thay cho quyền</td>
+<td>Chuyển giao dữ liệu cá nhân, kể cả có thu phí, không bị coi là mua bán khi luật cho phép; cửa rộng nhất là sự đồng ý</td>
+<td>4.1, 4.3</td>
+<td>Giới hạn mục đích, đánh giá tác động, đại diện cho nhóm</td>
+</tr>
+<tr class="even">
+<td>Chữ ký thay giám sát</td>
+<td>Phê duyệt “độc lập” đưa hệ thống tín dụng ra khỏi Danh mục rủi ro cao mà văn bản không nói ai kiểm tra tính độc lập</td>
+<td>5.1, NCTH 5.5.1, 5.5.4</td>
+<td>Tiêu chí đo được cho giám sát của con người; trách nhiệm theo khả năng kiểm soát rủi ro</td>
+</tr>
+<tr class="odd">
+<td>Chi phí chứng minh nằm trong từng vụ</td>
+<td>Vụ Grab và Uber dừng ở câu hỏi có phải mua lại không, vụ Meta ở câu hỏi còn độc quyền không</td>
+<td>6.1, NCTH 6.5.4</td>
+<td>Chuyển chi phí chứng minh sang khâu thông báo, tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6)</td>
+</tr>
+<tr class="even">
+<td>Kiến trúc đi trước luật</td>
+<td>Aadhaar: luật đến sau kiến trúc; đếm lần xác thực, không đếm người bị bỏ lại</td>
+<td>NCTH 7.5.1</td>
+<td>Đặt yêu cầu cho kiến trúc từ bản vẽ</td>
+</tr>
+<tr class="odd">
+<td>Thử nghiệm không công bố kết quả</td>
+<td>Sandbox ngân hàng công bố số hồ sơ, chưa phải công bố đánh giá kết quả</td>
+<td>8.1, NCTH 8.10.1</td>
+<td>Tiêu chí vào, ra và công bố kết quả</td>
+</tr>
+<tr class="even">
+<td>Quyền gỡ không kèm nghĩa vụ khôi phục</td>
+<td>Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm</td>
+<td>NCTH 9.5.3</td>
+<td>Nghĩa vụ hai chiều, khiếu nại có thời hạn</td>
+</tr>
+<tr class="odd">
+<td>Khoảng giữa các luật</td>
+<td>Hai phép phân loại rủi ro (từ 1/7/2027 là ba) cho cùng một hệ thống AI; văn bản gộp hồ sơ, chưa nối kết quả</td>
+<td>10.3, NCTH 10.4.4</td>
+<td>Tầng điều phối kỹ thuật thường trực, trung lập</td>
+</tr>
+<tr class="even">
+<td>Tự khai báo thay kiểm chứng</td>
+<td>Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ, tự báo cáo sự cố</td>
+<td>11.1, 11.7</td>
+<td>Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng</td>
+</tr>
+<tr class="odd">
+<td>Thước đo đếm đầu ra</td>
+<td>Chỉ số cải cách hành chính chấm kế hoạch văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến</td>
+<td>12.2, 12.3</td>
+<td>Đo kết quả đã kiểm chứng</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="năm-nguyên-tắc-của-lộ-trình-và-dấu-hiệu-phải-dừng-bảng-12.2" class="level2">
+<h2 class="anchored" data-anchor-id="năm-nguyên-tắc-của-lộ-trình-và-dấu-hiệu-phải-dừng-bảng-12.2">Năm nguyên tắc của lộ trình và dấu hiệu phải dừng (Bảng 12.2)</h2>
+<table class="caption-top table">
+<caption>Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4 và các văn bản dẫn trong bảng. Điều khoản căn cứ của từng hàng ghi ở chú thích mục 12.4; hàng ba còn dựa vào Điều 13 khoản 4 Nghị định 142/2026.</caption>
+<colgroup>
+<col style="width: 17%">
+<col style="width: 29%">
+<col style="width: 29%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nguyên tắc</th>
+<th>Chủ thể và căn cứ hiện có</th>
+<th>Phần cần sửa văn bản và nguồn lực tối thiểu</th>
+<th>Dấu hiệu phải dừng hoặc điều chỉnh</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Một. Năng lực thực thi trong lập pháp</td>
+<td>Cơ quan chủ trì soạn thảo; hồ sơ đánh giá tác động chính sách</td>
+<td>Mục bắt buộc về cách kiểm chứng nghĩa vụ mới; nhân lực phân tích dữ liệu</td>
+<td>Nghĩa vụ mới ban hành mà không có kế hoạch kiểm chứng</td>
+</tr>
+<tr class="even">
+<td>Hai. Hai trụ yếu nhất và đơn vị kiểm toán dùng chung</td>
+<td>Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134</td>
+<td>Văn bản lập thiết chế kiểm toán dùng chung, quy chế tài trợ và xung đột lợi ích; nhóm nhỏ chuyên gia</td>
+<td>Thiết chế sống bằng phí theo từng vụ hoặc ghế bên yếu thế bỏ trống</td>
+</tr>
+<tr class="odd">
+<td>Ba. Trình tự ở tầng thực thi</td>
+<td>Thủ tướng (Danh mục); Bộ Khoa học và Công nghệ (Nghị định 142/2026)</td>
+<td>Không cần sửa luật: điều chỉnh Danh mục hệ thống phải chứng nhận và hướng dẫn đánh giá; đủ tổ chức đánh giá</td>
+<td>Danh mục mở nhanh hơn năng lực đánh giá hoặc giữ hẹp khi sự cố ngoài danh mục tăng</td>
+</tr>
+<tr class="even">
+<td>Bốn. Điều phối thường trực</td>
+<td>Chính phủ, Thủ tướng (Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025</td>
+<td>Quy chế phối hợp liên bộ ở cấp kỹ thuật, có quyền ra hướng dẫn chung; ban thư ký nhỏ, độc lập với đơn vị vận hành hệ thống dữ liệu</td>
+<td>Họp mà không ra hướng dẫn hoặc thành thêm một tầng xin ý kiến</td>
+</tr>
+<tr class="odd">
+<td>Năm. Đổi thước đo đánh giá cơ quan</td>
+<td>Bộ Nội vụ (Quyết định 1187/QĐ-BNV); Bộ Công an với các đơn vị của mình; Thủ tướng (Công điện 36, Quyết định 1205)</td>
+<td>Không cần sửa luật: vài chỉ báo kết quả trung gian, trọng số vừa phải, một phần đánh giá bằng phán đoán</td>
+<td>Điểm chỉ báo mới tăng nhanh mà vi phạm sâu trong hệ thống vẫn không bị phát hiện</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/dongkien\.github\.io\/quantriso\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Bùi Thị Lý và Đỗ Ngọc Kiên · Trang đồng hành của sách <em>Quản trị số</em> (Nhà xuất bản Kinh tế - Tài chính)</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

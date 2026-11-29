@@ -1,0 +1,96 @@
+---
+title: "Công cụ rà dự thảo"
+subtitle: "Trích nguyên văn từ mục 8.11, 12.2 và 12.4 của sách"
+---
+
+Ba công cụ dưới đây dùng được khi soạn, thẩm định hay góp ý một văn bản về không gian số. Câu chữ
+giữ nguyên như trong sách; số mục và số bảng trỏ về bản in.
+
+## Danh mục câu hỏi rút gọn (in ra được)
+
+Trước một cơ chế mới trong dự thảo (sandbox, danh mục, nghĩa vụ báo cáo, đánh giá tác động...):
+
+1. Điều kiện tham gia có được công bố *trước*, đủ cụ thể để doanh nghiệp tự biết mình có đủ điều kiện hay không?
+2. Kết quả áp dụng có được công bố định kỳ không?
+3. Chỉ số đánh giá thành công có được đặt ra từ đầu, trước khi biết kết quả?
+4. Khi kết thúc, có báo cáo đánh giá công khai nêu cả những gì không đạt?
+5. Có kịch bản thoát và cơ sở pháp lý rõ cho kịch bản ấy?
+6. Ai kiểm chứng thông tin mà bên bị điều tiết tự khai báo?
+7. Khi văn bản này va chạm với văn bản khác, ai điều phối?
+8. Cơ quan thực thi sẽ được đo bằng đầu ra hình thức (số văn bản, số hồ sơ) hay bằng kết quả đã kiểm chứng?
+
+Câu 1-5 là năm dấu hiệu ở mục 8.11; câu 6-8 là ba câu hỏi ở Lời nói đầu của sách.
+
+## Năm dấu hiệu kiểm tra từ bên ngoài
+
+Trước khi hỏi một cơ chế làm thật hay làm cho có, cần biết thông tin công khai có đủ để đánh giá
+hay không. Năm dấu hiệu dưới đây là năm *chỉ báo khả năng kiểm tra từ bên ngoài*, kiểm chứng được
+chỉ bằng thông tin công khai.
+
+*Dấu hiệu một*, điều kiện tham gia được công bố *trước*, đủ cụ thể để doanh nghiệp tự biết mình có
+đủ điều kiện hay không. *Dấu hiệu hai*, kết quả áp dụng được công bố định kỳ; với sandbox, đó là
+số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ số đánh giá thành công của đợt thử nghiệm
+được đặt ra từ đầu, trước khi biết kết quả. *Dấu hiệu bốn*, có báo cáo đánh giá công khai khi đợt
+thử nghiệm kết thúc, nêu cả những gì không đạt. *Dấu hiệu năm*, có kịch bản thoát và cơ sở pháp lý
+rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi thời hạn hết: chuyển thành khung chính
+thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới
+(NCTH 8.10.2), thiếu lối ra định trước thì sandbox thất bại bất kể kéo dài bao lâu.
+
+Chỉ số đặt trước là điều kiện để kết quả của một quy định thử nghiệm có *tính giá trị nội tại*
+(internal validity), còn tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng và tính hợp
+pháp (Ranchordás, 2021). Riêng với kịch bản thoát, OECD (2025a) khuyến cáo rà soát cơ sở pháp lý
+cho xong ngay ở bước thiết kế.
+
+Bản thân các dấu hiệu này không đo được cơ chế có thực chất hay không. Một cơ chế đủ cả năm vẫn có
+thể chỉ làm cho có, chẳng hạn công bố số liệu đúng hạn mà không dùng chúng để sửa quy định. Muốn
+phân biệt thực chất với hình thức thì cần thêm một bước đánh giá kết quả độc lập: đối chiếu số
+liệu công bố với dữ liệu gốc, xem bài học của đợt thử có dẫn tới thay đổi quy định và người dùng
+có được bảo vệ hay không.
+
+## Phép tách bốn trạng thái (mục 12.2)
+
+Khi xem xét một cơ chế qua dữ liệu công khai, hai dạng ấy dễ lẫn với hai trạng thái khác, nên cần
+phân biệt bốn trạng thái: *thiết kế thiếu*, khi văn bản chưa có mắt xích cần thiết; *chưa đủ thông
+tin*, khi cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá; *thực hiện
+không đạt* (dạng thứ nhất); *thực hiện đủ mà công cụ không hiệu quả* (dạng thứ hai). Phép tách này
+giúp tránh hai kết luận vội: không tìm thấy kết quả công khai mới chỉ cho thấy giới hạn về minh
+bạch, chưa chứng minh hành vi không đổi; một chỉ số xấu đi cũng chưa chứng minh thực thi kém nếu
+rủi ro nền đang tăng.
+
+
+## Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)
+
+Bảng 12.1 tập hợp các dạng hình thức mà những chương trước đã phân tích, mỗi dạng do một cơ chế
+riêng sinh ra và cần một hướng chữa riêng. Cơ chế ở dòng cuối không sinh ra dạng hình thức riêng;
+theo giả thuyết ở mục 12.3, nó giữ cho các dạng kia tồn tại.
+
+| Cơ chế | Hình thức hiện ra ở đâu | Mục | Hướng chữa |
+|----------------------|------------------------------------------|------------|----------------------------|
+| Thiếu kênh phát hiện | Cho vay ngang hàng trước Nghị định 94/2025: có quy tắc, không có nghĩa vụ báo cáo dư nợ hay cơ quan được giao theo dõi | 2.1, NCTH 2.5.1 | Nghĩa vụ báo cáo, cơ quan theo dõi |
+| Thủ tục bảo vệ quyền thành mẫu | Lý do gỡ nội dung trong cơ sở dữ liệu DSA điền gần như bằng một câu mẫu | NCTH 3.5.3 | Người ngoài được hỏi và được trả lời |
+| Đồng ý thay cho quyền | Chuyển giao dữ liệu cá nhân, kể cả có thu phí, không bị coi là mua bán khi luật cho phép; cửa rộng nhất là sự đồng ý | 4.1, 4.3 | Giới hạn mục đích, đánh giá tác động, đại diện cho nhóm |
+| Chữ ký thay giám sát | Phê duyệt "độc lập" đưa hệ thống tín dụng ra khỏi Danh mục rủi ro cao mà văn bản không nói ai kiểm tra tính độc lập | 5.1, NCTH 5.5.1, 5.5.4 | Tiêu chí đo được cho giám sát của con người; trách nhiệm theo khả năng kiểm soát rủi ro |
+| Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi có phải mua lại không, vụ Meta ở câu hỏi còn độc quyền không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu thông báo, tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
+| Kiến trúc đi trước luật | Aadhaar: luật đến sau kiến trúc; đếm lần xác thực, không đếm người bị bỏ lại | NCTH 7.5.1 | Đặt yêu cầu cho kiến trúc từ bản vẽ |
+| Thử nghiệm không công bố kết quả | Sandbox ngân hàng công bố số hồ sơ, chưa phải công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
+| Quyền gỡ không kèm nghĩa vụ khôi phục | Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm | NCTH 9.5.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
+| Khoảng giữa các luật | Hai phép phân loại rủi ro (từ 1/7/2027 là ba) cho cùng một hệ thống AI; văn bản gộp hồ sơ, chưa nối kết quả | 10.3, NCTH 10.4.4 | Tầng điều phối kỹ thuật thường trực, trung lập |
+| Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ, tự báo cáo sự cố | 11.1, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng |
+| Thước đo đếm đầu ra | Chỉ số cải cách hành chính chấm kế hoạch văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến | 12.2, 12.3 | Đo kết quả đã kiểm chứng |
+
+: Bảng 12.1. Các cơ chế sinh cấu trúc quản trị hình thức. Nguồn: tác giả tổng hợp từ các chương.
+
+## Năm nguyên tắc của lộ trình và dấu hiệu phải dừng (Bảng 12.2)
+
+| Nguyên tắc | Chủ thể và căn cứ hiện có | Phần cần sửa văn bản và nguồn lực tối thiểu | Dấu hiệu phải dừng hoặc điều chỉnh |
+|--------------|------------------------|------------------------|--------------------|
+| Một. Năng lực thực thi trong lập pháp | Cơ quan chủ trì soạn thảo; hồ sơ đánh giá tác động chính sách | Mục bắt buộc về cách kiểm chứng nghĩa vụ mới; nhân lực phân tích dữ liệu | Nghĩa vụ mới ban hành mà không có kế hoạch kiểm chứng |
+| Hai. Hai trụ yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Văn bản lập thiết chế kiểm toán dùng chung, quy chế tài trợ và xung đột lợi ích; nhóm nhỏ chuyên gia | Thiết chế sống bằng phí theo từng vụ hoặc ghế bên yếu thế bỏ trống |
+| Ba. Trình tự ở tầng thực thi | Thủ tướng (Danh mục); Bộ Khoa học và Công nghệ (Nghị định 142/2026) | Không cần sửa luật: điều chỉnh Danh mục hệ thống phải chứng nhận và hướng dẫn đánh giá; đủ tổ chức đánh giá | Danh mục mở nhanh hơn năng lực đánh giá hoặc giữ hẹp khi sự cố ngoài danh mục tăng |
+| Bốn. Điều phối thường trực | Chính phủ, Thủ tướng (Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025 | Quy chế phối hợp liên bộ ở cấp kỹ thuật, có quyền ra hướng dẫn chung; ban thư ký nhỏ, độc lập với đơn vị vận hành hệ thống dữ liệu | Họp mà không ra hướng dẫn hoặc thành thêm một tầng xin ý kiến |
+| Năm. Đổi thước đo đánh giá cơ quan | Bộ Nội vụ (Quyết định 1187/QĐ-BNV); Bộ Công an với các đơn vị của mình; Thủ tướng (Công điện 36, Quyết định 1205) | Không cần sửa luật: vài chỉ báo kết quả trung gian, trọng số vừa phải, một phần đánh giá bằng phán đoán | Điểm chỉ báo mới tăng nhanh mà vi phạm sâu trong hệ thống vẫn không bị phát hiện |
+
+: Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là
+giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4
+và các văn bản dẫn trong bảng. Điều khoản căn cứ của từng hàng ghi ở chú thích mục 12.4; hàng ba còn
+dựa vào Điều 13 khoản 4 Nghị định 142/2026.

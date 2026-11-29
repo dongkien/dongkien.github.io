@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Tài liệu tham khảo – Quản trị số</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ca88c1ef08ab62f081f459136bd5e805.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Quản trị số</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Giới thiệu</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./van-ban.html"> 
+<span class="menu-text">Tình trạng văn bản</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cap-nhat.html"> 
+<span class="menu-text">Cập nhật và đính chính</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cong-cu.html"> 
+<span class="menu-text">Công cụ rà dự thảo</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./thuat-ngu.html"> 
+<span class="menu-text">Thuật ngữ</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./tai-lieu.html" aria-current="page"> 
+<span class="menu-text">Tài liệu tham khảo</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Trong trang</h2>
+   
+  <ul>
+  <li><a href="#a.-sách-và-bài-báo-học-thuật" id="toc-a.-sách-và-bài-báo-học-thuật" class="nav-link active" data-scroll-target="#a.-sách-và-bài-báo-học-thuật">A. Sách và bài báo học thuật</a></li>
+  <li><a href="#b.-báo-cáo-và-khung-chính-sách-của-tổ-chức" id="toc-b.-báo-cáo-và-khung-chính-sách-của-tổ-chức" class="nav-link" data-scroll-target="#b.-báo-cáo-và-khung-chính-sách-của-tổ-chức">B. Báo cáo và khung chính sách của tổ chức</a></li>
+  <li><a href="#c.-văn-bản-pháp-luật-quốc-tế" id="toc-c.-văn-bản-pháp-luật-quốc-tế" class="nav-link" data-scroll-target="#c.-văn-bản-pháp-luật-quốc-tế">C. Văn bản pháp luật quốc tế</a></li>
+  <li><a href="#d.-văn-bản-pháp-luật-và-chính-sách-việt-nam" id="toc-d.-văn-bản-pháp-luật-và-chính-sách-việt-nam" class="nav-link" data-scroll-target="#d.-văn-bản-pháp-luật-và-chính-sách-việt-nam">D. Văn bản pháp luật và chính sách Việt Nam</a></li>
+  <li><a href="#e.-báo-chí" id="toc-e.-báo-chí" class="nav-link" data-scroll-target="#e.-báo-chí">E. Báo chí</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Tài liệu tham khảo</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Ghi chú: Danh mục được trình bày theo APA ấn bản 7 (APA 7th). Tựa sách và tựa bài viết dùng lối viết câu (chỉ viết hoa chữ đầu, chữ đầu sau dấu hai chấm và danh từ riêng); tên tạp chí viết hoa kiểu tựa đề và in nghiêng cùng số tập, số kỳ để trong ngoặc không in nghiêng. Trích dẫn trong văn bản theo lối tác giả - năm, ví dụ (Lessig, 2006); từ ba tác giả trở lên dùng “và cộng sự” ngay từ lần dẫn đầu. Theo quy ước trình bày của sách, khoảng số trang dùng dấu nối “-”. Danh mục chia năm nhóm: (A) sách và bài báo học thuật; (B) báo cáo và khung chính sách của tổ chức; (C) văn bản pháp luật quốc tế; (D) văn bản pháp luật và chính sách Việt Nam; (E) báo chí. Văn bản pháp luật (nhóm C, D) trình bày theo thông lệ pháp lý vì APA 7 dẫn chiếu chuẩn trích dẫn pháp luật riêng.</em></p>
+<section id="a.-sách-và-bài-báo-học-thuật" class="level2">
+<h2 class="anchored" data-anchor-id="a.-sách-và-bài-báo-học-thuật">A. Sách và bài báo học thuật</h2>
+<p>Acemoglu, D., &amp; Johnson, S. (2023). <em>Power and progress: Our thousand-year struggle over technology and prosperity</em>. PublicAffairs.</p>
+<p>Acemoglu, D., Makhdoumi, A., Malekian, A., &amp; Ozdaglar, A. (2022). Too much data: Prices and inefficiencies in data markets. <em>American Economic Journal: Microeconomics, 14</em>(4), 218-256. <a href="https://doi.org/10.1257/mic.20200200" class="uri">https://doi.org/10.1257/mic.20200200</a></p>
+<p>Acquisti, A., Taylor, C., &amp; Wagman, L. (2016). The economics of privacy. <em>Journal of Economic Literature, 54</em>(2), 442-492. <a href="https://doi.org/10.1257/jel.54.2.442" class="uri">https://doi.org/10.1257/jel.54.2.442</a></p>
+<p>Agarwal, N., Moehring, A., Rajpurkar, P., &amp; Salz, T. (2023). <em>Combining human expertise with artificial intelligence: Experimental evidence from radiology</em> (NBER Working Paper No.&nbsp;31422). National Bureau of Economic Research. <a href="https://doi.org/10.3386/w31422" class="uri">https://doi.org/10.3386/w31422</a></p>
+<p>Almada, M., &amp; Petit, N. (2025). The EU AI Act: Between the rock of product safety and the hard place of fundamental rights. <em>Common Market Law Review, 62</em>(1), 85-120. <a href="https://doi.org/10.54648/cola2025004" class="uri">https://doi.org/10.54648/cola2025004</a></p>
+<p>Anderson, J. H. (2013). <em>Sunshine works: Comment on “The adverse effects of sunshine: A field experiment on legislative transparency in an authoritarian assembly”</em> (Policy Research Working Paper No.&nbsp;6602). World Bank. <a href="https://doi.org/10.1596/1813-9450-6602" class="uri">https://doi.org/10.1596/1813-9450-6602</a></p>
+<p>Andrews, M., Pritchett, L., &amp; Woolcock, M. (2017). <em>Building state capability: Evidence, analysis, action</em>. Oxford University Press. <a href="https://doi.org/10.1093/acprof:oso/9780198747482.001.0001" class="uri">https://doi.org/10.1093/acprof:oso/9780198747482.001.0001</a></p>
+<p>Angelova, V., Dobbie, W., &amp; Yang, C. S. (2026). Algorithmic recommendations and human discretion. <em>The Review of Economic Studies, 93</em>(4), 2250-2283. <a href="https://doi.org/10.1093/restud/rdaf084" class="uri">https://doi.org/10.1093/restud/rdaf084</a></p>
+<p>Ansell, C., &amp; Gash, A. (2008). Collaborative governance in theory and practice. <em>Journal of Public Administration Research and Theory, 18</em>(4), 543-571. <a href="https://doi.org/10.1093/jopart/mum032" class="uri">https://doi.org/10.1093/jopart/mum032</a></p>
+<p>Armstrong, M. (2006). Competition in two-sided markets. <em>The RAND Journal of Economics, 37</em>(3), 668-691. <a href="https://doi.org/10.1111/j.1756-2171.2006.tb00037.x" class="uri">https://doi.org/10.1111/j.1756-2171.2006.tb00037.x</a></p>
+<p>Ayres, I., &amp; Braithwaite, J. (1992). <em>Responsive regulation: Transcending the deregulation debate</em>. Oxford University Press.</p>
+<p>Bagdasaryan, E., Poursaeed, O., &amp; Shmatikov, V. (2019). Differential privacy has disparate impact on model accuracy. <em>Advances in Neural Information Processing Systems, 32</em>.</p>
+<p>Baker, G. (2002). Distortion and risk in optimal incentive contracts. <em>The Journal of Human Resources, 37</em>(4), 728-751. <a href="https://doi.org/10.2307/3069615" class="uri">https://doi.org/10.2307/3069615</a></p>
+<p>Baker, G., Gibbons, R., &amp; Murphy, K. J. (1994). Subjective performance measures in optimal incentive contracts. <em>The Quarterly Journal of Economics, 109</em>(4), 1125-1156. <a href="https://doi.org/10.2307/2118358" class="uri">https://doi.org/10.2307/2118358</a></p>
+<p>Baldwin, R., &amp; Black, J. (2008). Really responsive regulation. <em>The Modern Law Review, 71</em>(1), 59-94. <a href="https://doi.org/10.1111/j.1468-2230.2008.00681.x" class="uri">https://doi.org/10.1111/j.1468-2230.2008.00681.x</a></p>
+<p>Bamberger, K. A., &amp; Mulligan, D. K. (2015). <em>Privacy on the ground: Driving corporate behavior in the United States and Europe</em>. MIT Press. <a href="https://doi.org/10.7551/mitpress/9905.001.0001" class="uri">https://doi.org/10.7551/mitpress/9905.001.0001</a></p>
+<p>Bansal, G., Wu, T., Zhou, J., Fok, R., Nushi, B., Kamar, E., Ribeiro, M. T., &amp; Weld, D. (2021). Does the whole exceed its parts? The effect of AI explanations on complementary team performance. Trong <em>Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems</em> (Bài 81). ACM. <a href="https://doi.org/10.1145/3411764.3445717" class="uri">https://doi.org/10.1145/3411764.3445717</a></p>
+<p>Barak, A. (2012). <em>Proportionality: Constitutional rights and their limitations</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9781139035293" class="uri">https://doi.org/10.1017/CBO9781139035293</a></p>
+<p>Bason, C. (2017). <em>Leading public design: Discovering human-centred governance</em>. Policy Press. <a href="https://doi.org/10.51952/9781447325598" class="uri">https://doi.org/10.51952/9781447325598</a></p>
+<p>Becker, G. S. (1968). Crime and punishment: An economic approach. <em>Journal of Political Economy, 76</em>(2), 169-217. <a href="https://doi.org/10.1086/259394" class="uri">https://doi.org/10.1086/259394</a></p>
+<p>Ben-Shahar, O. (2019). Data pollution. <em>Journal of Legal Analysis, 11</em>, 104-159. <a href="https://doi.org/10.1093/jla/laz005" class="uri">https://doi.org/10.1093/jla/laz005</a></p>
+<p>Ben-Shahar, O., &amp; Schneider, C. E. (2014). <em>More than you wanted to know: The failure of mandated disclosure</em>. Princeton University Press. <a href="https://doi.org/10.1515/9781400850389" class="uri">https://doi.org/10.1515/9781400850389</a></p>
+<p>Benkler, Y. (2006). <em>The wealth of networks: How social production transforms markets and freedom</em>. Yale University Press.</p>
+<p>Bergemann, D., Bonatti, A., &amp; Gan, T. (2022). The economics of social data. <em>The RAND Journal of Economics, 53</em>(2), 263-296. <a href="https://doi.org/10.1111/1756-2171.12407" class="uri">https://doi.org/10.1111/1756-2171.12407</a></p>
+<p>Besley, T., &amp; Persson, T. (2011). <em>Pillars of prosperity: The political economics of development clusters</em>. Princeton University Press. <a href="https://doi.org/10.1515/9781400840526" class="uri">https://doi.org/10.1515/9781400840526</a></p>
+<p>Bevan, G., &amp; Hood, C. (2006). What’s measured is what matters: Targets and gaming in the English public health care system. <em>Public Administration, 84</em>(3), 517-538. <a href="https://doi.org/10.1111/j.1467-9299.2006.00600.x" class="uri">https://doi.org/10.1111/j.1467-9299.2006.00600.x</a></p>
+<p>Bibler, A. J., Teltser, K. F., &amp; Tremblay, M. J. (2021). Inferring tax compliance from pass-through: Evidence from Airbnb tax enforcement agreements. <em>The Review of Economics and Statistics, 103</em>(4), 636-651. <a href="https://doi.org/10.1162/rest_a_00910" class="uri">https://doi.org/10.1162/rest_a_00910</a></p>
+<p>Black, J. (2001). Decentring regulation: Understanding the role of regulation and self-regulation in a “post-regulatory” world. <em>Current Legal Problems, 54</em>(1), 103-146. <a href="https://doi.org/10.1093/clp/54.1.103" class="uri">https://doi.org/10.1093/clp/54.1.103</a></p>
+<p>Black, J. (2008a). Constructing and contesting legitimacy and accountability in polycentric regulatory regimes. <em>Regulation &amp; Governance, 2</em>(2), 137-164. <a href="https://doi.org/10.1111/j.1748-5991.2008.00034.x" class="uri">https://doi.org/10.1111/j.1748-5991.2008.00034.x</a></p>
+<p>Black, J. (2008b). Forms and paradoxes of principles-based regulation. <em>Capital Markets Law Journal, 3</em>(4), 425-457. <a href="https://doi.org/10.1093/cmlj/kmn026" class="uri">https://doi.org/10.1093/cmlj/kmn026</a></p>
+<p>Black, J., &amp; Baldwin, R. (2010). Really responsive risk-based regulation. <em>Law &amp; Policy, 32</em>(2), 181-213. <a href="https://doi.org/10.1111/j.1467-9930.2010.00318.x" class="uri">https://doi.org/10.1111/j.1467-9930.2010.00318.x</a></p>
+<p>Bolton, P., Freixas, X., &amp; Shapiro, J. (2012). The credit ratings game. <em>The Journal of Finance, 67</em>(1), 85-111. <a href="https://doi.org/10.1111/j.1540-6261.2011.01708.x" class="uri">https://doi.org/10.1111/j.1540-6261.2011.01708.x</a></p>
+<p>Boudreau, K. J., &amp; Hagiu, A. (2009). Platform rules: Multi-sided platforms as regulators. Trong A. Gawer (Ed.), <em>Platforms, markets and innovation</em> (tr. 163-191). Edward Elgar. <a href="https://doi.org/10.4337/9781849803311.00014" class="uri">https://doi.org/10.4337/9781849803311.00014</a></p>
+<p>Bougette, P., Budzinski, O., &amp; Marty, F. (2019). Exploitative abuse and abuse of economic dependence: What can we learn from an industrial organization approach? <em>Revue d’économie politique, 129</em>(2), 261-286. <a href="https://doi.org/10.3917/redp.292.0261" class="uri">https://doi.org/10.3917/redp.292.0261</a></p>
+<p>Bovens, M. (2007). Analysing and assessing accountability: A conceptual framework. <em>European Law Journal, 13</em>(4), 447-468. <a href="https://doi.org/10.1111/j.1468-0386.2007.00378.x" class="uri">https://doi.org/10.1111/j.1468-0386.2007.00378.x</a></p>
+<p>Bradford, A. (2020). <em>The Brussels effect: How the European Union rules the world</em>. Oxford University Press. <a href="https://doi.org/10.1093/oso/9780190088583.001.0001" class="uri">https://doi.org/10.1093/oso/9780190088583.001.0001</a></p>
+<p>Bradford, A. (2023). <em>Digital empires: The global battle to regulate technology</em>. Oxford University Press.</p>
+<p>Braithwaite, J., Makkai, T., &amp; Braithwaite, V. (2007). <em>Regulating aged care: Ritualism and the new pyramid</em>. Edward Elgar. <a href="https://doi.org/10.4337/9781847206855" class="uri">https://doi.org/10.4337/9781847206855</a></p>
+<p>Bromley, P., &amp; Powell, W. W. (2012). From smoke and mirrors to walking the talk: Decoupling in the contemporary world. <em>Academy of Management Annals, 6</em>(1), 483-530. <a href="https://doi.org/10.5465/19416520.2012.684462" class="uri">https://doi.org/10.5465/19416520.2012.684462</a></p>
+<p>Brownsword, R. (2008). <em>Rights, regulation, and the technological revolution</em>. Oxford University Press. <a href="https://doi.org/10.1093/acprof:oso/9780199276806.001.0001" class="uri">https://doi.org/10.1093/acprof:oso/9780199276806.001.0001</a></p>
+<p>Brownsword, R. (2015). In the year 2061: From law to technological management. <em>Law, Innovation and Technology, 7</em>(1), 1-51. <a href="https://doi.org/10.1080/17579961.2015.1052642" class="uri">https://doi.org/10.1080/17579961.2015.1052642</a></p>
+<p>Brownsword, R. (2019). <em>Law, technology and society: Re-imagining the regulatory environment</em>. Routledge. <a href="https://doi.org/10.4324/9781351128186" class="uri">https://doi.org/10.4324/9781351128186</a></p>
+<p>Bùi Thị Ngọc Mai. (2022, 14 tháng 6). Từ quản lý công mới đến quản trị số. <em>Tạp chí Quản lý nhà nước</em>. <a href="https://www.quanlynhanuoc.vn/2022/06/14/tu-quan-ly-cong-moi-den-quan-tri-so/" class="uri">https://www.quanlynhanuoc.vn/2022/06/14/tu-quan-ly-cong-moi-den-quan-tri-so/</a></p>
+<p>Buiten, M., de Streel, A., &amp; Peitz, M. (2023). The law and economics of AI liability. <em>Computer Law &amp; Security Review, 48</em>, 105794. <a href="https://doi.org/10.1016/j.clsr.2023.105794" class="uri">https://doi.org/10.1016/j.clsr.2023.105794</a></p>
+<p>Burrell, J. (2016). How the machine ‘thinks’: Understanding opacity in machine learning algorithms. <em>Big Data &amp; Society, 3</em>(1). <a href="https://doi.org/10.1177/2053951715622512" class="uri">https://doi.org/10.1177/2053951715622512</a></p>
+<p>Calabresi, G. (1970). <em>The costs of accidents: A legal and economic analysis</em>. Yale University Press.</p>
+<p>Calabresi, G., &amp; Hirschoff, J. T. (1972). Toward a test for strict liability in torts. <em>The Yale Law Journal, 81</em>(6), 1055-1085. <a href="https://doi.org/10.2307/795220" class="uri">https://doi.org/10.2307/795220</a></p>
+<p>Calabresi, G., &amp; Melamed, A. D. (1972). Property rules, liability rules, and inalienability: One view of the cathedral. <em>Harvard Law Review, 85</em>(6), 1089-1128. <a href="https://doi.org/10.2307/1340059" class="uri">https://doi.org/10.2307/1340059</a></p>
+<p>Calvano, E., Calzolari, G., Denicolò, V., &amp; Pastorello, S. (2020). Artificial intelligence, algorithmic pricing, and collusion. <em>American Economic Review, 110</em>(10), 3267-3297. <a href="https://doi.org/10.1257/aer.20190623" class="uri">https://doi.org/10.1257/aer.20190623</a></p>
+<p>Cameron, A. C., Gelbach, J. B., &amp; Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. <em>The Review of Economics and Statistics, 90</em>(3), 414-427. <a href="https://doi.org/10.1162/rest.90.3.414" class="uri">https://doi.org/10.1162/rest.90.3.414</a></p>
+<p>Campbell, D. T. (2011). Assessing the impact of planned social change. <em>Journal of MultiDisciplinary Evaluation, 7</em>(15), 3-43. <a href="https://doi.org/10.56645/jmde.v7i15.297" class="uri">https://doi.org/10.56645/jmde.v7i15.297</a> (công trình gốc: Occasional Paper số 8, Public Affairs Center, Dartmouth College, tháng 12 năm 1976)</p>
+<p>Celeste, E. (2019). Digital constitutionalism: A new systematic theorisation. <em>International Review of Law, Computers &amp; Technology, 33</em>(1), 76-99. <a href="https://doi.org/10.1080/13600869.2019.1562604" class="uri">https://doi.org/10.1080/13600869.2019.1562604</a></p>
+<p>Chouldechova, A. (2017). Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. <em>Big Data, 5</em>(2), 153-163. <a href="https://doi.org/10.1089/big.2016.0047" class="uri">https://doi.org/10.1089/big.2016.0047</a></p>
+<p>Coase, R. H. (1960). The problem of social cost. <em>The Journal of Law and Economics, 3</em>, 1-44. <a href="https://doi.org/10.1086/466560" class="uri">https://doi.org/10.1086/466560</a></p>
+<p>Coglianese, C. (2017). The limits of performance-based regulation. <em>University of Michigan Journal of Law Reform, 50</em>(3), 525-563. <a href="https://doi.org/10.36646/mjlr.50.3.limits" class="uri">https://doi.org/10.36646/mjlr.50.3.limits</a></p>
+<p>Coglianese, C., &amp; Lazer, D. (2003). Management-based regulation: Prescribing private management to achieve public goals. <em>Law &amp; Society Review, 37</em>(4), 691-730. <a href="https://doi.org/10.1046/j.0023-9216.2003.03703001.x" class="uri">https://doi.org/10.1046/j.0023-9216.2003.03703001.x</a></p>
+<p>Coglianese, C., Nash, J., &amp; Olmstead, T. (2003). Performance-based regulation: Prospects and limitations in health, safety, and environmental protection. <em>Administrative Law Review, 55</em>(4), 705-729.</p>
+<p>Cohen, J. E. (2019). <em>Between truth and power: The legal constructions of informational capitalism</em>. Oxford University Press. <a href="https://doi.org/10.1093/oso/9780190246693.001.0001" class="uri">https://doi.org/10.1093/oso/9780190246693.001.0001</a></p>
+<p>Collingridge, D. (1980). <em>The social control of technology</em>. St.&nbsp;Martin’s Press.</p>
+<p>Cornelli, G., Doerr, S., Gambacorta, L., &amp; Merrouche, O. (2024). Regulatory sandboxes and fintech funding: Evidence from the UK. <em>Review of Finance, 28</em>(1), 203-233. <a href="https://doi.org/10.1093/rof/rfad017" class="uri">https://doi.org/10.1093/rof/rfad017</a></p>
+<p>Culpepper, P. D., &amp; Thelen, K. (2020). Are we all Amazon primed? Consumers and the politics of platform power. <em>Comparative Political Studies, 53</em>(2), 288-318. <a href="https://doi.org/10.1177/0010414019852687" class="uri">https://doi.org/10.1177/0010414019852687</a></p>
+<p>Cunningham, C., Ederer, F., &amp; Ma, S. (2021). Killer acquisitions. <em>Journal of Political Economy, 129</em>(3), 649-702. <a href="https://doi.org/10.1086/712506" class="uri">https://doi.org/10.1086/712506</a></p>
+<p>De Gregorio, G. (2022). <em>Digital constitutionalism in Europe: Reframing rights and powers in the algorithmic society</em>. Cambridge University Press. <a href="https://doi.org/10.1017/9781009071215" class="uri">https://doi.org/10.1017/9781009071215</a></p>
+<p>Delacroix, S., &amp; Lawrence, N. D. (2019). Bottom-up data trusts: Disturbing the ‘one size fits all’ approach to data governance. <em>International Data Privacy Law, 9</em>(4), 236-252. <a href="https://doi.org/10.1093/idpl/ipz014" class="uri">https://doi.org/10.1093/idpl/ipz014</a></p>
+<p>DeNardis, L. (2012). Hidden levers of internet control: An infrastructure-based theory of internet governance. <em>Information, Communication &amp; Society, 15</em>(5), 720-738. <a href="https://doi.org/10.1080/1369118X.2012.659199" class="uri">https://doi.org/10.1080/1369118X.2012.659199</a></p>
+<p>DeNardis, L. (2014). <em>The global war for internet governance</em>. Yale University Press. <a href="https://doi.org/10.12987/yale/9780300181357.001.0001" class="uri">https://doi.org/10.12987/yale/9780300181357.001.0001</a></p>
+<p>DeNardis, L. (2020). <em>The internet in everything: Freedom and security in a world with no off switch</em>. Yale University Press. <a href="https://doi.org/10.12987/yale/9780300233070.001.0001" class="uri">https://doi.org/10.12987/yale/9780300233070.001.0001</a></p>
+<p>DeNardis, L., &amp; Raymond, M. (2013, tháng 10). <em>Thinking clearly about multistakeholder internet governance</em> [Bài trình bày]. Eighth Annual GigaNet Symposium. SSRN. <a href="https://doi.org/10.2139/ssrn.2354377" class="uri">https://doi.org/10.2139/ssrn.2354377</a></p>
+<p>Dewatripont, M., Jewitt, I., &amp; Tirole, J. (1999). The economics of career concerns, part II: Application to missions and accountability of government agencies. <em>The Review of Economic Studies, 66</em>(1), 199-217. <a href="https://doi.org/10.1111/1467-937X.00085" class="uri">https://doi.org/10.1111/1467-937X.00085</a></p>
+<p>Dieterich, W., Mendoza, C., &amp; Brennan, T. (2016). <em>COMPAS risk scales: Demonstrating accuracy equity and predictive parity</em>. Northpointe Inc.</p>
+<p>Đỗ Thị Hải Hà, &amp; Ngô Quốc Dũng. (2026). Logic thể chế cạnh tranh trong phát triển kinh tế số: Nghiên cứu định tính đa bên liên quan tại Việt Nam. <em>Tạp chí Kinh tế và Phát triển, 346</em>(2), 3-12. <a href="https://doi.org/10.33301/jed.vi.2940" class="uri">https://doi.org/10.33301/jed.vi.2940</a></p>
+<p>Douek, E. (2022). Content moderation as systems thinking. <em>Harvard Law Review, 136</em>(2), 526-607.</p>
+<p>Dranove, D., &amp; Jin, G. Z. (2010). Quality disclosure and certification: Theory and practice. <em>Journal of Economic Literature, 48</em>(4), 935-963. <a href="https://doi.org/10.1257/jel.48.4.935" class="uri">https://doi.org/10.1257/jel.48.4.935</a></p>
+<p>Dubash, N. K., &amp; Morgan, B. (2012). Understanding the rise of the regulatory state of the South. <em>Regulation &amp; Governance, 6</em>(3), 261-281. <a href="https://doi.org/10.1111/j.1748-5991.2012.01146.x" class="uri">https://doi.org/10.1111/j.1748-5991.2012.01146.x</a></p>
+<p>Duflo, E., Greenstone, M., Pande, R., &amp; Ryan, N. (2013). Truth-telling by third-party auditors and the response of polluting firms: Experimental evidence from India. <em>The Quarterly Journal of Economics, 128</em>(4), 1499-1545. <a href="https://doi.org/10.1093/qje/qjt024" class="uri">https://doi.org/10.1093/qje/qjt024</a></p>
+<p>Dulleck, U., &amp; Kerschbamer, R. (2006). On doctors, mechanics, and computer specialists: The economics of credence goods. <em>Journal of Economic Literature, 44</em>(1), 5-42. <a href="https://doi.org/10.1257/002205106776162717" class="uri">https://doi.org/10.1257/002205106776162717</a></p>
+<p>Dunleavy, P., Margetts, H., Bastow, S., &amp; Tinkler, J. (2006). New public management is dead: Long live digital-era governance. <em>Journal of Public Administration Research and Theory, 16</em>(3), 467-494. <a href="https://doi.org/10.1093/jopart/mui057" class="uri">https://doi.org/10.1093/jopart/mui057</a></p>
+<p>Easterbrook, F. H. (1984). The limits of antitrust. <em>Texas Law Review, 63</em>(1), 1-40.</p>
+<p>Eaves, D., Mazzucato, M., &amp; Vasconcellos, B. (2024). <em>Digital public infrastructure and public value: What is ‘public’ about DPI?</em> (IIPP Working Paper 2024-05). UCL Institute for Innovation and Public Purpose.</p>
+<p>Edelman, L. B. (1992). Legal ambiguity and symbolic structures: Organizational mediation of civil rights law. <em>American Journal of Sociology, 97</em>(6), 1531-1576. <a href="https://doi.org/10.1086/229939" class="uri">https://doi.org/10.1086/229939</a></p>
+<p>Edelman, L. B. (2016). <em>Working law: Courts, corporations, and symbolic civil rights</em>. University of Chicago Press. <a href="https://doi.org/10.7208/chicago/9780226400938.001.0001" class="uri">https://doi.org/10.7208/chicago/9780226400938.001.0001</a></p>
+<p>Elish, M. C. (2019). Moral crumple zones: Cautionary tales in human-robot interaction. <em>Engaging Science, Technology, and Society, 5</em>, 40-60. <a href="https://doi.org/10.17351/ests2019.260" class="uri">https://doi.org/10.17351/ests2019.260</a></p>
+<p>Enqvist, L. (2023). ‘Human oversight’ in the EU Artificial Intelligence Act: What, when and by whom? <em>Law, Innovation and Technology, 15</em>(2), 508-535. <a href="https://doi.org/10.1080/17579961.2023.2245683" class="uri">https://doi.org/10.1080/17579961.2023.2245683</a></p>
+<p>Facebook. (2019, tháng 9). <em>Oversight Board charter</em>. <a href="https://about.fb.com/wp-content/uploads/2019/09/oversight_board_charter.pdf" class="uri">https://about.fb.com/wp-content/uploads/2019/09/oversight_board_charter.pdf</a></p>
+<p>Farrell, J., &amp; Klemperer, P. (2007). Coordination and lock-in: Competition with switching costs and network effects. Trong M. Armstrong &amp; R. Porter (Eds.), <em>Handbook of industrial organization</em> (Tập 3, tr. 1967-2072). Elsevier. <a href="https://doi.org/10.1016/S1573-448X(06)03031-7" class="uri">https://doi.org/10.1016/S1573-448X(06)03031-7</a></p>
+<p>Floridi, L. (2020). The fight for digital sovereignty: What it is, and why it matters, especially for the EU. <em>Philosophy &amp; Technology, 33</em>(3), 369-378. <a href="https://doi.org/10.1007/s13347-020-00423-6" class="uri">https://doi.org/10.1007/s13347-020-00423-6</a></p>
+<p>Ford, C. (2017). <em>Innovation and the state: Finance, regulation, and justice</em>. Cambridge University Press. <a href="https://doi.org/10.1017/9781139583473" class="uri">https://doi.org/10.1017/9781139583473</a></p>
+<p>Fukuyama, F. (2013). What is governance? <em>Governance, 26</em>(3), 347-368. <a href="https://doi.org/10.1111/gove.12035" class="uri">https://doi.org/10.1111/gove.12035</a></p>
+<p>Fukuyama, F. (2021). Making the internet safe for democracy. <em>Journal of Democracy, 32</em>(2), 37-44. <a href="https://doi.org/10.1353/jod.2021.0017" class="uri">https://doi.org/10.1353/jod.2021.0017</a></p>
+<p>Gillespie, T. (2017). Governance of and by platforms. Trong J. Burgess, A. Marwick, &amp; T. Poell (Eds.), <em>The SAGE handbook of social media</em> (tr. 254-278). SAGE. <a href="https://doi.org/10.4135/9781473984066.n15" class="uri">https://doi.org/10.4135/9781473984066.n15</a></p>
+<p>Gillespie, T. (2018). <em>Custodians of the internet: Platforms, content moderation, and the hidden decisions that shape social media</em>. Yale University Press. <a href="https://doi.org/10.12987/9780300235029" class="uri">https://doi.org/10.12987/9780300235029</a></p>
+<p>Golia, A., Jr.&nbsp;(2024). Critique of digital constitutionalism: Deconstruction and reconstruction from a societal perspective. <em>Global Constitutionalism, 13</em>(3), 488-518. <a href="https://doi.org/10.1017/S2045381723000126" class="uri">https://doi.org/10.1017/S2045381723000126</a></p>
+<p>Gorwa, R. (2019a). The platform governance triangle: Conceptualising the informal regulation of online content. <em>Internet Policy Review, 8</em>(2). <a href="https://doi.org/10.14763/2019.2.1407" class="uri">https://doi.org/10.14763/2019.2.1407</a></p>
+<p>Gorwa, R. (2019b). What is platform governance? <em>Information, Communication &amp; Society, 22</em>(6), 854-871. <a href="https://doi.org/10.1080/1369118X.2019.1573914" class="uri">https://doi.org/10.1080/1369118X.2019.1573914</a></p>
+<p>Gorwa, R. (2024). <em>The politics of platform regulation: How governments shape online content moderation</em>. Oxford University Press. <a href="https://doi.org/10.1093/oso/9780197692851.001.0001" class="uri">https://doi.org/10.1093/oso/9780197692851.001.0001</a></p>
+<p>Green, B. (2022). The flaws of policies requiring human oversight of government algorithms. <em>Computer Law &amp; Security Review, 45</em>, 105681. <a href="https://doi.org/10.1016/j.clsr.2022.105681" class="uri">https://doi.org/10.1016/j.clsr.2022.105681</a></p>
+<p>Greenstone, M., He, G., Jia, R., &amp; Liu, T. (2022). Can technology solve the principal-agent problem? Evidence from China’s war on air pollution. <em>American Economic Review: Insights, 4</em>(1), 54-70. <a href="https://doi.org/10.1257/aeri.20200373" class="uri">https://doi.org/10.1257/aeri.20200373</a></p>
+<p>Grimmelmann, J. (2005). Regulation by software. <em>The Yale Law Journal, 114</em>(7), 1719-1758.</p>
+<p>Gunningham, N., Grabosky, P., &amp; Sinclair, D. (1998). <em>Smart regulation: Designing environmental policy</em>. Oxford University Press. <a href="https://doi.org/10.1093/oso/9780198268574.001.0001" class="uri">https://doi.org/10.1093/oso/9780198268574.001.0001</a></p>
+<p>Guston, D. H. (2014). Understanding “anticipatory governance”. <em>Social Studies of Science, 44</em>(2), 218-242. <a href="https://doi.org/10.1177/0306312713508669" class="uri">https://doi.org/10.1177/0306312713508669</a></p>
+<p>Habuka, H. (2023, 14 tháng 2). <em>Japan’s approach to AI regulation and its impact on the 2023 G7 presidency</em> [Báo cáo]. Center for Strategic and International Studies. <a href="https://www.csis.org/analysis/japans-approach-ai-regulation-and-its-impact-2023-g7-presidency" class="uri">https://www.csis.org/analysis/japans-approach-ai-regulation-and-its-impact-2023-g7-presidency</a></p>
+<p>Hacker, P. (2023). The European AI liability directives: Critique of a half-hearted approach and lessons for the future. <em>Computer Law &amp; Security Review, 51</em>, 105871. <a href="https://doi.org/10.1016/j.clsr.2023.105871" class="uri">https://doi.org/10.1016/j.clsr.2023.105871</a></p>
+<p>Hagiu, A., Teh, T.-H., &amp; Wright, J. (2022). Should platforms be allowed to sell on their own marketplaces? <em>The RAND Journal of Economics, 53</em>(2), 297-327. <a href="https://doi.org/10.1111/1756-2171.12408" class="uri">https://doi.org/10.1111/1756-2171.12408</a></p>
+<p>Harvard Law Review. (2017). State v. Loomis: Wisconsin Supreme Court requires warning before use of algorithmic risk assessments in sentencing [Recent case]. <em>Harvard Law Review, 130</em>(5), 1530-1537. <a href="https://harvardlawreview.org/print/vol-130/state-v-loomis/" class="uri">https://harvardlawreview.org/print/vol-130/state-v-loomis/</a></p>
+<p>Hess, C., &amp; Ostrom, E. (Biên tập). (2007). <em>Understanding knowledge as a commons: From theory to practice</em>. MIT Press. <a href="https://doi.org/10.7551/mitpress/6980.001.0001" class="uri">https://doi.org/10.7551/mitpress/6980.001.0001</a></p>
+<p>Hildebrandt, M. (2015). <em>Smart technologies and the end(s) of law: Novel entanglements of law and technology</em>. Edward Elgar. <a href="https://doi.org/10.4337/9781849808774" class="uri">https://doi.org/10.4337/9781849808774</a></p>
+<p>Hồ Tú Bảo, &amp; Nguyễn Nhật Quang. (2022). <em>Chuyển đổi số thế nào?</em> Nhà xuất bản Thông tin và Truyền thông.</p>
+<p>Holmstrom, B., &amp; Milgrom, P. (1991). Multitask principal-agent analyses: Incentive contracts, asset ownership, and job design. <em>Journal of Law, Economics, &amp; Organization, 7</em>(Special issue), 24-52. <a href="https://doi.org/10.1093/jleo/7.special_issue.24" class="uri">https://doi.org/10.1093/jleo/7.special_issue.24</a></p>
+<p>Hood, C., &amp; Margetts, H. (2007). <em>The tools of government in the digital age</em>. Palgrave Macmillan. <a href="https://doi.org/10.1007/978-1-137-06154-6" class="uri">https://doi.org/10.1007/978-1-137-06154-6</a></p>
+<p>Hsiao, Y.-T., Lin, S.-Y., Tang, A., Narayanan, D., &amp; Sarahe, C. (2018). <em>vTaiwan: An empirical study of open consultation process in Taiwan</em>. SocArXiv. <a href="https://doi.org/10.31235/osf.io/xyhft" class="uri">https://doi.org/10.31235/osf.io/xyhft</a></p>
+<p>Jacobides, M. G., &amp; Lianos, I. (2021). Ecosystems and competition law in theory and practice. <em>Industrial and Corporate Change, 30</em>(5), 1199-1229. <a href="https://doi.org/10.1093/icc/dtab061" class="uri">https://doi.org/10.1093/icc/dtab061</a></p>
+<p>Johnson, G. A., Shriver, S. K., &amp; Goldberg, S. G. (2023). Privacy and market concentration: Intended and unintended consequences of the GDPR. <em>Management Science, 69</em>(10), 5695-5721. <a href="https://doi.org/10.1287/mnsc.2023.4709" class="uri">https://doi.org/10.1287/mnsc.2023.4709</a></p>
+<p>Jones, C. I., &amp; Tonetti, C. (2020). Nonrivalry and the economics of data. <em>American Economic Review, 110</em>(9), 2819-2858. <a href="https://doi.org/10.1257/aer.20191330" class="uri">https://doi.org/10.1257/aer.20191330</a></p>
+<p>Kaminski, M. E. (2023). Regulating the risks of AI. <em>Boston University Law Review, 103</em>(5), 1347-1411.</p>
+<p>Kaplow, L. (1992). Rules versus standards: An economic analysis. <em>Duke Law Journal, 42</em>(3), 557-629. <a href="https://doi.org/10.2307/1372840" class="uri">https://doi.org/10.2307/1372840</a></p>
+<p>Kaplow, L., &amp; Shavell, S. (1994). Optimal law enforcement with self-reporting of behavior. <em>Journal of Political Economy, 102</em>(3), 583-606. <a href="https://doi.org/10.1086/261947" class="uri">https://doi.org/10.1086/261947</a></p>
+<p>Kattel, R., &amp; Mergel, I. (2019). Estonia’s digital transformation: Mission mystique and the hiding hand. Trong M. E. Compton &amp; P. ’t Hart (Eds.), <em>Great policy successes</em> (tr. 143-160). Oxford University Press. <a href="https://doi.org/10.1093/oso/9780198843719.003.0008" class="uri">https://doi.org/10.1093/oso/9780198843719.003.0008</a></p>
+<p>Kaushal, R., van de Kerkhof, J., Goanta, C., Spanakis, G., &amp; Iamnitchi, A. (2024). Automated transparency: A legal and empirical analysis of the Digital Services Act Transparency Database. Trong <em>Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency</em> (tr. 1121-1132). Association for Computing Machinery. <a href="https://doi.org/10.1145/3630106.3658960" class="uri">https://doi.org/10.1145/3630106.3658960</a></p>
+<p>Kellogg, K. C., Valentine, M. A., &amp; Christin, A. (2020). Algorithms at work: The new contested terrain of control. <em>Academy of Management Annals, 14</em>(1), 366-410. <a href="https://doi.org/10.5465/annals.2018.0174" class="uri">https://doi.org/10.5465/annals.2018.0174</a></p>
+<p>Khan, L. M. (2017). Amazon’s antitrust paradox. <em>The Yale Law Journal, 126</em>(3), 710-805.</p>
+<p>Khan, L. M. (2019). The separation of platforms and commerce. <em>Columbia Law Review, 119</em>(4), 973-1098.</p>
+<p>Kleinberg, J., Lakkaraju, H., Leskovec, J., Ludwig, J., &amp; Mullainathan, S. (2018). Human decisions and machine predictions. <em>The Quarterly Journal of Economics, 133</em>(1), 237-293. <a href="https://doi.org/10.1093/qje/qjx032" class="uri">https://doi.org/10.1093/qje/qjx032</a></p>
+<p>Kleinberg, J., Mullainathan, S., &amp; Raghavan, M. (2017). Inherent trade-offs in the fair determination of risk scores. Trong C. H. Papadimitriou (Ed.), <em>8th Innovations in Theoretical Computer Science Conference (ITCS 2017)</em> (Leibniz International Proceedings in Informatics, Tập 67, tr. 43:1-43:23). Schloss Dagstuhl - Leibniz-Zentrum für Informatik. <a href="https://doi.org/10.4230/LIPIcs.ITCS.2017.43" class="uri">https://doi.org/10.4230/LIPIcs.ITCS.2017.43</a></p>
+<p>Kleven, H. J., Kreiner, C. T., &amp; Saez, E. (2016). Why can modern governments tax so much? An agency model of firms as fiscal intermediaries. <em>Economica, 83</em>(330), 219-246. <a href="https://doi.org/10.1111/ecca.12182" class="uri">https://doi.org/10.1111/ecca.12182</a></p>
+<p>Klonick, K. (2018). The new governors: The people, rules, and processes governing online speech. <em>Harvard Law Review, 131</em>(6), 1598-1670.</p>
+<p>Koop, C., &amp; Lodge, M. (2017). What is regulation? An interdisciplinary concept analysis. <em>Regulation &amp; Governance, 11</em>(1), 95-108. <a href="https://doi.org/10.1111/rego.12094" class="uri">https://doi.org/10.1111/rego.12094</a></p>
+<p>Korinek, A., &amp; Vipra, J. (2025). Concentrating intelligence: Scaling and market structure in artificial intelligence. <em>Economic Policy, 40</em>(121), 225-256. <a href="https://doi.org/10.1093/epolic/eiae057" class="uri">https://doi.org/10.1093/epolic/eiae057</a></p>
+<p>Krawiec, K. D. (2003). Cosmetic compliance and the failure of negotiated governance. <em>Washington University Law Quarterly, 81</em>(2), 487-544. <a href="https://repository.library.washu.edu/law_lawreview/vol81/iss2/8" class="uri">https://repository.library.washu.edu/law_lawreview/vol81/iss2/8</a></p>
+<p>Laffont, J.-J., &amp; Martimort, D. (1999). Separation of regulators against collusive behavior. <em>The RAND Journal of Economics, 30</em>(2), 232-262. <a href="https://doi.org/10.2307/2556079" class="uri">https://doi.org/10.2307/2556079</a></p>
+<p>Laffont, J.-J., &amp; Tirole, J. (1991). The politics of government decision-making: A theory of regulatory capture. <em>The Quarterly Journal of Economics, 106</em>(4), 1089-1127. <a href="https://doi.org/10.2307/2937958" class="uri">https://doi.org/10.2307/2937958</a></p>
+<p>Langenmayr, D., &amp; Muddasani, R. R. (2026). <em>Navigating the Amazon: The incidence of digital service taxes</em> (CESifo Working Paper No.&nbsp;12713). CESifo. <a href="https://www.ifo.de/DocDL/cesifo1_wp12713.pdf" class="uri">https://www.ifo.de/DocDL/cesifo1_wp12713.pdf</a></p>
+<p>Lê Thị Hoàng Minh, &amp; Vũ Công Giao. (2026). Quản trị quốc gia gắn với phát triển xã hội số ở Việt Nam hiện nay: Thực trạng và giải pháp hoàn thiện pháp luật. <em>Tạp chí Dân chủ và Pháp luật</em>, (1/444). <a href="https://danchuphapluat.vn/quan-tri-quoc-gia-gan-voi-phat-trien-xa-hoi-so-o-viet-nam-hien-nay-thuc-trang-va-giai-phap-hoan-thien-phap-luat-8770.html" class="uri">https://danchuphapluat.vn/quan-tri-quoc-gia-gan-voi-phat-trien-xa-hoi-so-o-viet-nam-hien-nay-thuc-trang-va-giai-phap-hoan-thien-phap-luat-8770.html</a></p>
+<p>Lê Thương Huyền. (2026). Hoàn thiện hệ sinh thái quản trị số đưa đất nước tiến vào kỷ nguyên mới. <em>Tạp chí Quản lý nhà nước</em>, (361), 10-15. <a href="https://doi.org/10.59394/qlnn.361.2026.1421" class="uri">https://doi.org/10.59394/qlnn.361.2026.1421</a></p>
+<p>Lê Trần Quốc Công, Võ Nguyễn Quỳnh Như, &amp; Nguyễn Thị Thùy Vân. (2026). Thuật toán AI dưới góc độ bí mật kinh doanh và minh bạch xử lý dữ liệu cá nhân: Sự đối lập cần được dung hòa. <em>Tạp chí Khoa học Pháp lý Việt Nam</em>, (06/202), 71-81. <a href="https://doi.org/10.70236/khplvn.742" class="uri">https://doi.org/10.70236/khplvn.742</a></p>
+<p>Lee, M. K., Kusbit, D., Metsky, E., &amp; Dabbish, L. (2015). Working with machines: The impact of algorithmic and data-driven management on human workers. Trong <em>Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems (CHI ’15)</em> (tr. 1603-1612). ACM. <a href="https://doi.org/10.1145/2702123.2702548" class="uri">https://doi.org/10.1145/2702123.2702548</a></p>
+<p>Lessig, L. (1999). <em>Code and other laws of cyberspace</em>. Basic Books.</p>
+<p>Lessig, L. (2006). <em>Code: Version 2.0</em>. Basic Books.</p>
+<p>Li, H., &amp; Zhou, L.-A. (2005). Political turnover and economic performance: The incentive role of personnel control in China. <em>Journal of Public Economics, 89</em>(9-10), 1743-1762. <a href="https://doi.org/10.1016/j.jpubeco.2004.06.009" class="uri">https://doi.org/10.1016/j.jpubeco.2004.06.009</a></p>
+<p>Lizzeri, A. (1999). Information revelation and certification intermediaries. <em>The RAND Journal of Economics, 30</em>(2), 214-231. <a href="https://doi.org/10.2307/2556078" class="uri">https://doi.org/10.2307/2556078</a></p>
+<p>Lobel, O. (2004). The renew deal: The fall of regulation and the rise of governance in contemporary legal thought. <em>Minnesota Law Review, 89</em>(2), 342-470. <a href="https://doi.org/10.24926/265535.1563" class="uri">https://doi.org/10.24926/265535.1563</a></p>
+<p>Lynskey, O. (2014). Deconstructing data protection: The ‘added-value’ of a right to data protection in the EU legal order. <em>International and Comparative Law Quarterly, 63</em>(3), 569-597. <a href="https://doi.org/10.1017/S0020589314000244" class="uri">https://doi.org/10.1017/S0020589314000244</a></p>
+<p>Malesky, E., Schuler, P., &amp; Tran, A. (2012). The adverse effects of sunshine: A field experiment on legislative transparency in an authoritarian assembly. <em>American Political Science Review, 106</em>(4), 762-786. <a href="https://doi.org/10.1017/S0003055412000408" class="uri">https://doi.org/10.1017/S0003055412000408</a></p>
+<p>Mann, S., Nolan, J., &amp; Wellman, B. (2003). Sousveillance: Inventing and using wearable computing devices for data collection in surveillance environments. <em>Surveillance &amp; Society, 1</em>(3), 331-355. <a href="https://doi.org/10.24908/ss.v1i3.3344" class="uri">https://doi.org/10.24908/ss.v1i3.3344</a></p>
+<p>Marchant, G. E., Allenby, B. R., &amp; Herkert, J. R. (Biên tập). (2011). <em>The growing gap between emerging technologies and legal-ethical oversight: The pacing problem</em>. Springer. <a href="https://doi.org/10.1007/978-94-007-1356-7" class="uri">https://doi.org/10.1007/978-94-007-1356-7</a></p>
+<p>Martin, K. D., Borah, A., &amp; Palmatier, R. W. (2017). Data privacy: Effects on customer and firm performance. <em>Journal of Marketing, 81</em>(1), 36-58. <a href="https://doi.org/10.1509/jm.15.0497" class="uri">https://doi.org/10.1509/jm.15.0497</a></p>
+<p>Mayer-Schönberger, V., &amp; Ramge, T. (2022). <em>Access rules: Freeing data from big tech for a better future</em>. University of California Press. <a href="https://doi.org/10.1525/9780520387744" class="uri">https://doi.org/10.1525/9780520387744</a></p>
+<p>McDonald, A. M., &amp; Cranor, L. F. (2008). The cost of reading privacy policies. <em>I/S: A Journal of Law and Policy for the Information Society, 4</em>(3), 543-568. <a href="https://kb.osu.edu/handle/1811/72839" class="uri">https://kb.osu.edu/handle/1811/72839</a></p>
+<p>Meta. (2025, 7 tháng 1). <em>More speech and fewer mistakes</em>. Meta Newsroom. <a href="https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/" class="uri">https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/</a></p>
+<p>Meta. (2026, 27 tháng 8). <em>H1 2026 report on the Oversight Board</em>. Meta Transparency Center. <a href="https://transparency.meta.com/oversight/meta-H1-2026-bi-annual-report/" class="uri">https://transparency.meta.com/oversight/meta-H1-2026-bi-annual-report/</a></p>
+<p>Metaxa, D., Park, J. S., Robertson, R. E., Karahalios, K., Wilson, C., Hancock, J., &amp; Sandvig, C. (2021). Auditing algorithms: Understanding algorithmic systems from the outside in. <em>Foundations and Trends in Human-Computer Interaction, 14</em>(4), 272-344. <a href="https://doi.org/10.1561/1100000083" class="uri">https://doi.org/10.1561/1100000083</a></p>
+<p>Meyer, J. W., &amp; Rowan, B. (1977). Institutionalized organizations: Formal structure as myth and ceremony. <em>American Journal of Sociology, 83</em>(2), 340-363. <a href="https://doi.org/10.1086/226550" class="uri">https://doi.org/10.1086/226550</a></p>
+<p>Mökander, J., Axente, M., Casolari, F., &amp; Floridi, L. (2022). Conformity assessments and post-market monitoring: A guide to the role of auditing in the proposed European AI regulation. <em>Minds and Machines, 32</em>(2), 241-268. <a href="https://doi.org/10.1007/s11023-021-09577-4" class="uri">https://doi.org/10.1007/s11023-021-09577-4</a></p>
+<p>Mueller, M. L. (2010). <em>Networks and states: The global politics of internet governance</em>. MIT Press. <a href="https://doi.org/10.7551/mitpress/9780262014595.001.0001" class="uri">https://doi.org/10.7551/mitpress/9780262014595.001.0001</a></p>
+<p>Mulligan, D. K., &amp; Bamberger, K. A. (2019). Procurement as policy: Administrative process for machine learning. <em>Berkeley Technology Law Journal, 34</em>(3), 773-852.</p>
+<p>Muralidharan, K., Niehaus, P., &amp; Sukhtankar, S. (2016). Building state capacity: Evidence from biometric smartcards in India. <em>American Economic Review, 106</em>(10), 2895-2929. <a href="https://doi.org/10.1257/aer.20141346" class="uri">https://doi.org/10.1257/aer.20141346</a></p>
+<p>Muralidharan, K., Niehaus, P., &amp; Sukhtankar, S. (2020). <em>Identity verification standards in welfare programs: Experimental evidence from India</em> (NBER Working Paper No.&nbsp;26744; bản sửa tháng 9/2021). National Bureau of Economic Research. <a href="https://doi.org/10.3386/w26744" class="uri">https://doi.org/10.3386/w26744</a></p>
+<p>Muralidharan, K., Niehaus, P., &amp; Sukhtankar, S. (2025). Identity verification standards in welfare programs: Experimental evidence from India. <em>The Review of Economics and Statistics, 107</em>(2), 372-392. <a href="https://doi.org/10.1162/rest_a_01296" class="uri">https://doi.org/10.1162/rest_a_01296</a></p>
+<p>Newman, J. M. (2015). Antitrust in zero-price markets: Foundations. <em>University of Pennsylvania Law Review, 164</em>(1), 149-206.</p>
+<p>Nguyễn Bá Chiến, &amp; Lê Hải Bình (Đồng chủ biên). (2024). <em>Quản trị quốc gia hiện đại, hiệu quả: Cơ sở lý luận và thực tiễn ở Việt Nam hiện nay</em>. Nhà xuất bản Chính trị quốc gia Sự thật.</p>
+<p>Nguyễn Quỳnh Trang, &amp; Nguyễn Quỳnh Hương Ly. (2026). Yêu cầu thể chế đối với quản trị rủi ro trí tuệ nhân tạo trong cung ứng dịch vụ hành chính công ở cấp tỉnh. <em>Tạp chí Quản lý nhà nước</em>, (368), 28-33. <a href="https://doi.org/10.59394/qlnn.368.2026.1599" class="uri">https://doi.org/10.59394/qlnn.368.2026.1599</a></p>
+<p>Nguyễn Thị Thu Vân, &amp; Trần Thị Hương Huế. (2025, 10 tháng 4). Vận dụng mô hình quản trị số của OECD trong bối cảnh xây dựng chính phủ số ở Việt Nam. <em>Tạp chí Quản lý nhà nước</em>. <a href="https://www.quanlynhanuoc.vn/2025/04/10/van-dung-mo-hinh-quan-tri-so-cua-to-chuc-hop-tac-va-phat-trien-kinh-te-oecd-trong-boi-canh-xay-dung-chinh-phu-so-o-viet-nam/" class="uri">https://www.quanlynhanuoc.vn/2025/04/10/van-dung-mo-hinh-quan-tri-so-cua-to-chuc-hop-tac-va-phat-trien-kinh-te-oecd-trong-boi-canh-xay-dung-chinh-phu-so-o-viet-nam/</a></p>
+<p>Nouwens, M., Liccardi, I., Veale, M., Karger, D., &amp; Kagal, L. (2020). Dark patterns after the GDPR: Scraping consent pop-ups and demonstrating their influence. Trong <em>Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems</em> (tr. 1-13). ACM. <a href="https://doi.org/10.1145/3313831.3376321" class="uri">https://doi.org/10.1145/3313831.3376321</a></p>
+<p>Noveck, B. S. (2009). <em>Wiki government: How technology can make government better, democracy stronger, and citizens more powerful</em>. Brookings Institution Press.</p>
+<p>Ohashi, H., &amp; Habuka, H. (2020). <em>Digital governance: How to redesign technology, law, and market</em> [Đề cương khóa học, cập nhật ngày 24/11/2020]. Graduate School of Public Policy, University of Tokyo.</p>
+<p>O’Reilly, T. (2011). Government as a platform. <em>Innovations: Technology, Governance, Globalization, 6</em>(1), 13-40. <a href="https://doi.org/10.1162/INOV_a_00056" class="uri">https://doi.org/10.1162/INOV_a_00056</a></p>
+<p>Ostrom, E. (1990). <em>Governing the commons: The evolution of institutions for collective action</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511807763" class="uri">https://doi.org/10.1017/CBO9780511807763</a></p>
+<p>Ostrom, E. (2010). Beyond markets and states: Polycentric governance of complex economic systems. <em>American Economic Review, 100</em>(3), 641-672. <a href="https://doi.org/10.1257/aer.100.3.641" class="uri">https://doi.org/10.1257/aer.100.3.641</a></p>
+<p>Oversight Board. (2025, tháng 8). <em>2024 annual report</em>. <a href="https://www.oversightboard.com/wp-content/uploads/2025/08/2024-Annual-Report.pdf" class="uri">https://www.oversightboard.com/wp-content/uploads/2025/08/2024-Annual-Report.pdf</a></p>
+<p>Parker, C. (2002). <em>The open corporation: Effective self-regulation and democracy</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511550034" class="uri">https://doi.org/10.1017/CBO9780511550034</a></p>
+<p>Paršovs, A. (2021). <em>Estonian electronic identity card and its security challenges</em> [Luận án tiến sĩ, Đại học Tartu]. <a href="https://dspace.ut.ee/handle/10062/71481" class="uri">https://dspace.ut.ee/handle/10062/71481</a></p>
+<p>Pasquale, F. (2015). <em>The black box society: The secret algorithms that control money and information</em>. Harvard University Press. <a href="https://doi.org/10.4159/harvard.9780674736061" class="uri">https://doi.org/10.4159/harvard.9780674736061</a></p>
+<p>Peukert, C., Bechtold, S., Batikas, M., &amp; Kretschmer, T. (2022). Regulatory spillovers and data governance: Evidence from the GDPR. <em>Marketing Science, 41</em>(4), 746-768. <a href="https://doi.org/10.1287/mksc.2021.1339" class="uri">https://doi.org/10.1287/mksc.2021.1339</a></p>
+<p>Pohle, J., &amp; Thiel, T. (2020). Digital sovereignty. <em>Internet Policy Review, 9</em>(4). <a href="https://doi.org/10.14763/2020.4.1532" class="uri">https://doi.org/10.14763/2020.4.1532</a></p>
+<p>Polinsky, A. M., &amp; Shavell, S. (2000). The economic theory of public enforcement of law. <em>Journal of Economic Literature, 38</em>(1), 45-76. <a href="https://doi.org/10.1257/jel.38.1.45" class="uri">https://doi.org/10.1257/jel.38.1.45</a></p>
+<p>Power, M. (1997). <em>The audit society: Rituals of verification</em>. Oxford University Press.</p>
+<p>Pritchett, L., Woolcock, M., &amp; Andrews, M. (2013). Looking like a state: Techniques of persistent failure in state capability for implementation. <em>The Journal of Development Studies, 49</em>(1), 1-18. <a href="https://doi.org/10.1080/00220388.2012.709614" class="uri">https://doi.org/10.1080/00220388.2012.709614</a></p>
+<p>Purtova, N. (2015). The illusion of personal data as no one’s property. <em>Law, Innovation and Technology, 7</em>(1), 83-111. <a href="https://doi.org/10.1080/17579961.2015.1052646" class="uri">https://doi.org/10.1080/17579961.2015.1052646</a></p>
+<p>Rahman, K. S., &amp; Thelen, K. (2019). The rise of the platform business model and the transformation of twenty-first-century capitalism. <em>Politics &amp; Society, 47</em>(2), 177-204. <a href="https://doi.org/10.1177/0032329219838932" class="uri">https://doi.org/10.1177/0032329219838932</a></p>
+<p>Raji, I. D., Xu, P., Honigsberg, C., &amp; Ho, D. (2022). Outsider oversight: Designing a third party audit ecosystem for AI governance. Trong <em>Proceedings of the 2022 AAAI/ACM Conference on AI, Ethics, and Society (AIES ’22)</em> (tr. 557-571). ACM. <a href="https://doi.org/10.1145/3514094.3534181" class="uri">https://doi.org/10.1145/3514094.3534181</a></p>
+<p>Ranchordás, S. (2021). Experimental regulations and regulatory sandboxes: Law without order? <em>Law and Method</em>. <a href="https://doi.org/10.5553/REM/.000064" class="uri">https://doi.org/10.5553/REM/.000064</a></p>
+<p>Rasul, I., &amp; Rogger, D. (2018). Management of bureaucrats and public service delivery: Evidence from the Nigerian civil service. <em>The Economic Journal, 128</em>(608), 413-446. <a href="https://doi.org/10.1111/ecoj.12418" class="uri">https://doi.org/10.1111/ecoj.12418</a></p>
+<p>Raudla, R., Juuse, E., Kuokštis, V., Cepilovs, A., Cipinys, V., &amp; Ylönen, M. (2025). To sandbox or not to sandbox? Diverging strategies of regulatory responses to FinTech. <em>Regulation &amp; Governance, 19</em>(3), 917-932. <a href="https://doi.org/10.1111/rego.12630" class="uri">https://doi.org/10.1111/rego.12630</a></p>
+<p>Redeker, D., Gill, L., &amp; Gasser, U. (2018). Towards digital constitutionalism? Mapping attempts to craft an Internet Bill of Rights. <em>International Communication Gazette, 80</em>(4), 302-319. <a href="https://doi.org/10.1177/1748048518757121" class="uri">https://doi.org/10.1177/1748048518757121</a></p>
+<p>Reidenberg, J. R. (1998). Lex informatica: The formulation of information policy rules through technology. <em>Texas Law Review, 76</em>(3), 553-593.</p>
+<p>Rhodes, R. A. W. (1996). The new governance: Governing without government. <em>Political Studies, 44</em>(4), 652-667. <a href="https://doi.org/10.1111/j.1467-9248.1996.tb01747.x" class="uri">https://doi.org/10.1111/j.1467-9248.1996.tb01747.x</a></p>
+<p>Rochet, J.-C., &amp; Tirole, J. (2003). Platform competition in two-sided markets. <em>Journal of the European Economic Association, 1</em>(4), 990-1029. <a href="https://doi.org/10.1162/154247603322493212" class="uri">https://doi.org/10.1162/154247603322493212</a></p>
+<p>Sabel, C. F., &amp; Zeitlin, J. (Biên tập). (2010). <em>Experimentalist governance in the European Union: Towards a new architecture</em>. Oxford University Press.</p>
+<p>Shavell, S. (1980). Strict liability versus negligence. <em>The Journal of Legal Studies, 9</em>(1), 1-25. <a href="https://doi.org/10.1086/467626" class="uri">https://doi.org/10.1086/467626</a></p>
+<p>Shavell, S. (1984). Liability for harm versus regulation of safety. <em>The Journal of Legal Studies, 13</em>(2), 357-374. <a href="https://doi.org/10.1086/467745" class="uri">https://doi.org/10.1086/467745</a></p>
+<p>Shavell, S. (1986). The judgment proof problem. <em>International Review of Law and Economics, 6</em>(1), 45-58. <a href="https://doi.org/10.1016/0144-8188(86)90038-4" class="uri">https://doi.org/10.1016/0144-8188(86)90038-4</a></p>
+<p>Skitka, L. J., Mosier, K. L., &amp; Burdick, M. (1999). Does automation bias decision-making? <em>International Journal of Human-Computer Studies, 51</em>(5), 991-1006. <a href="https://doi.org/10.1006/ijhc.1999.0252" class="uri">https://doi.org/10.1006/ijhc.1999.0252</a></p>
+<p>Spence, A. M. (1975). Monopoly, quality, and regulation. <em>The Bell Journal of Economics, 6</em>(2), 417-429. <a href="https://doi.org/10.2307/3003237" class="uri">https://doi.org/10.2307/3003237</a></p>
+<p>Stigler, G. J. (1971). The theory of economic regulation. <em>The Bell Journal of Economics and Management Science, 2</em>(1), 3-21. <a href="https://doi.org/10.2307/3003160" class="uri">https://doi.org/10.2307/3003160</a></p>
+<p>Stoker, G. (1998). Governance as theory: Five propositions. <em>International Social Science Journal, 50</em>(155), 17-28. <a href="https://doi.org/10.1111/1468-2451.00106" class="uri">https://doi.org/10.1111/1468-2451.00106</a></p>
+<p>Suzor, N. (2018). Digital constitutionalism: Using the rule of law to evaluate the legitimacy of governance by platforms. <em>Social Media + Society, 4</em>(3). <a href="https://doi.org/10.1177/2056305118787812" class="uri">https://doi.org/10.1177/2056305118787812</a></p>
+<p>Suzor, N. P. (2019). <em>Lawless: The secret rules that govern our digital lives</em>. Cambridge University Press. <a href="https://doi.org/10.1017/9781108666428" class="uri">https://doi.org/10.1017/9781108666428</a></p>
+<p>Tirole, J. (1986). Hierarchies and bureaucracies: On the role of collusion in organizations. <em>Journal of Law, Economics, &amp; Organization, 2</em>(2), 181-214. <a href="https://doi.org/10.1093/oxfordjournals.jleo.a036907" class="uri">https://doi.org/10.1093/oxfordjournals.jleo.a036907</a></p>
+<p>Tirole, J. (1994). The internal organization of government. <em>Oxford Economic Papers, 46</em>(1), 1-29. <a href="https://doi.org/10.1093/oxfordjournals.oep.a042114" class="uri">https://doi.org/10.1093/oxfordjournals.oep.a042114</a></p>
+<p>Tsebelis, G. (1989). The abuse of probability in political analysis: The Robinson Crusoe fallacy. <em>American Political Science Review, 83</em>(1), 77-91. <a href="https://doi.org/10.2307/1956435" class="uri">https://doi.org/10.2307/1956435</a></p>
+<p>Urban, J. M., Karaganis, J., &amp; Schofield, B. (2016). <em>Notice and takedown in everyday practice</em> (UC Berkeley Public Law Research Paper No.&nbsp;2755628). SSRN. <a href="https://doi.org/10.2139/ssrn.2755628" class="uri">https://doi.org/10.2139/ssrn.2755628</a></p>
+<p>Văn Thị Hồng Nhung. (2026). Trách nhiệm giải trình về các quyết định và hệ quả của hệ thống trí tuệ nhân tạo theo Luật Trí tuệ nhân tạo Việt Nam năm 2025. <em>Tạp chí Khoa học Pháp lý Việt Nam</em>, (05/201), 52-61. <a href="https://doi.org/10.70236/khplvn.659" class="uri">https://doi.org/10.70236/khplvn.659</a></p>
+<p>Veale, M., &amp; Zuiderveen Borgesius, F. (2021). Demystifying the Draft EU Artificial Intelligence Act: Analysing the good, the bad, and the unclear elements of the proposed approach. <em>Computer Law Review International, 22</em>(4), 97-112. <a href="https://doi.org/10.9785/cri-2021-220402" class="uri">https://doi.org/10.9785/cri-2021-220402</a></p>
+<p>Viện Chiến lược Chuyển đổi số. (2023). <em>Thúc đẩy tiến trình chuyển đổi số quốc gia</em>. Nhà xuất bản Chính trị quốc gia Sự thật.</p>
+<p>Viljoen, S. (2021). A relational theory of data governance. <em>The Yale Law Journal, 131</em>(2), 573-654.</p>
+<p>Võ Thị Thanh Linh, &amp; Nguyễn Thị Diễm Quỳnh. (2026). Kiểm soát hành vi cạnh tranh không lành mạnh trong kinh doanh trên nền tảng số tại Việt Nam: Thực trạng pháp luật và kiến nghị hoàn thiện. <em>Tạp chí Nghiên cứu Lập pháp, 13</em>(520), 33-42. <a href="https://lapphap.vn/kiem-soat-hanh-vi-canh-tranh-khong-lanh-manh-trong-kinh-doanh-tren-nen-tang-so-tai-viet-nam-thuc-trang-phap-luat-va-kien-nghi-hoan-thien-10439418.html" class="uri">https://lapphap.vn/kiem-soat-hanh-vi-canh-tranh-khong-lanh-manh-trong-kinh-doanh-tren-nen-tang-so-tai-viet-nam-thuc-trang-phap-luat-va-kien-nghi-hoan-thien-10439418.html</a></p>
+<p>Vũ Công Giao (Chủ biên). (2022). <em>Vận dụng các nguyên tắc của quản trị nhà nước tốt vào đổi mới quản lý nhà nước ở Việt Nam hiện nay</em>. Nhà xuất bản Chính trị quốc gia Sự thật.</p>
+<p>Vũ Công Giao, &amp; Nguyễn Văn Quân. (2019). Chính phủ điện tử và quản trị nhà nước hiện đại. <em>Tạp chí Khoa học Đại học Quốc gia Hà Nội: Luật học, 35</em>(3), 43-52. <a href="https://doi.org/10.25073/2588-1167/vnuls.4202" class="uri">https://doi.org/10.25073/2588-1167/vnuls.4202</a></p>
+<p>Wachter, S., Mittelstadt, B., &amp; Russell, C. (2021). Why fairness cannot be automated: Bridging the gap between EU non-discrimination law and AI. <em>Computer Law &amp; Security Review, 41</em>, 105567. <a href="https://doi.org/10.1016/j.clsr.2021.105567" class="uri">https://doi.org/10.1016/j.clsr.2021.105567</a></p>
+<p>Waldman, A. E. (2020). Privacy law’s false promise. <em>Washington University Law Review, 97</em>(3), 773-834. <a href="https://repository.library.washu.edu/law_lawreview/vol97/iss3/7" class="uri">https://repository.library.washu.edu/law_lawreview/vol97/iss3/7</a></p>
+<p>Waldman, A. E. (2021). <em>Industry unbound: The inside story of privacy, data, and corporate power</em>. Cambridge University Press. <a href="https://doi.org/10.1017/9781108591386" class="uri">https://doi.org/10.1017/9781108591386</a></p>
+<p>Wendehorst, C. (2020). Strict liability for AI and other emerging technologies. <em>Journal of European Tort Law, 11</em>(2), 150-180. <a href="https://doi.org/10.1515/jetl-2020-0140" class="uri">https://doi.org/10.1515/jetl-2020-0140</a></p>
+<p>Wilson, J. Q. (1989). <em>Bureaucracy: What government agencies do and why they do it</em>. Basic Books.</p>
+<p>Wright, J. D., Dorsey, E., Klick, J., &amp; Rybnicek, J. M. (2019). Requiem for a paradox: The dubious rise and inevitable fall of hipster antitrust. <em>Arizona State Law Journal, 51</em>(1), 293-369.</p>
+<p>Yeung, K. (2017). ‘Hypernudge’: Big data as a mode of regulation by design. <em>Information, Communication &amp; Society, 20</em>(1), 118-136. <a href="https://doi.org/10.1080/1369118X.2016.1186713" class="uri">https://doi.org/10.1080/1369118X.2016.1186713</a></p>
+<p>Yeung, K. (2018). Algorithmic regulation: A critical interrogation. <em>Regulation &amp; Governance, 12</em>(4), 505-523. <a href="https://doi.org/10.1111/rego.12158" class="uri">https://doi.org/10.1111/rego.12158</a></p>
+<p>Zetzsche, D. A., Buckley, R. P., Barberis, J. N., &amp; Arner, D. W. (2017). Regulating a revolution: From regulatory sandboxes to smart regulation. <em>Fordham Journal of Corporate &amp; Financial Law, 23</em>(1), 31-103.</p>
+<p>Zittrain, J. (2008). <em>The future of the internet and how to stop it</em>. Yale University Press.</p>
+<p>Zuboff, S. (2019). <em>The age of surveillance capitalism: The fight for a human future at the new frontier of power</em>. PublicAffairs.</p>
+</section>
+<section id="b.-báo-cáo-và-khung-chính-sách-của-tổ-chức" class="level2">
+<h2 class="anchored" data-anchor-id="b.-báo-cáo-và-khung-chính-sách-của-tổ-chức">B. Báo cáo và khung chính sách của tổ chức</h2>
+<p>Appaya, S., Gradstein, H. L., &amp; Haji, M. (2020). <em>Global experiences from regulatory sandboxes</em> (Fintech Note No.&nbsp;8). World Bank.</p>
+<p>Association of Southeast Asian Nations [ASEAN]. (2024). <em>ASEAN guide on AI governance and ethics</em>.</p>
+<p>Autoriteit Persoonsgegevens. (2020, 16 tháng 7). <em>Belastingdienst/Toeslagen: De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag</em> [báo cáo điều tra z2018-22445, gửi Hạ viện kèm Kamerstuk 31 066, nr. 683]. <a href="https://zoek.officielebekendmakingen.nl/blg-945542.pdf" class="uri">https://zoek.officielebekendmakingen.nl/blg-945542.pdf</a></p>
+<p>Bộ Khoa học và Công nghệ. (2026b, 3 tháng 7). 46 hệ thống AI được xếp vào nhóm rủi ro cao, phải quản lý nghiêm ngặt. <em>Cổng thông tin điện tử Bộ Khoa học và Công nghệ</em>. <a href="https://mst.gov.vn/46-he-thong-ai-duoc-xep-vao-nhom-rui-ro-cao-phai-quan-ly-nghiem-ngat-197260703152945179.htm" class="uri">https://mst.gov.vn/46-he-thong-ai-duoc-xep-vao-nhom-rui-ro-cao-phai-quan-ly-nghiem-ngat-197260703152945179.htm</a></p>
+<p>Bộ Khoa học và Công nghệ. (2026c, 29 tháng 8). Việt Nam đặt mục tiêu đến năm 2030 kinh tế AI đạt 6% GDP. <em>Cổng thông tin điện tử Bộ Khoa học và Công nghệ</em>. <a href="https://mst.gov.vn/viet-nam-dat-muc-tieu-den-nam-2030-kinh-te-ai-dat-6-gdp-197260828222657306.htm" class="uri">https://mst.gov.vn/viet-nam-dat-muc-tieu-den-nam-2030-kinh-te-ai-dat-6-gdp-197260828222657306.htm</a></p>
+<p>Bộ Nội vụ. (2026a). <em>Báo cáo tóm tắt kết quả Chỉ số cải cách hành chính năm 2025 của các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương (PAR INDEX 2025)</em> [công bố 11/5/2026]. <a href="http://caicachhanhchinh.gov.vn/storage/uploads/national/file/2026/IKSJC_20260512103246.pdf" class="uri">http://caicachhanhchinh.gov.vn/storage/uploads/national/file/2026/IKSJC_20260512103246.pdf</a></p>
+<p>Bộ Nội vụ. (2026b). <em>Báo cáo Chỉ số cải cách hành chính năm 2025 (PAR INDEX 2025)</em> [công bố 11/5/2026]. <a href="http://caicachhanhchinh.gov.vn/storage/uploads/national/file/2026/zQmED_20260512103340.pdf" class="uri">http://caicachhanhchinh.gov.vn/storage/uploads/national/file/2026/zQmED_20260512103340.pdf</a></p>
+<p>Cabinet Office, Government of Japan. (2016). <em>The 5th Science and Technology Basic Plan</em>.</p>
+<p>Catena-X Automotive Network. (2026, 22 tháng 7). <em>Catena-X launches world’s first cross-border automotive industry data ecosystem between China and Europe</em>. <a href="https://catena-x.net/news/catena-x-launches-worlds-first-cross-border-automotive-industry-data-ecosystem-between-china-and-europe/" class="uri">https://catena-x.net/news/catena-x-launches-worlds-first-cross-border-automotive-industry-data-ecosystem-between-china-and-europe/</a></p>
+<p>Catena-X Automotive Network. (không ghi năm). <em>CX-0018 Dataspace Connectivity</em> (v4.2, CX-Titan) [truy cập ngày 17/11/2026]. <a href="https://catenax-ev.github.io/docs/standards/CX-0018-DataspaceConnectivity" class="uri">https://catenax-ev.github.io/docs/standards/CX-0018-DataspaceConnectivity</a></p>
+<p>CECODES, RTA, &amp; UNDP. (2024). <em>Chỉ số Hiệu quả Quản trị và Hành chính công cấp tỉnh ở Việt Nam (PAPI): Đo lường từ kinh nghiệm thực tiễn của người dân, năm 2023</em> [Báo cáo nghiên cứu chính sách chung của Trung tâm Nghiên cứu phát triển và Hỗ trợ cộng đồng, Công ty Phân tích Thời gian thực và Chương trình Phát triển Liên Hợp Quốc]. <a href="https://www.undp.org/sites/g/files/zskgke326/files/2024-04/papi2023_report_vie-1.pdf" class="uri">https://www.undp.org/sites/g/files/zskgke326/files/2024-04/papi2023_report_vie-1.pdf</a></p>
+<p>Code for Japan. (không ghi năm). <em>GovTech Program</em>. <a href="https://www.code4japan.org/en/activity/govtech" class="uri">https://www.code4japan.org/en/activity/govtech</a></p>
+<p>Coimisiún na Meán. (2025). <em>Appeals Centre Europe: Information note</em> [bản thông tin về tổ chức giải quyết tranh chấp ngoài tòa án được chứng nhận theo Điều 21 Đạo luật Dịch vụ Số ngày 26/9/2024]. <a href="https://www.cnam.ie/app/uploads/2025/05/ACE-Info-Note-final-version-English-for-website.pdf" class="uri">https://www.cnam.ie/app/uploads/2025/05/ACE-Info-Note-final-version-English-for-website.pdf</a></p>
+<p>Crémer, J., de Montjoye, Y.-A., &amp; Schweitzer, H. (2019). <em>Competition policy for the digital era</em>. Publications Office of the European Union. <a href="https://doi.org/10.2763/407537" class="uri">https://doi.org/10.2763/407537</a></p>
+<p>Del Giovane, C., Ferencz, J., &amp; López González, J. (2023). <em>The nature, evolution and potential implications of data localisation measures</em> (OECD Trade Policy Papers No.&nbsp;278). OECD Publishing. <a href="https://doi.org/10.1787/179f718a-en" class="uri">https://doi.org/10.1787/179f718a-en</a></p>
+<p>Digital Agency, Government of Japan. (2026, 17 tháng 8). <em>Anarogu kisei minaoshi no torikumi jōkyō</em> [Tình hình rà soát quy định phi số; số liệu đến 31/5/2026; công bố trên trang Efforts to review analog regulations]. <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/34a225ed-03be-4408-b00d-f9b88a5a2543/495f1059/20260817_policies_digital-extraordinary-administrative-research-committee_01.pdf" class="uri">https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/34a225ed-03be-4408-b00d-f9b88a5a2543/495f1059/20260817_policies_digital-extraordinary-administrative-research-committee_01.pdf</a></p>
+<p>Digital Regulation Cooperation Forum. (2021, 10 tháng 3). <em>Digital Regulation Cooperation Forum: Plan of work for 2021 to 2022</em>. GOV.UK. <a href="https://www.gov.uk/government/publications/digital-regulation-cooperation-forum-workplan-202122/digital-regulation-cooperation-forum-plan-of-work-for-2021-to-2022" class="uri">https://www.gov.uk/government/publications/digital-regulation-cooperation-forum-workplan-202122/digital-regulation-cooperation-forum-plan-of-work-for-2021-to-2022</a></p>
+<p>Digital Regulation Cooperation Forum. (2024, 22 tháng 4). <em>The DRCF launches informal advice service to support innovation and enable economic growth</em> [Thông cáo báo chí]. <a href="https://www.drcf.org.uk/publications/press-releases/the-drcf-launches-informal-advice-service-to-support-innovation-and-enable-economic-growth" class="uri">https://www.drcf.org.uk/publications/press-releases/the-drcf-launches-informal-advice-service-to-support-innovation-and-enable-economic-growth</a></p>
+<p>European Commission. (2017, 27 tháng 6). <em>Antitrust: Commission fines Google €2.42 billion for abusing dominance as search engine by giving illegal advantage to own comparison shopping service</em> [Thông cáo báo chí IP/17/1784, vụ AT.39740].</p>
+<p>European Commission. (2020). <em>Guidance on apps supporting the fight against COVID 19 pandemic in relation to data protection</em> (2020/C 124 I/01). <em>Official Journal of the European Union</em>, C 124 I, 17/4/2020, 1-9.</p>
+<p>European Commission. (2024, 7 tháng 3). <em>Designated gatekeepers must now comply with all obligations under the Digital Markets Act</em>. <a href="https://digital-markets-act.ec.europa.eu/designated-gatekeepers-must-now-comply-all-obligations-under-digital-markets-act-2024-03-07_en" class="uri">https://digital-markets-act.ec.europa.eu/designated-gatekeepers-must-now-comply-all-obligations-under-digital-markets-act-2024-03-07_en</a></p>
+<p>European Commission. (2025a). <em>The Code of Conduct on Disinformation</em> [được công nhận là bộ quy tắc ứng xử theo Điều 45 Đạo luật Dịch vụ Số ngày 13/2/2025, áp dụng từ 1/7/2025]. <a href="https://digital-strategy.ec.europa.eu/en/policies/code-conduct-disinformation" class="uri">https://digital-strategy.ec.europa.eu/en/policies/code-conduct-disinformation</a></p>
+<p>European Commission. (2025b, 23 tháng 4). <em>Commission finds Apple and Meta in breach of the Digital Markets Act</em> [Thông cáo báo chí IP/25/1085].</p>
+<p>European Commission. (2025c). <em>General-purpose AI code of practice</em>. <a href="https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai" class="uri">https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai</a></p>
+<p>European Commission. (2025d, 5 tháng 9). <em>Commission fines Google €2.95 billion over abusive practices in online advertising technology</em> [Thông cáo báo chí IP/25/1992; quyết định theo Điều 102 TFEU trong vụ AT.40670 Google - Adtech]. <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1992" class="uri">https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1992</a></p>
+<p>European Commission. (2025e, 5 tháng 12). <em>Commission fines X €120 million under the Digital Services Act</em> [Thông cáo báo chí IP/25/2934].</p>
+<p>European Commission. (2025f, 19 tháng 11). <em>Proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/679, (EU) 2018/1724, (EU) 2018/1725, (EU) 2023/2854 and Directives 2002/58/EC, (EU) 2022/2555 and (EU) 2022/2557 as regards the simplification of the digital legislative framework, and repealing Regulations (EU) 2018/1807, (EU) 2019/1150, (EU) 2022/868, and Directive (EU) 2019/1024 (Digital Omnibus)</em> (COM(2025) 837 final; thủ tục 2025/0360(COD), chưa thông qua tới 28/11/2026). <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837" class="uri">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837</a></p>
+<p>European Commission. (2026a, 28 tháng 5). <em>Commission fines Temu €200 million for breaching the Digital Services Act</em> [Thông cáo báo chí IP/26/1178].</p>
+<p>European Commission. (2026b, 25 tháng 6). <em>Commission reaches preliminary position that Amazon’s and Microsoft’s market leading cloud services should be designated under the DMA</em> [Thông cáo báo chí IP/26/1444]. <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1444" class="uri">https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1444</a></p>
+<p>European Commission. (2026c, 23 tháng 7). <em>Commission fines Google €890 million for breaches of the Digital Markets Act</em> [Thông cáo báo chí IP/26/1670; 460 triệu euro về tự ưu đãi trên Google Search (vụ DMA.100193, Điều 6(5)) và 430 triệu euro về hạn chế dẫn hướng trên Google Play (Điều 5(4))]. <a href="https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en" class="uri">https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en</a> <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1670" class="uri">https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1670</a></p>
+<p>European Commission. (2026d). <em>DSA Transparency Database</em> [cơ sở dữ liệu bản nêu lý do theo Điều 24(5) Đạo luật Dịch vụ Số; số liệu là bộ đếm trên trang chủ cho 180 ngày, theo bản lưu Internet Archive ngày 22/9/2026: 3.971.490.626 bản nêu lý do, 373 nền tảng đang hoạt động, 43% quyết định hoàn toàn tự động; bộ đếm cuốn chiếu nên con số đổi theo ngày; &lt;http://web.archive.org/web/20260922025620/https://transparency.dsa.ec.europa.eu/]&gt;. <a href="https://transparency.dsa.ec.europa.eu/" class="uri">https://transparency.dsa.ec.europa.eu/</a></p>
+<p>European Commission, High-Level Expert Group on Artificial Intelligence [HLEG]. (2019). <em>Ethics guidelines for trustworthy AI</em>.</p>
+<p>European Consumer Organisation [BEUC]. (2026, 17 tháng 3). <em>Meta’s latest consent-for-ads model still unlawful according to consumer groups’ analysis</em> [Thông cáo báo chí BEUC-PR-2026-006]. <a href="https://www.beuc.eu/press-releases/metas-latest-consent-ads-model-still-unlawful-according-consumer-groups-analysis" class="uri">https://www.beuc.eu/press-releases/metas-latest-consent-ads-model-still-unlawful-according-consumer-groups-analysis</a></p>
+<p>Furman, J., Coyle, D., Fletcher, A., McAuley, D., &amp; Marsden, P. (2019). <em>Unlocking digital competition: Report of the Digital Competition Expert Panel</em>. HM Treasury. <a href="https://assets.publishing.service.gov.uk/media/5c88150ee5274a230219c35f/unlocking_digital_competition_furman_review_web.pdf" class="uri">https://assets.publishing.service.gov.uk/media/5c88150ee5274a230219c35f/unlocking_digital_competition_furman_review_web.pdf</a></p>
+<p>G20. (2023). <em>G20 New Delhi Leaders’ Declaration</em> (9-10/9/2023, đoạn 55-56). <a href="https://www.consilium.europa.eu/media/66739/g20-new-delhi-leaders-declaration.pdf" class="uri">https://www.consilium.europa.eu/media/66739/g20-new-delhi-leaders-declaration.pdf</a></p>
+<p>G7. (2023, 30 tháng 10). <em>Hiroshima Process international code of conduct for organizations developing advanced AI systems</em>.</p>
+<p>G7. (2025, 28 tháng 6). <em>G7 statement on global minimum taxes</em>. <a href="https://g7.canada.ca/en/news-and-media/news/g7-statement-on-global-minimum-taxes" class="uri">https://g7.canada.ca/en/news-and-media/news/g7-statement-on-global-minimum-taxes</a></p>
+<p>Google. (2016). <em>Transparency report: Requests to remove content due to copyright</em> [số liệu tuần đầu tháng 3/2016, dẫn theo Statista 7/3/2016]. <a href="https://transparencyreport.google.com/copyright/overview" class="uri">https://transparencyreport.google.com/copyright/overview</a></p>
+<p>Headquarters for Digital Market Competition. (2023, 16 tháng 6). <em>Competition assessment of the mobile ecosystem final report: Summary</em> (bản dịch tạm). Cabinet Secretariat, Japan. <a href="https://www.cas.go.jp/jp/seisakukaigi/digitalmarket/pdf_e/documents_230616.pdf" class="uri">https://www.cas.go.jp/jp/seisakukaigi/digitalmarket/pdf_e/documents_230616.pdf</a></p>
+<p>Industrial Control Systems Cyber Emergency Response Team [ICS-CERT]. (2016, 25 tháng 2). <em>Cyber-attack against Ukrainian critical infrastructure</em> (Alert IR-ALERT-H-16-056-01). U.S. Department of Homeland Security. <a href="https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01" class="uri">https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01</a></p>
+<p>Infocomm Media Development Authority [IMDA], &amp; Personal Data Protection Commission [PDPC]. (2020). <em>Model artificial intelligence governance framework</em> (ấn bản 2). Singapore.</p>
+<p>Information-technology Promotion Agency, Japan [IPA]. (2020, 15 tháng 5). <em>Thành lập Trung tâm Thiết kế Kiến trúc Số</em> [thông cáo báo chí]. <a href="https://www.ipa.go.jp/en/about/org/dadc/index.html" class="uri">https://www.ipa.go.jp/en/about/org/dadc/index.html</a></p>
+<p>Innovation Platform Agency, Japan [IPA]. (2026a, 5 tháng 6). <em>Burando aidentiti no sasshin ni tsuite</em> [Về việc đổi mới bộ nhận diện thương hiệu; thông cáo báo chí; tên tiếng Anh mới, tên tiếng Nhật và chữ viết tắt IPA giữ nguyên]. <a href="https://www.ipa.go.jp/pressrelease/2026/press20260605-2.html" class="uri">https://www.ipa.go.jp/pressrelease/2026/press20260605-2.html</a></p>
+<p>Innovation Platform Agency, Japan [IPA]. (2026b, 3 tháng 8). <em>Dejitaru &amp; AI shisutemuzu dezain sentā o setsuritsu</em> [Thành lập Trung tâm Thiết kế Hệ thống Số và Trí tuệ nhân tạo; thông cáo báo chí; ngày thành lập 1/8/2026; hợp nhất Trung tâm Thiết kế Kiến trúc Số, Trung tâm Hạ tầng số và Ban Chuyển đổi số]. <a href="https://www.ipa.go.jp/pressrelease/2026/press20260803-2.html" class="uri">https://www.ipa.go.jp/pressrelease/2026/press20260803-2.html</a></p>
+<p>International Data Spaces Association. (2021, 9 tháng 9). <em>Into uncharted territory</em>. <a href="https://internationaldataspaces.org/?p=28506" class="uri">https://internationaldataspaces.org/?p=28506</a></p>
+<p>International Organization for Standardization &amp; International Electrotechnical Commission [ISO &amp; IEC]. (2023). <em>ISO/IEC 42001:2023 Information technology, Artificial intelligence, Management system</em> (ấn bản 1, 18/12/2023). <a href="https://webstore.iec.ch/publication/90574" class="uri">https://webstore.iec.ch/publication/90574</a></p>
+<p>Japan Fair Trade Commission. (2019, 17 tháng 12). <em>Guidelines concerning abuse of a superior bargaining position in transactions between digital platform operators and consumers that provide personal information, etc.</em> (bản dịch tạm). <a href="https://www.jftc.go.jp/en/pressreleases/yearly-2019/December/191217DPconsumerGL.pdf" class="uri">https://www.jftc.go.jp/en/pressreleases/yearly-2019/December/191217DPconsumerGL.pdf</a></p>
+<p>Japan Fair Trade Commission. (2025). <em>Guidelines concerning the Act on Promotion of Competition for Specified Smartphone Software</em> (bản dịch tạm) [Luật số 58 năm 2024, thi hành đầy đủ từ 18/12/2025]. <a href="https://www.jftc.go.jp/file/MSCA_Guidelines_tentative_translation.pdf" class="uri">https://www.jftc.go.jp/file/MSCA_Guidelines_tentative_translation.pdf</a></p>
+<p>Leslie, D. (2019). <em>Understanding artificial intelligence ethics and safety: A guide for the responsible design and implementation of AI systems in the public sector</em>. Alan Turing Institute. <a href="https://doi.org/10.5281/zenodo.3240529" class="uri">https://doi.org/10.5281/zenodo.3240529</a></p>
+<p>Liên đoàn Thương mại và Công nghiệp Việt Nam [VCCI]. (2026). <em>Báo cáo Kinh tế tư nhân Việt Nam 2025</em> [gồm kết quả Chỉ số Năng lực cạnh tranh cấp tỉnh PCI 2025]. Nhà xuất bản Đại học Kinh tế Quốc dân. <a href="https://pcivietnam.vn/data_pci_file/general_file/1779092272-05.%20Bao%20cao%20PCI%202025.pdf" class="uri">https://pcivietnam.vn/data_pci_file/general_file/1779092272-05.%20Bao%20cao%20PCI%202025.pdf</a></p>
+<p>Liên Hợp Quốc, Đại hội đồng. (2024). <em>Nghị quyết A/RES/78/265: Nắm bắt cơ hội của các hệ thống trí tuệ nhân tạo an toàn, bảo mật và đáng tin cậy vì phát triển bền vững</em> (thông qua 21/3/2024).</p>
+<p>Matsumoto, T., &amp; Ema, A. (2020). <em>RCModel, a risk chain model for risk reduction in AI services</em>. University of Tokyo.</p>
+<p>Ministry of Economy, Trade and Industry [METI]. (2020). <em>Governance innovation: Redesigning law and architecture for Society 5.0</em> [bản tiếng Anh, 13/7/2020]. <a href="https://www.meti.go.jp/shingikai/mono_info_service/governance_model_kento/pdf/20200713_2.pdf" class="uri">https://www.meti.go.jp/shingikai/mono_info_service/governance_model_kento/pdf/20200713_2.pdf</a></p>
+<p>Ministry of Economy, Trade and Industry [METI]. (2021). <em>Governance innovation ver. 2: A guide to designing and implementing agile governance</em> [bản tiếng Anh, 30/7/2021]. <a href="https://www.meti.go.jp/shingikai/mono_info_service/governance_model_kento/pdf/20210730_2.pdf" class="uri">https://www.meti.go.jp/shingikai/mono_info_service/governance_model_kento/pdf/20210730_2.pdf</a></p>
+<p>Ministry of Economy, Trade and Industry [METI]. (2022). <em>Agile governance update: How governments, businesses and civil society can create a better world by reimagining governance</em> [Governance Innovation Ver. 3; Study Group on New Governance Models in Society 5.0; công bố 8/8/2022]. <a href="https://www.meti.go.jp/shingikai/mono_info_service/governance_model_kento/pdf/20220808_2.pdf" class="uri">https://www.meti.go.jp/shingikai/mono_info_service/governance_model_kento/pdf/20220808_2.pdf</a></p>
+<p>Ministry of Health Singapore. (2023, 9 tháng 2). <em>Singapore to exit acute phase of pandemic</em> [Thông cáo báo chí]. <a href="https://www.moh.gov.sg/newsroom/singapore-to-exit-acute-phase-of-pandemic" class="uri">https://www.moh.gov.sg/newsroom/singapore-to-exit-acute-phase-of-pandemic</a></p>
+<p>Ministry of Home Affairs Singapore. (2021, 2 tháng 2). <em>COVID-19 (Temporary Measures) (Amendment) Bill: Wrap-up speech by Mr Desmond Tan, Minister of State</em> [Bài phát biểu tại Quốc hội]. <a href="https://www.mha.gov.sg/media\-room/newsroom/covid\-19\-\-temporary\-measures\-\-\-amendment\-\-bill\-\-\-wrap\-up\-speech\-by\-mr\-desmond\-tan\-minister\-of\-state\-ministry\-of\-home\-affairs\-and\-ministry\-of\-sustainability\-and\-the\-environment/" class="uri">https://www.mha.gov.sg/media\-room/newsroom/covid\-19\-\-temporary\-measures\-\-\-amendment\-\-bill\-\-\-wrap\-up\-speech\-by\-mr\-desmond\-tan\-minister\-of\-state\-ministry\-of\-home\-affairs\-and\-ministry\-of\-sustainability\-and\-the\-environment/</a></p>
+<p>Ministry of Internal Affairs and Communications [MIC]. (2019). <em>AI utilization guidelines: Practical reference for AI utilization</em> (bản dịch tạm, 9/8/2019). <a href="https://www.soumu.go.jp/main_content/000658284.pdf" class="uri">https://www.soumu.go.jp/main_content/000658284.pdf</a></p>
+<p>National Association of Regulatory Utility Commissioners [NARUC]. (2021). <em>State approaches to intervenor compensation</em> [FTI Consulting soạn cho NARUC]. <a href="https://www.eli.org/sites/default/files/files-general/Intervenor%20Compensation%20-%20NARUC%20State%20Approaches%20to%20Intervenor%20Compensation.pdf" class="uri">https://www.eli.org/sites/default/files/files-general/Intervenor%20Compensation%20-%20NARUC%20State%20Approaches%20to%20Intervenor%20Compensation.pdf</a></p>
+<p>National Institute of Standards and Technology [NIST]. (2019). <em>U.S. leadership in AI: A plan for federal engagement in developing technical standards and related tools</em>. U.S. Department of Commerce.</p>
+<p>National Institute of Standards and Technology [NIST]. (2023). <em>Artificial intelligence risk management framework (AI RMF 1.0)</em> (NIST AI 100-1). U.S. Department of Commerce. <a href="https://doi.org/10.6028/NIST.AI.100-1" class="uri">https://doi.org/10.6028/NIST.AI.100-1</a></p>
+<p>National Institute of Standards and Technology [NIST]. (2024). <em>Artificial intelligence risk management framework: Generative artificial intelligence profile</em> (NIST AI 600-1). <a href="https://doi.org/10.6028/NIST.AI.600-1" class="uri">https://doi.org/10.6028/NIST.AI.600-1</a></p>
+<p>National New Generation Artificial Intelligence Governance Expert Committee. (2019). <em>Governance principles for a new generation of artificial intelligence: Develop responsible artificial intelligence</em>. Ministry of Science and Technology of the People’s Republic of China.</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2024b, 26 tháng 9). Thanh toán không dùng tiền mặt tiếp tục gặt hái những “trái ngọt”. <em>Cổng thông tin điện tử Ngân hàng Nhà nước Việt Nam</em>. <a href="https://sbv.gov.vn/en/w/sbv615685" class="uri">https://sbv.gov.vn/en/w/sbv615685</a></p>
+<p>Ngân hàng Nhà nước Việt Nam. (2025b, 31 tháng 12). <em>Thông cáo báo chí về việc ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số 50/2024/TT-NHNN</em>. <a href="https://www.sbv.gov.vn/documents/20117/4269594/thong_cao_bao_chi_tt_50_v1_b6e0_0501.signed-1.pdf.pdf/05f4b2d5-310b-3594-e034-d9627a093cef" class="uri">https://www.sbv.gov.vn/documents/20117/4269594/thong_cao_bao_chi_tt_50_v1_b6e0_0501.signed-1.pdf.pdf/05f4b2d5-310b-3594-e034-d9627a093cef</a></p>
+<p>Ngân hàng Nhà nước Việt Nam. (2025d, 19 tháng 11). Thanh toán QR Code: Minh bạch và trải nghiệm không giới hạn. <em>Cổng thông tin điện tử Ngân hàng Nhà nước Việt Nam</em>. <a href="https://sbv.gov.vn/en/w/thanh-toán-qr-code-minh-bạch-và-trải-nghiệp-không-giới-hạn" class="uri">https://sbv.gov.vn/en/w/thanh-toán-qr-code-minh-bạch-và-trải-nghiệp-không-giới-hạn</a></p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2013). <em>Recommendation of the Council concerning Guidelines governing the Protection of Privacy and Transborder Flows of Personal Data</em> (OECD/LEGAL/0188; thông qua 23/9/1980, sửa đổi 11/7/2013). <a href="https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0188" class="uri">https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0188</a></p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2019). <em>Recommendation of the Council on Artificial Intelligence</em>.</p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2021a). <em>Recommendation of the Council for agile regulatory governance to harness innovation</em> (OECD/LEGAL/0464, thông qua 6/10/2021).</p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2021b). <em>Statement on a two-pillar solution to address the tax challenges arising from the digitalisation of the economy</em> (Khung bao trùm OECD/G20 về BEPS, 8/10/2021).</p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2021c). <em>Tax challenges arising from the digitalisation of the economy: Global anti-base erosion model rules (Pillar Two)</em>. OECD Publishing. <a href="https://doi.org/10.1787/782bac33-en" class="uri">https://doi.org/10.1787/782bac33-en</a></p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2025a). <em>Regulatory sandbox toolkit</em>. OECD Publishing. <a href="https://doi.org/10.1787/de36fa62-en" class="uri">https://doi.org/10.1787/de36fa62-en</a></p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2025b). <em>Agile mechanisms for responsible technology development</em> (OECD Science, Technology and Industry Policy Papers No. 176). OECD Publishing. <a href="https://doi.org/10.1787/2a35358e-en" class="uri">https://doi.org/10.1787/2a35358e-en</a></p>
+<p>Organisation for Economic Co-operation and Development [OECD]. (2026). <em>Tax challenges arising from the digitalisation of the economy: Global anti-base erosion model rules (Pillar Two), side-by-side package</em> [Khung bao trùm OECD/G20 về BEPS thông qua ngày 5/1/2026]. OECD. <a href="https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/side-by-side-package.pdf" class="uri">https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/side-by-side-package.pdf</a></p>
+<p>Organisation for Economic Co-operation and Development [OECD], &amp; Korea Development Institute [KDI]. (2021). <em>Case studies on the regulatory challenges raised by innovation and the regulatory responses</em>. OECD Publishing.</p>
+<p>Press Information Bureau. (2025, 24 tháng 3). <em>Advancing cashless India: ₹1,500 cr incentive scheme for low-value BHIM-UPI transactions</em>. Ministry of Finance, Government of India. <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025324525401.pdf" class="uri">https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025324525401.pdf</a></p>
+<p>Saito, Y. (2020). <em>Strategies of Digital Architecture Design Center to achieve Society 5.0</em> [bài trình bày tại CEATEC 2020]. Information-technology Promotion Agency, Japan. <a href="https://www.ipa.go.jp/dadc/en/seminar/pdf/ceatec2020_dadcstrategy_EN.pdf" class="uri">https://www.ipa.go.jp/dadc/en/seminar/pdf/ceatec2020_dadcstrategy_EN.pdf</a></p>
+<p>Smart Nation and Digital Government Office. (2020, 5 tháng 6). <em>Factsheet: Enhancements to the TraceTogether application</em> [Tờ thông tin]. <a href="https://www.mddi.gov.sg/newsroom/factsheet-enhancements-to-the-tracetogether-application/" class="uri">https://www.mddi.gov.sg/newsroom/factsheet-enhancements-to-the-tracetogether-application/</a></p>
+<p>Smart Nation and Digital Government Office. (2021, 5 tháng 1). <em>Clarification on the usage of TraceTogether data (speech by Minister Vivian Balakrishnan)</em> [Bài phát biểu tại Quốc hội Singapore]. <a href="https://www.mddi.gov.sg/newsroom/20210105/" class="uri">https://www.mddi.gov.sg/newsroom/20210105/</a></p>
+<p>Stigler Committee on Digital Platforms. (2019). <em>Final report</em>. Stigler Center, University of Chicago Booth School of Business.</p>
+<p>Tokyo Metropolitan Government. (2020). <em>covid19: Tokyo COVID-19 Task Force website</em> [Mã nguồn, giấy phép MIT; kho lưu trữ từ 1/6/2023]. GitHub. <a href="https://github.com/tokyo-metropolitan-gov/covid19" class="uri">https://github.com/tokyo-metropolitan-gov/covid19</a></p>
+<p>Tweede Kamer der Staten-Generaal. (2020). <em>Ongekend onrecht</em> [báo cáo của Ủy ban điều tra Quốc hội về trợ cấp chăm sóc trẻ (Parlementaire ondervragingscommissie Kinderopvangtoeslag), trình Chủ tịch Hạ viện ngày 17/12/2020] (Kamerstuk 35 510, nr. 2, vergaderjaar 2020-2021). <a href="https://zoek.officielebekendmakingen.nl/kst-35510-2.pdf" class="uri">https://zoek.officielebekendmakingen.nl/kst-35510-2.pdf</a></p>
+<p>U.S. Department of Health, Education, and Welfare. (1973). <em>Records, computers and the rights of citizens: Report of the Secretary’s Advisory Committee on Automated Personal Data Systems</em>. <a href="https://aspe.hhs.gov/reports/records-computers-rights-citizens" class="uri">https://aspe.hhs.gov/reports/records-computers-rights-citizens</a></p>
+<p>U.S. Department of Justice, &amp; Federal Trade Commission. (2018). <em>Quality considerations in the zero-price economy: Note by the United States</em> (DAF/COMP/WD(2018)139). OECD. <a href="https://www.ftc.gov/system/files/attachments/us-submissions-oecd-2010-present-other-international-competition-fora/quality_considerations_in_digital_zero-price_markets_united_states.pdf" class="uri">https://www.ftc.gov/system/files/attachments/us-submissions-oecd-2010-present-other-international-competition-fora/quality_considerations_in_digital_zero-price_markets_united_states.pdf</a></p>
+<p>U.S. Department of Justice, &amp; Federal Trade Commission. (2023). <em>Merger guidelines</em> (ban hành 18/12/2023). <a href="https://www.justice.gov/atr/merger-guidelines" class="uri">https://www.justice.gov/atr/merger-guidelines</a></p>
+<p>U.S. Environmental Protection Agency. (2015, 18 tháng 9). <em>EPA, California notify Volkswagen of Clean Air Act violations: Carmaker allegedly used software that circumvents emissions testing for certain air pollutants</em> [Thông cáo báo chí]. <a href="https://19january2017snapshot.epa.gov/newsreleases/epa-california-notify-volkswagen-clean-air-act-violations-carmaker-allegedly-used_.html" class="uri">https://19january2017snapshot.epa.gov/newsreleases/epa-california-notify-volkswagen-clean-air-act-violations-carmaker-allegedly-used_.html</a></p>
+<p>Unique Identification Authority of India [UIDAI]. (2026, tháng 1). <em>Aadhaar offline verification handbook</em>. <a href="https://www.uidai.gov.in/images/OVSE_Playbook.pdf" class="uri">https://www.uidai.gov.in/images/OVSE_Playbook.pdf</a></p>
+<p>United Nations Development Programme [UNDP]. (2023). <em>The DPI approach: A playbook</em>. <a href="https://www.undp.org/publications/dpi-approach-playbook" class="uri">https://www.undp.org/publications/dpi-approach-playbook</a></p>
+<p>United Nations, &amp; United Nations Development Programme [UNDP]. (2024). <em>Universal DPI safeguards framework</em> (phiên bản 1.0). Văn phòng Liên Hợp Quốc về Công nghệ số và Công nghệ mới nổi. <a href="https://www.dpi-safeguards.org/" class="uri">https://www.dpi-safeguards.org/</a></p>
+<p>United Nations, High-level Advisory Body on Artificial Intelligence. (2024). <em>Governing AI for humanity: Final report</em>.</p>
+<p>World Bank. (2021). <em>Principles on identification for sustainable development: Toward the digital age</em> (ấn bản 2). World Bank.</p>
+<p>World Economic Forum [WEF]. (2018). <em>Agile governance: Reimagining policy-making in the Fourth Industrial Revolution</em>.</p>
+<p>World Economic Forum [WEF]. (2020). <em>Agile regulation for the Fourth Industrial Revolution: A toolkit for regulators</em>.</p>
+<p>World Summit on the Information Society. (2005). <em>Tunis agenda for the information society</em> (WSIS-05/TUNIS/DOC/6(Rev.1)-E). International Telecommunication Union. <a href="https://www.itu.int/net/wsis/docs2/tunis/off/6rev1.html" class="uri">https://www.itu.int/net/wsis/docs2/tunis/off/6rev1.html</a></p>
+</section>
+<section id="c.-văn-bản-pháp-luật-quốc-tế" class="level2">
+<h2 class="anchored" data-anchor-id="c.-văn-bản-pháp-luật-quốc-tế">C. Văn bản pháp luật quốc tế</h2>
+<p>Comprehensive and Progressive Agreement for Trans-Pacific Partnership [CPTPP]. (2018). Ký ngày 8/3/2018 tại Santiago, Chile; Chương 14 Thương mại điện tử (Điều 14.11, 14.13, 14.18).</p>
+<p>Council of Europe. (2024). <em>Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law</em> (CETS No.&nbsp;225), mở ký 5/9/2024; chưa có hiệu lực tại 30/11/2026.</p>
+<p>European Economic Community. (1992). <em>Council Directive 92/6/EEC of 10 February 1992 on the installation and use of speed limitation devices for certain categories of motor vehicles in the Community</em> (OJ L 57, 2/3/1992, tr. 27-28; sửa đổi bởi Directive 2002/85/EC).</p>
+<p>European Union. (2012). <em>Charter of Fundamental Rights of the European Union</em> (OJ C 326/391, 26/10/2012).</p>
+<p>European Union. (2016). <em>Regulation (EU) 2016/679, General Data Protection Regulation (GDPR)</em>.</p>
+<p>European Union. (2019a). <em>Directive (EU) 2019/790 ngày 17/4/2019 về quyền tác giả và quyền liên quan trên thị trường số chung</em>.</p>
+<p>European Union. (2019b). <em>Regulation (EU) 2019/1150 ngày 20/6/2019 về thúc đẩy công bằng và minh bạch cho người dùng doanh nghiệp của dịch vụ trung gian trực tuyến (P2B)</em>.</p>
+<p>European Union. (2022a). <em>Regulation (EU) 2022/868, Data Governance Act (DGA)</em> (áp dụng từ 24/9/2023).</p>
+<p>European Union. (2022b). <em>Regulation (EU) 2022/1925, Digital Markets Act (DMA)</em>.</p>
+<p>European Union. (2022c). <em>Regulation (EU) 2022/2065, Digital Services Act (DSA)</em>.</p>
+<p>European Union. (2023a). <em>Tuyên bố châu Âu về Quyền và Nguyên tắc số cho Thập kỷ số</em> (2023/C 23/01, OJ C 23/1, 23/1/2023).</p>
+<p>European Union. (2023b). <em>Regulation (EU) 2023/1114 ngày 31/5/2023 về thị trường tài sản mã hóa (MiCA)</em> (sửa đổi bởi Regulation (EU) 2023/2869).</p>
+<p>European Union. (2023c). <em>Regulation (EU) 2023/2854 ngày 13/12/2023 về quy tắc hài hòa cho tiếp cận và sử dụng dữ liệu công bằng (Data Act)</em> (áp dụng từ 12/9/2025).</p>
+<p>European Union. (2024a). <em>Regulation (EU) 2024/1183 ngày 11/4/2024 sửa đổi Regulation (EU) No 910/2014 về khuôn khổ Danh tính số châu Âu (eIDAS 2.0)</em>.</p>
+<p>European Union. (2024b). <em>Regulation (EU) 2024/1689, Artificial Intelligence Act (AI Act)</em> (sửa đổi bởi Regulation (EU) 2026/1744).</p>
+<p>European Union. (2024c). <em>Directive (EU) 2024/2831 ngày 23/10/2024 về cải thiện điều kiện làm việc trong lao động nền tảng</em> (hạn chuyển hóa vào nội luật: 2/12/2026).</p>
+<p>European Union. (2024d). <em>Directive (EU) 2024/2853 ngày 23/10/2024 về trách nhiệm đối với sản phẩm có khuyết tật</em> (thay thế Chỉ thị 85/374/EEC; áp dụng với sản phẩm đưa ra thị trường sau 9/12/2026).</p>
+<p>European Union. (2025). <em>Regulation (EU) 2025/327 ngày 11/2/2025 về Không gian Dữ liệu Y tế châu Âu (EHDS)</em>.</p>
+<p>European Union. (2026). <em>Regulation (EU) 2026/1744 ngày 8/7/2026 sửa đổi Regulation (EU) 2024/1689 (Digital Omnibus on AI)</em> (hiệu lực 27/7/2026; lùi mốc áp dụng với hệ thống rủi ro cao sang 2/12/2027 và 2/8/2028).</p>
+<p>Germany. (2021). <em>Gesetz gegen Wettbewerbsbeschränkungen (GWB)</em>, § 19a (sửa đổi lần thứ 10, hiệu lực 19/1/2021).</p>
+<p>Japan. (2020). <em>Act on Improving Transparency and Fairness of Specified Digital Platforms</em> (Act No.&nbsp;38 of 2020).</p>
+<p>Japan. (2024). <em>Act on Promotion of Competition for Specified Smartphone Software</em> (Act No.&nbsp;58 of 2024; thi hành đầy đủ 18/12/2025).</p>
+<p>Japan. (2025). <em>Act on the Promotion of Research, Development and Utilization of Artificial Intelligence-Related Technologies</em> (Act No.&nbsp;53 of 2025; công bố 4/6/2025, thi hành đầy đủ 1/9/2025).</p>
+<p>People’s Republic of China, Cyberspace Administration. (2025). <em>Measures for labeling AI-generated synthetic content</em> (cùng Bộ Công nghiệp và Công nghệ thông tin, Bộ Công an, Tổng cục Phát thanh truyền hình quốc gia công bố 14/3/2025; hiệu lực 1/9/2025).</p>
+<p>Presiden Republik Indonesia. (2026). <em>Peraturan Presiden Nomor 27 Tahun 2026 tentang Pelindungan Ekosistem Transportasi Berbasis Platform Digital</em> (ký và công bố 30/4/2026, Lembaran Negara Tahun 2026 Nomor 49) [đối chiếu trên bản sao văn bản; trần phí ứng dụng ở Điều 12, chuyển tiếp ở Điều 26; mức trần cho xe máy chở khách từ 1/7/2026 theo quyết định của Bộ trưởng Giao thông, theo thông cáo ngày 8/10/2026 của Bộ Thư ký Nhà nước]. <a href="https://www.setneg.go.id/baca/index/wamensesneg_bambang_beri_keterangan_terkait_perpres_perlindungan_ekosistem_transportasi_berbasis_platform_digital" class="uri">https://www.setneg.go.id/baca/index/wamensesneg_bambang_beri_keterangan_terkait_perpres_perlindungan_ekosistem_transportasi_berbasis_platform_digital</a></p>
+<p>Republic of India. (2016). <em>The Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016</em>.</p>
+<p>Republic of India. (2019). <em>The Aadhaar and Other Laws (Amendment) Act, 2019</em> (No.&nbsp;14 of 2019).</p>
+<p>Republic of Korea. (2025). <em>Framework Act on the Development of Artificial Intelligence and the Establishment of a Foundation for Trustworthiness</em> (công bố 21/1/2025; hiệu lực 22/1/2026; sửa đổi bởi Luật số 21311 công bố 20/1/2026 và Luật số 22076 công bố 20/10/2026).</p>
+<p>State of California. (2025). <em>Senate Bill 53, Transparency in Frontier Artificial Intelligence Act</em> (ký 29/9/2025).</p>
+<p>State of Colorado. (2024). <em>Senate Bill 24-205, Consumer protections for artificial intelligence</em> (ký 17/5/2024; được bãi bỏ và ban hành lại bởi Senate Bill 26-189 năm 2026).</p>
+<p>State of Colorado. (2026). <em>Senate Bill 26-189, Automated decision-making technology</em> (ký 14/5/2026). <a href="https://leg.colorado.gov/bills/sb26-189" class="uri">https://leg.colorado.gov/bills/sb26-189</a></p>
+<p>Tòa án Công lý Liên minh châu Âu. (2014). <em>Google Spain SL và Google Inc.&nbsp;kiện AEPD và Mario Costeja González</em>, vụ C-131/12, phán quyết ngày 13/5/2014.</p>
+<p>Tòa án Công lý Liên minh châu Âu. (2015). <em>Maximillian Schrems kiện Data Protection Commissioner</em>, vụ C-362/14, phán quyết ngày 6/10/2015, ECLI:EU:C:2015:650.</p>
+<p>Tòa án Công lý Liên minh châu Âu. (2019). <em>Google LLC kiện CNIL</em>, vụ C-507/17, phán quyết ngày 24/9/2019.</p>
+<p>Tòa án Công lý Liên minh châu Âu. (2023). <em>OQ kiện Land Hessen (SCHUFA Holding)</em>, vụ C-634/21, phán quyết ngày 7/12/2023.</p>
+<p>Tòa án Công lý Liên minh châu Âu. (2024). <em>Google LLC và Alphabet Inc.&nbsp;kiện Ủy ban châu Âu (Google Shopping)</em>, vụ C-48/22 P, phán quyết ngày 10/9/2024, ECLI:EU:C:2024:726.</p>
+<p>Tòa án liên bang khu vực District of Columbia, Hoa Kỳ. (2024). <em>United States v. Google LLC</em>, Civil Action No.&nbsp;20-cv-3010 (APM), bản ý kiến về trách nhiệm ngày 5/8/2024.</p>
+<p>Tòa án liên bang khu vực District of Columbia, Hoa Kỳ. (2025a). <em>United States v. Google LLC</em>, Civil Action No.&nbsp;20-cv-3010 (APM), bản ý kiến về biện pháp khắc phục ngày 2/9/2025.</p>
+<p>Tòa án liên bang khu vực District of Columbia, Hoa Kỳ. (2025b). <em>Federal Trade Commission v. Meta Platforms, Inc.</em>, Civil Action No.&nbsp;20-3590, bản ý kiến ngày 18/11/2025.</p>
+<p>Tòa án liên bang khu vực Eastern District of Virginia, Hoa Kỳ. (2026). <em>United States v. Google LLC</em>, Civil Action No.&nbsp;1:23-cv-108 (LMB/JFA), bản ý kiến về biện pháp khắc phục (ECF No.&nbsp;1858) và lệnh kèm theo (ECF No.&nbsp;1857) ngày 2/9/2026; gỡ niêm phong theo lệnh ngày 16/9/2026 (ECF No.&nbsp;1860).</p>
+<p>Tòa án quận La Haye. (2020). <em>NJCM và cộng sự kiện Nhà nước Hà Lan (vụ SyRI)</em>, ECLI:NL:RBDHA:2020:865, phán quyết ngày 5/2/2020.</p>
+<p>Tòa án Tối cao Ấn Độ. (2017). <em>Justice K.S. Puttaswamy (Retd.) và một người khác kiện Union of India và những người khác</em>, Writ Petition (Civil) No.&nbsp;494 of 2012, phán quyết ngày 24/8/2017, (2017) 10 SCC 1.</p>
+<p>Tòa án Tối cao Ấn Độ. (2018). <em>Justice K.S. Puttaswamy (Retd.) và một người khác kiện Union of India và những người khác</em> [vụ Aadhaar], phán quyết ngày 26/9/2018, (2019) 1 SCC 1.</p>
+<p>Tòa án Tối cao bang Wisconsin. (2016). <em>State v. Loomis</em>, 2016 WI 68, 371 Wis. 2d 235, 881 N.W.2d 749, vụ số 2015AP157-CR, phán quyết ngày 13/7/2016.</p>
+<p>Tòa án Tối cao Hoa Kỳ. (2018). <em>Ohio v. American Express Co.</em>, 585 U.S. 529, phán quyết ngày 25/6/2018.</p>
+<p>Tòa Tổng quát Liên minh châu Âu. (2026). <em>Vụ T-794/25: Google và Alphabet kiện Ủy ban châu Âu</em>, đơn nộp ngày 20/11/2025 (Công báo Liên minh châu Âu C/2026/185). <a href="https://eur-lex.europa.eu/eli/C/2026/185/oj" class="uri">https://eur-lex.europa.eu/eli/C/2026/185/oj</a></p>
+<p>United Kingdom. (2024). <em>Digital Markets, Competition and Consumers Act 2024</em> (2024 c.&nbsp;13; phê chuẩn 24/5/2024; Phần 1 về thị trường số có hiệu lực từ 1/1/2025).</p>
+<p>United States, President. (2025a). <em>The Organization for Economic Co-operation and Development (OECD) global tax deal (global tax deal)</em> [Memorandum, 20/1/2025]. <em>Federal Register, 90</em>(19), 8483-8484. <a href="https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02043.htm" class="uri">https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02043.htm</a></p>
+<p>United States, President. (2025b). <em>Executive Order: Ensuring a national policy framework for artificial intelligence</em> (Executive Order 14365, 11/12/2025). <em>Federal Register, 90</em>(239), 58499. <a href="https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence" class="uri">https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence</a></p>
+</section>
+<section id="d.-văn-bản-pháp-luật-và-chính-sách-việt-nam" class="level2">
+<h2 class="anchored" data-anchor-id="d.-văn-bản-pháp-luật-và-chính-sách-việt-nam">D. Văn bản pháp luật và chính sách Việt Nam</h2>
+<p>Bộ Chính trị. (2024). <em>Nghị quyết số 57-NQ/TW ngày 22/12/2024 về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia</em>.</p>
+<p>Bộ Chính trị. (2025). <em>Nghị quyết số 68-NQ/TW ngày 4/5/2025 về phát triển kinh tế tư nhân</em>.</p>
+<p>Bộ Chính trị. (2026). <em>Quy định số 215-QĐ/TW ngày 18/8/2026 sửa đổi, bổ sung Quy định số 230-QĐ/TW ngày 10/1/2025 về chức năng, nhiệm vụ, quyền hạn của Ban Chỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số</em>.</p>
+<p>Bộ Công Thương. (2026). <em>Dự thảo Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng</em> (hồ sơ lấy ý kiến, 1/6/2026). <a href="https://luatvietnam.vn/thuong-mai/du-thao-luat-sua-doi-bo-sung-luat-thuong-mai-canh-tranh-quan-ly-ngoai-thuong-bao-ve-quyen-loi-tieu-dung-436441-d10.html" class="uri">https://luatvietnam.vn/thuong-mai/du-thao-luat-sua-doi-bo-sung-luat-thuong-mai-canh-tranh-quan-ly-ngoai-thuong-bao-ve-quyen-loi-tieu-dung-436441-d10.html</a></p>
+<p>Bộ Khoa học và Công nghệ. (2024). <em>Quyết định số 1290/QĐ-BKHCN ngày 11/6/2024 về việc hướng dẫn một số nguyên tắc về nghiên cứu, phát triển các hệ thống trí tuệ nhân tạo có trách nhiệm</em>.</p>
+<p>Bộ Khoa học và Công nghệ. (2025). <em>TCVN ISO/IEC 42001:2025 Công nghệ thông tin, Trí tuệ nhân tạo, Hệ thống quản lý</em> (công bố theo Quyết định số 1001/QĐ-BKHCN ngày 28/5/2025; tương đương hoàn toàn ISO/IEC 42001:2023). <a href="https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+ISO%2FIEC+42001%3A2025" class="uri">https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+ISO%2FIEC+42001%3A2025</a></p>
+<p>Bộ Khoa học và Công nghệ. (2026a). <em>Thông tư số 05/2026/TT-BKHCN ngày 10/3/2026 ban hành Khung đạo đức trí tuệ nhân tạo quốc gia</em> (hiệu lực 10/3/2026). <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/05-bkhcn.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/05-bkhcn.pdf</a></p>
+<p>Bộ Nội vụ. (2025a). <em>Quyết định số 1187/QĐ-BNV ngày 15/10/2025 phê duyệt Đề án “Xác định Chỉ số cải cách hành chính của các bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương”</em> (kèm Bảng 1: Chỉ số cải cách hành chính cấp bộ; Bảng 2: Chỉ số cải cách hành chính cấp tỉnh; thay thế Quyết định số 892/QĐ-BNV ngày 5/12/2024). <a href="http://caicachhanhchinh.gov.vn/van-ban/142" class="uri">http://caicachhanhchinh.gov.vn/van-ban/142</a></p>
+<p>Bộ Nội vụ. (2025b). <em>Quyết định số 1223/QĐ-BNV ngày 23/10/2025 ban hành Kế hoạch triển khai xác định Chỉ số cải cách hành chính năm 2025 của các bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố</em>.</p>
+<p>Bộ Thông tin và Truyền thông. (2021). <em>Quyết định số 874/QĐ-BTTTT ngày 17/6/2021 ban hành Bộ Quy tắc ứng xử trên mạng xã hội</em> (được thay thế bởi Bộ Quy tắc ban hành kèm Quyết định số 423/QĐ-BVHTTDL từ 5/3/2026).</p>
+<p>Bộ Thông tin và Truyền thông. (2024). <em>Quyết định số 1091/QĐ-BTTTT, Phụ lục: Yêu cầu kỹ thuật cơ bản đối với thiết bị đọc chip trên thẻ căn cước (phiên bản 1.0)</em>.</p>
+<p>Bộ Văn hóa, Thể thao và Du lịch. (2026). <em>Quyết định số 423/QĐ-BVHTTDL ngày 5/3/2026 ban hành Bộ Quy tắc ứng xử văn hóa trên môi trường số</em> [thay thế Bộ Quy tắc ban hành kèm Quyết định số 874/QĐ-BTTTT].</p>
+<p>Bộ Y tế. (2026). <em>Quyết định số 31/QĐ-BYT ngày 6/1/2026 về việc công bố dữ liệu, hướng dẫn khai thác, sử dụng dữ liệu Sổ sức khoẻ điện tử tích hợp trên VNeID thay thế sổ giấy trong giải quyết thủ tục hành chính</em>. <a href="https://kcb.vn/upload/2005611/20260106/Quyet_dinh_Cong_bo_du_lieu_So_SK_T_VNeID_signed__1__cee6c.pdf" class="uri">https://kcb.vn/upload/2005611/20260106/Quyet_dinh_Cong_bo_du_lieu_So_SK_T_VNeID_signed__1__cee6c.pdf</a></p>
+<p>Chính phủ. (2020a). <em>Nghị định số 15/2020/NĐ-CP ngày 3/2/2020 quy định xử phạt vi phạm hành chính trong lĩnh vực bưu chính, viễn thông, tần số vô tuyến điện, công nghệ thông tin và giao dịch điện tử</em> (hiệu lực 15/4/2020; sửa đổi, bổ sung bởi Nghị định số 14/2022/NĐ-CP và Nghị định số 211/2025/NĐ-CP).</p>
+<p>Chính phủ. (2020b). <em>Nghị định số 35/2020/NĐ-CP ngày 24/3/2020 quy định chi tiết một số điều của Luật Cạnh tranh</em> (hiệu lực 15/5/2020).</p>
+<p>Chính phủ. (2022). <em>Nghị định số 53/2022/NĐ-CP ngày 15/8/2022 quy định chi tiết một số điều của Luật An ninh mạng</em> (hiệu lực 1/10/2022; hướng dẫn Luật An ninh mạng 2018, luật này hết hiệu lực từ 1/7/2026; luật mới được hướng dẫn bằng Nghị định số 333/2026/NĐ-CP từ 19/8/2026).</p>
+<p>Chính phủ. (2023a). <em>Nghị định số 13/2023/NĐ-CP ngày 17/4/2023 về bảo vệ dữ liệu cá nhân</em> (hiệu lực 1/7/2023; được thay thế bởi Nghị định số 356/2025/NĐ-CP từ 1/1/2026).</p>
+<p>Chính phủ. (2023b). <em>Nghị quyết số 175/NQ-CP ngày 30/10/2023 phê duyệt Đề án Trung tâm dữ liệu quốc gia</em>.</p>
+<p>Chính phủ. (2024a). <em>Nghị định số 69/2024/NĐ-CP ngày 25/6/2024 quy định về định danh và xác thực điện tử</em> (hiệu lực 1/7/2024; sửa đổi, bổ sung bởi Nghị định số 169/2025/NĐ-CP từ 1/7/2025 và Nghị định số 320/2026/NĐ-CP từ 28/9/2026).</p>
+<p>Chính phủ. (2024b). <em>Nghị định số 158/2024/NĐ-CP ngày 18/12/2024 quy định về hoạt động vận tải đường bộ</em> (hiệu lực 1/1/2025; thay thế Nghị định số 10/2020/NĐ-CP; sửa đổi, bổ sung bởi Nghị định số 218/2026/NĐ-CP từ 10/8/2026).</p>
+<p>Chính phủ. (2025a). <em>Nghị định số 43/2025/NĐ-CP ngày 28/2/2025 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hóa, Thể thao và Du lịch</em> (hiệu lực 1/3/2025; được thay thế bởi Nghị định số 298/2026/NĐ-CP từ 28/7/2026).</p>
+<p>Chính phủ. (2025b). <em>Nghị định số 55/2025/NĐ-CP ngày 2/3/2025 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ</em> (hiệu lực 1/3/2025; được thay thế bởi Nghị định số 225/2026/NĐ-CP từ 1/7/2026).</p>
+<p>Chính phủ. (2025c). <em>Nghị định số 94/2025/NĐ-CP ngày 29/4/2025 quy định về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng</em> (hiệu lực 1/7/2025; sửa đổi, bổ sung bởi Nghị định số 382/2026/NĐ-CP từ 6/10/2026; văn bản hợp nhất số 119/2026/VBHN-NĐ-NHNN ngày 12/11/2026).</p>
+<p>Chính phủ. (2025d). <em>Nghị định số 117/2025/NĐ-CP ngày 9/6/2025 quy định quản lý thuế đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số của hộ, cá nhân</em> (hiệu lực 1/7/2025; hết hiệu lực từ 1/7/2026, được thay thế bởi Nghị định số 252/2026/NĐ-CP).</p>
+<p>Chính phủ. (2025e). <em>Nghị định số 165/2025/NĐ-CP ngày 30/6/2025 quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu</em> (hiệu lực 1/7/2025; Điều 14 khoản 1, khoản 2 sửa đổi bởi Nghị định số 278/2025/NĐ-CP, Điều 16 khoản 2 sửa đổi bởi Nghị định số 356/2025/NĐ-CP).</p>
+<p>Chính phủ. (2025f). <em>Nghị định số 169/2025/NĐ-CP ngày 30/6/2025 quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu</em> (hiệu lực 1/7/2025; sửa đổi, bổ sung bởi Nghị định số 347/2026/NĐ-CP từ 15/9/2026).</p>
+<p>Chính phủ. (2025g). <em>Nghị định số 236/2025/NĐ-CP ngày 29/8/2025 quy định chi tiết một số điều của Nghị quyết số 107/2023/QH15 về thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu</em>.</p>
+<p>Chính phủ. (2025h). <em>Nghị quyết số 05/2025/NQ-CP ngày 9/9/2025 về việc triển khai thí điểm thị trường tài sản mã hóa tại Việt Nam</em>.</p>
+<p>Chính phủ. (2025i). <em>Nghị định số 273/2025/NĐ-CP ngày 16/10/2025 quy định về tổ chức và hoạt động thanh tra Công an nhân dân</em> (hiệu lực 20/10/2025).</p>
+<p>Chính phủ. (2025j). <em>Báo cáo số 1145/BC-CP ngày 3/12/2025 về việc tiếp thu, giải trình và chỉnh lý dự thảo Luật Trí tuệ nhân tạo</em> [gửi Ủy ban Thường vụ Quốc hội]. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1145-bc.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1145-bc.signed.pdf</a></p>
+<p>Chính phủ. (2025k). <em>Báo cáo tóm tắt số 1246/BC-CP ngày 10/12/2025 về việc tiếp thu, giải trình, chỉnh lý và hoàn thiện dự thảo Luật Trí tuệ nhân tạo</em> [gửi Quốc hội]. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1246-bc.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1246-bc.signed.pdf</a></p>
+<p>Chính phủ. (2025l). <em>Nghị định số 356/2025/NĐ-CP ngày 31/12/2025 quy định chi tiết một số điều và biện pháp thi hành Luật Bảo vệ dữ liệu cá nhân</em> (hiệu lực 1/1/2026; thay thế Nghị định số 13/2023/NĐ-CP).</p>
+<p>Chính phủ. (2025m). <em>Nghị định số 278/2025/NĐ-CP ngày 22/10/2025 quy định về kết nối, chia sẻ dữ liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị</em> (hiệu lực từ ngày ký).</p>
+<p>Chính phủ. (2026a). <em>Nghị định số 142/2026/NĐ-CP ngày 30/4/2026 quy định chi tiết một số điều và biện pháp thi hành Luật Trí tuệ nhân tạo</em> (hiệu lực 1/5/2026).</p>
+<p>Chính phủ. (2026b). <em>Nghị định số 218/2026/NĐ-CP ngày 19/6/2026 sửa đổi, bổ sung một số điều của Nghị định số 158/2024/NĐ-CP</em> (hiệu lực 10/8/2026).</p>
+<p>Chính phủ. (2026c). <em>Nghị định số 225/2026/NĐ-CP ngày 24/6/2026 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ</em> (hiệu lực 1/7/2026; thay thế Nghị định số 55/2025/NĐ-CP).</p>
+<p>Chính phủ. (2026d). <em>Nghị định số 252/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế</em> (hiệu lực 1/7/2026).</p>
+<p>Chính phủ. (2026e). <em>Nghị định số 284/2026/NĐ-CP ngày 16/7/2026 quy định xử phạt vi phạm hành chính về tài sản mã hóa và thị trường tài sản mã hóa</em> (hiệu lực 1/9/2026).</p>
+<p>Chính phủ. (2026f). <em>Nghị định số 314/2026/NĐ-CP ngày 8/8/2026 quy định hoạt động của sàn dữ liệu</em> (hiệu lực 25/9/2026).</p>
+<p>Chính phủ. (2026g). <em>Nghị định số 320/2026/NĐ-CP ngày 13/8/2026 sửa đổi, bổ sung một số điều của Nghị định số 69/2024/NĐ-CP quy định về định danh và xác thực điện tử</em> (hiệu lực 28/9/2026).</p>
+<p>Chính phủ. (2026h). <em>Nghị định số 330/2026/NĐ-CP ngày 19/8/2026 quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh mạng và bảo vệ dữ liệu cá nhân</em> (hiệu lực 19/8/2026).</p>
+<p>Chính phủ. (2026i). <em>Nghị định số 347/2026/NĐ-CP ngày 8/9/2026 sửa đổi, bổ sung một số điều của Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP; Nghị định số 106/2025/NĐ-CP; Nghị định số 282/2025/NĐ-CP</em> (hiệu lực 15/9/2026).</p>
+<p>Chính phủ. (2026j). <em>Nghị định số 382/2026/NĐ-CP ngày 6/10/2026 sửa đổi, bổ sung một số điều của Nghị định số 94/2025/NĐ-CP ngày 29/4/2025 quy định về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng</em> (hiệu lực 6/10/2026).</p>
+<p>Chính phủ. (2026k). <em>Nghị định số 254/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử</em> (hiệu lực 1/7/2026).</p>
+<p>Chính phủ. (2026l). <em>Nghị định số 333/2026/NĐ-CP ngày 19/8/2026 quy định chi tiết một số điều và biện pháp thi hành Luật An ninh mạng</em> (hiệu lực 19/8/2026). <a href="https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf" class="uri">https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf</a></p>
+<p>Chính phủ. (2026m). <em>Nghị định số 363/2026/NĐ-CP ngày 19/9/2026 quy định xử phạt vi phạm hành chính trong lĩnh vực dữ liệu</em> (hiệu lực 11/11/2026). <a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=219598&amp;classid=1" class="uri">https://vanban.chinhphu.vn/?pageid=27160&amp;docid=219598&amp;classid=1</a></p>
+<p>Chính phủ. (2026n). <em>Nghị định số 401/2026/NĐ-CP ngày 4/11/2026 quy định xử phạt vi phạm hành chính trong lĩnh vực công nghiệp công nghệ số</em> (hiệu lực 22/12/2026). <a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=220209&amp;classid=1" class="uri">https://vanban.chinhphu.vn/?pageid=27160&amp;docid=220209&amp;classid=1</a></p>
+<p>Chính phủ. (2026o). <em>Nghị định số 415/2026/NĐ-CP ngày 19/11/2026 quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ</em> (hiệu lực 5/1/2027). <a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=220324&amp;classid=1" class="uri">https://vanban.chinhphu.vn/?pageid=27160&amp;docid=220324&amp;classid=1</a></p>
+<p>Chính phủ. (2026p). <em>Nghị quyết số 66.18/2026/NQ-CP ngày 18/5/2026 về phân quyền, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của 11 bộ, ngành</em> (ngưỡng thông báo tập trung kinh tế mới áp dụng từ 1/7/2026 đến 28/2/2027) [chưa đọc toàn văn; nội dung dẫn qua trang của Bộ Công Thương và bản tin pháp lý của hãng luật Allen &amp; Gledhill]. <a href="https://moit.gov.vn/bo-cong-thuong-ho-tro-chinh-quyen-hai-cap/tin-tuc-chinh-sach/thay-doi-nguong-thong-bao-tap-trung-kinh-te.html" class="uri">https://moit.gov.vn/bo-cong-thuong-ho-tro-chinh-quyen-hai-cap/tin-tuc-chinh-sach/thay-doi-nguong-thong-bao-tap-trung-kinh-te.html</a></p>
+<p>Chính phủ. (2026q). <em>Nghị định số 328/2026/NĐ-CP ngày 19/8/2026 quy định phòng, chống tin giả, tin sai sự thật</em> (hiệu lực 5/10/2026). <a href="https://static3.luatvietnam.vn/uploaded/others/2026/08/22/328_2026_nd_cp_090335_2208091805.pdf" class="uri">https://static3.luatvietnam.vn/uploaded/others/2026/08/22/328_2026_nd_cp_090335_2208091805.pdf</a></p>
+<p>Chính phủ. (2026r). <em>Nghị định số 298/2026/NĐ-CP ngày 27/7/2026 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hóa, Thể thao và Du lịch</em> (hiệu lực 28/7/2026; thay thế Nghị định số 43/2025/NĐ-CP). <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/298_2026_nd-cp_27072026_1-signed.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/298_2026_nd-cp_27072026_1-signed.signed.pdf</a></p>
+<p>Chính phủ. (2026s). <em>Nghị quyết số 22/2026/NQ-CP về cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công an</em> (hiệu lực 29/4/2026 đến hết 1/3/2027). <a href="https://luatvietnam.vn/an-ninh-trat-tu/nghi-quyet-22-2026-nq-cp-cat-giam-don-gian-hoa-thu-tuc-hanh-chinh-bo-cong-an-433579-d1.html" class="uri">https://luatvietnam.vn/an-ninh-trat-tu/nghi-quyet-22-2026-nq-cp-cat-giam-don-gian-hoa-thu-tuc-hanh-chinh-bo-cong-an-433579-d1.html</a></p>
+<p>Hội đồng Cạnh tranh. (2019). <em>Quyết định số 26/QĐ-HĐXL ngày 17/6/2019 của Hội đồng xử lý vụ việc cạnh tranh trong vụ việc Grab nhận chuyển nhượng hoạt động của Uber tại Việt Nam</em> [chưa tìm được toàn văn; nội dung dẫn qua Tạp chí Công Thương (2019) và Vietnam+ (2019)].</p>
+<p>Hội đồng Thẩm phán Tòa án nhân dân tối cao. (2022). <em>Nghị quyết số 02/2022/NQ-HĐTP ngày 6/9/2022 hướng dẫn áp dụng một số quy định của Bộ luật Dân sự về trách nhiệm bồi thường thiệt hại ngoài hợp đồng</em> (hiệu lực 1/1/2023).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2023a). <em>Quyết định số 2345/QĐ-NHNN ngày 18/12/2023 về triển khai các giải pháp an toàn, bảo mật trong thanh toán trực tuyến và thanh toán thẻ ngân hàng</em> (hiệu lực 1/7/2024; bị bãi bỏ toàn bộ bởi Quyết định số 2872/QĐ-NHNN ngày 30/12/2024, hiệu lực 1/1/2025).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2023b). <em>Thông tư số 15/2023/TT-NHNN ngày 5/12/2023 quy định về hoạt động thông tin tín dụng của Ngân hàng Nhà nước Việt Nam</em> (hiệu lực 1/1/2025; sửa đổi, bổ sung bởi Thông tư số 46/2026/TT-NHNN ngày 9/9/2026, hiệu lực 1/11/2026).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2024a). <em>Thông tư số 50/2024/TT-NHNN ngày 31/10/2024 quy định về an toàn, bảo mật cho việc cung cấp dịch vụ trực tuyến trong ngành Ngân hàng</em> (hiệu lực 1/1/2025; sửa đổi, bổ sung bởi Thông tư số 77/2025/TT-NHNN, hiệu lực 1/3/2026).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2024c). <em>Thông tư số 64/2024/TT-NHNN ngày 31/12/2024 quy định về triển khai giao diện lập trình ứng dụng mở trong ngành Ngân hàng</em> (hiệu lực 1/3/2025).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2025a). <em>Thông tư số 77/2025/TT-NHNN ngày 31/12/2025 sửa đổi, bổ sung một số điều của Thông tư số 50/2024/TT-NHNN</em> (hiệu lực 1/3/2026).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2025c). <em>Thông tư số 83/2025/TT-NHNN ngày 31/12/2025 quy định về hệ thống kiểm soát nội bộ của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài</em> (hiệu lực 1/7/2026; Công báo số 114 ngày 19/2/2026).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2026a). <em>Thông tư số 19/2026/TT-NHNN ngày 19/5/2026</em> (hiệu lực 30/6/2026) [phân cấp cho Ngân hàng Nhà nước chi nhánh khu vực thẩm quyền đối với một số giải pháp trong cơ chế thử nghiệm có kiểm soát theo Nghị định số 94/2025/NĐ-CP].</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2026b). <em>Báo cáo số 268/BC-NHNN ngày 5/6/2026 tổng kết việc thi hành Nghị định số 94/2025/NĐ-CP quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng</em> [trong hồ sơ thẩm định dự thảo Nghị định sửa đổi, bổ sung Nghị định số 94/2025/NĐ-CP, Cổng thông tin điện tử Bộ Tư pháp, 12/6/2026]. <a href="https://moj.gov.vn/portal/tin-tuc/chi-tiet/ho-so-tham-inh-du-thao-nghi-inh-sua-oi-bo-sung-mot-so-ieu-cua-nghi-inh-so-942025n-cp-ve-co-che-thu-nghiem-co-kiem-soat-trong-linh-vuc-ngan-hang-tgiic32856.html" class="uri">https://moj.gov.vn/portal/tin-tuc/chi-tiet/ho-so-tham-inh-du-thao-nghi-inh-sua-oi-bo-sung-mot-so-ieu-cua-nghi-inh-so-942025n-cp-ve-co-che-thu-nghiem-co-kiem-soat-trong-linh-vuc-ngan-hang-tgiic32856.html</a></p>
+<p>Ngân hàng Nhà nước Việt Nam. (2026c). <em>Thông tư số 53/2026/TT-NHNN ngày 30/9/2026 quy định về an toàn, quản lý rủi ro và điều kiện triển khai đối với việc ứng dụng hệ thống trí tuệ nhân tạo trong ngành Ngân hàng</em> (hiệu lực 15/11/2026, trừ một số quy định áp dụng từ 1/1/2027 và 1/9/2027; hệ thống đã vận hành trước đó phải tuân thủ từ 1/3/2027).</p>
+<p>Ngân hàng Nhà nước Việt Nam. (2026d). <em>Văn bản hợp nhất số 119/2026/VBHN-NĐ-NHNN ngày 12/11/2026 Nghị định quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng</em> [hợp nhất Nghị định số 94/2025/NĐ-CP và Nghị định số 382/2026/NĐ-CP]. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/119-vbhn-nhnn.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/119-vbhn-nhnn.signed.pdf</a></p>
+<p>Ngân hàng Nhà nước Việt Nam. (không ghi năm). <em>Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng</em> [trang công khai theo Nghị định số 94/2025/NĐ-CP, Điều 24; truy cập 17/11/2026]. <a href="https://sbv.gov.vn/vi/cơ-chế-thử-nghiệm-có-kiểm-soát-trong-lĩnh-vực-ngân-hàng" class="uri">https://sbv.gov.vn/vi/cơ-chế-thử-nghiệm-có-kiểm-soát-trong-lĩnh-vực-ngân-hàng</a></p>
+<p>Quốc hội. (2013). <em>Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013</em> (sửa đổi, bổ sung theo Nghị quyết số 203/2025/QH15 ngày 16/6/2025).</p>
+<p>Quốc hội. (2015a). <em>Bộ luật Dân sự (Luật số 91/2015/QH13)</em>, thông qua 24/11/2015 (hiệu lực 1/1/2017).</p>
+<p>Quốc hội. (2015b). <em>Bộ luật Tố tụng dân sự (Luật số 92/2015/QH13)</em>, thông qua 25/11/2015 (hiệu lực 1/7/2016; sửa đổi, bổ sung bởi Luật số 85/2025/QH15, hiệu lực 1/7/2025).</p>
+<p>Quốc hội. (2018a). <em>Luật Cạnh tranh (Luật số 23/2018/QH14)</em>, thông qua 12/6/2018 (hiệu lực 1/7/2019; được sửa đổi, bổ sung bởi luật Quốc hội thông qua ngày 13/11/2026, hiệu lực 1/7/2027).</p>
+<p>Quốc hội. (2018b). <em>Luật An ninh mạng (Luật số 24/2018/QH14)</em>, thông qua 12/6/2018 (hiệu lực 1/1/2019; được thay thế bởi Luật số 116/2025/QH15).</p>
+<p>Quốc hội. (2018c). <em>Luật Tố cáo (Luật số 25/2018/QH14)</em>, thông qua 12/6/2018 (hiệu lực 1/1/2019; sửa đổi, bổ sung gần nhất bởi Luật số 136/2025/QH15, hiệu lực 1/7/2026).</p>
+<p>Quốc hội. (2019). <em>Bộ luật Lao động (Luật số 45/2019/QH14)</em>, thông qua 20/11/2019 (hiệu lực 1/1/2021; sửa đổi, bổ sung một số lần; Quốc hội thông qua luật sửa đổi, bổ sung một số điều của Bộ luật này cùng bốn luật khác ngày 21/11/2026).</p>
+<p>Quốc hội. (2023a). <em>Luật Bảo vệ quyền lợi người tiêu dùng (Luật số 19/2023/QH15)</em>, thông qua 20/6/2023 (hiệu lực 1/7/2024; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16, 19 từ 1/7/2026; được sửa đổi, bổ sung bởi luật thông qua ngày 13/11/2026, chưa có hiệu lực).</p>
+<p>Quốc hội. (2023b). <em>Luật Đấu thầu (Luật số 22/2023/QH15)</em>, thông qua 23/6/2023 (hiệu lực 1/1/2024; sửa đổi, bổ sung nhiều lần, trong đó có Luật số 57/2024/QH15, Luật số 90/2025/QH15 và Luật số 116/2025/QH15; Quốc hội thông qua Luật Đấu thầu (sửa đổi) ngày 21/11/2026, hiệu lực 1/3/2027).</p>
+<p>Quốc hội. (2023c). <em>Luật Căn cước (Luật số 26/2023/QH15)</em>, thông qua 27/11/2023 (hiệu lực 1/7/2024; sửa đổi, bổ sung bởi Luật số 118/2025/QH15 từ 1/7/2026).</p>
+<p>Quốc hội. (2023d). <em>Nghị quyết số 107/2023/QH15 ngày 29/11/2023 về việc áp dụng thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu</em> (hiệu lực 1/1/2024; áp dụng từ năm tài chính 2024).</p>
+<p>Quốc hội. (2024a). <em>Luật Bảo hiểm xã hội (Luật số 41/2024/QH15)</em>, thông qua 29/6/2024 (hiệu lực 1/7/2025; được sửa đổi, bổ sung bởi luật thông qua ngày 21/11/2026).</p>
+<p>Quốc hội. (2024b). <em>Luật Dữ liệu (Luật số 60/2024/QH15)</em>, thông qua 30/11/2024 (hiệu lực 1/7/2025; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 25, 33, 39, 43 từ 1/7/2026; Luật An ninh dữ liệu thông qua ngày 20/11/2026 sửa một số điều từ 1/7/2027).</p>
+<p>Quốc hội. (2025a). <em>Luật Công nghiệp công nghệ số (Luật số 71/2025/QH15)</em>, thông qua 14/6/2025 (hiệu lực 1/1/2026; Chương IV về trí tuệ nhân tạo đã được Luật số 134/2025/QH15 bãi bỏ và thay thế; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 10, 25 từ 1/7/2026).</p>
+<p>Quốc hội. (2025b). <em>Luật Bảo vệ dữ liệu cá nhân (Luật số 91/2025/QH15)</em>, thông qua 26/6/2025 (hiệu lực 1/1/2026).</p>
+<p>Quốc hội. (2025c). <em>Luật Khoa học, công nghệ và đổi mới sáng tạo (Luật số 93/2025/QH15)</em>, thông qua 27/6/2025 (hiệu lực 1/10/2025).</p>
+<p>Quốc hội. (2025d). <em>Nghị quyết số 222/2025/QH15 ngày 27/6/2025 về Trung tâm tài chính quốc tế tại Việt Nam</em> (hiệu lực 1/9/2025).</p>
+<p>Quốc hội. (2025e). <em>Luật An ninh mạng (Luật số 116/2025/QH15)</em>, thông qua 10/12/2025 (8 chương, 45 điều; hiệu lực 1/7/2026; thay thế Luật An toàn thông tin mạng 2015 và Luật An ninh mạng 2018).</p>
+<p>Quốc hội. (2025f). <em>Luật sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự (Luật số 118/2025/QH15)</em>, thông qua 10/12/2025.</p>
+<p>Quốc hội. (2025g). <em>Luật Thương mại điện tử (Luật số 122/2025/QH15)</em>, thông qua 10/12/2025 (hiệu lực 1/7/2026).</p>
+<p>Quốc hội. (2025h). <em>Luật Trí tuệ nhân tạo (Luật số 134/2025/QH15)</em>, thông qua 10/12/2025 (8 chương, 35 điều; hiệu lực 1/3/2026; thời gian chuyển tiếp tới 1/3/2027, riêng y tế, giáo dục và tài chính tới 1/9/2027).</p>
+<p>Quốc hội. (2025i). <em>Luật Đầu tư (Luật số 143/2025/QH15)</em>, thông qua 11/12/2025 (hiệu lực 1/3/2026; Điều 7 và Phụ lục IV từ 1/7/2026; thay thế Luật Đầu tư số 61/2020/QH14; được sửa đổi, bổ sung bởi Luật số 24/2026/QH16 ngày 24/8/2026, hiệu lực 1/3/2027, rồi bởi một luật thông qua ngày 20/11/2026).</p>
+<p>Quốc hội. (2025j). <em>Luật Ban hành văn bản quy phạm pháp luật (Luật số 64/2025/QH15)</em>, thông qua 19/2/2025 (hiệu lực 1/4/2025; được sửa đổi, bổ sung bởi Luật số 87/2025/QH15; Quốc hội thông qua Luật Văn bản quy phạm pháp luật ngày 20/11/2026, hiệu lực 1/3/2027, văn bản được giới thiệu là sẽ thay luật này).</p>
+<p>Quốc hội. (2026a). <em>Luật An ninh dữ liệu</em>, thông qua 20/11/2026 (6 chương, 28 điều; hiệu lực 1/7/2027; số hiệu chưa công bố tới 21/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông qua, lần dự thảo 4). <a href="https://duthaoonline.quochoi.vn/dt/luat-an-ninh-du-lieu/260720143159628016/nav-home" class="uri">https://duthaoonline.quochoi.vn/dt/luat-an-ninh-du-lieu/260720143159628016/nav-home</a></p>
+<p>Quốc hội. (2026b). <em>Luật Định danh và xác thực điện tử</em>, thông qua 20/11/2026 (7 chương, 45 điều; hiệu lực 1/7/2027, riêng việc cấp chứng thư chữ ký số công cộng qua cơ quan quản lý định danh quốc gia từ 1/3/2027; số hiệu chưa công bố tới 21/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông qua, lần dự thảo 4). <a href="https://duthaoonline.quochoi.vn/dt/luat-dinh-danh-va-xac-thuc-dien-tu-/260713150509319292/nav-home" class="uri">https://duthaoonline.quochoi.vn/dt/luat-dinh-danh-va-xac-thuc-dien-tu-/260713150509319292/nav-home</a></p>
+<p>Thủ tướng Chính phủ. (2021). <em>Quyết định số 127/QĐ-TTg ngày 26/1/2021 ban hành Chiến lược quốc gia về nghiên cứu, phát triển và ứng dụng trí tuệ nhân tạo đến năm 2030</em> (được thay thế bởi Quyết định số 1671/QĐ-TTg ngày 28/8/2026).</p>
+<p>Thủ tướng Chính phủ. (2022). <em>Quyết định số 06/QĐ-TTg ngày 6/1/2022 phê duyệt Đề án phát triển ứng dụng dữ liệu về dân cư, định danh và xác thực điện tử phục vụ chuyển đổi số quốc gia giai đoạn 2022-2025, tầm nhìn đến năm 2030</em> (Đề án 06).</p>
+<p>Thủ tướng Chính phủ. (2026a). <em>Công điện số 36/CĐ-TTg ngày 25/4/2026 về việc tăng cường kỷ luật, kỷ cương trong xây dựng, ban hành văn bản quy định chi tiết luật, pháp lệnh, nghị quyết</em>. <a href="https://vanban.chinhphu.vn/?docid=217933&amp;pageid=27160" class="uri">https://vanban.chinhphu.vn/?docid=217933&amp;pageid=27160</a></p>
+<p>Thủ tướng Chính phủ. (2026b). <em>Quyết định số 33/2026/QĐ-TTg ngày 30/6/2026 ban hành Danh mục hệ thống trí tuệ nhân tạo có rủi ro cao</em> (hiệu lực 15/8/2026; sáu lĩnh vực: giáo dục, dân tộc và tôn giáo, y tế, ngân hàng, tố tụng, giao thông vận tải).</p>
+<p>Thủ tướng Chính phủ. (2026c). <em>Quyết định số 1205/QĐ-TTg ngày 6/7/2026 phê duyệt Đề án thí điểm thực hiện việc đánh giá, chấm điểm về công tác xây dựng pháp luật</em> (thí điểm từ kỳ đánh giá quý III năm 2026 đến hết kỳ đánh giá quý III năm 2027). <a href="https://vanban.chinhphu.vn/?docid=218785&amp;pageid=27160" class="uri">https://vanban.chinhphu.vn/?docid=218785&amp;pageid=27160</a></p>
+<p>Thủ tướng Chính phủ. (2026d). <em>Quyết định số 1528/QĐ-TTg ngày 11/8/2026 phê duyệt Chương trình quốc gia phát triển nhân lực trí tuệ nhân tạo</em>.</p>
+<p>Thủ tướng Chính phủ. (2026e). <em>Quyết định số 1308/QĐ-TTg ngày 18/7/2026 phê duyệt Chiến lược dữ liệu quốc gia giai đoạn 2026-2030, tầm nhìn đến năm 2045</em>. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/1308_qd-ttg_18072026_3-signed.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/1308_qd-ttg_18072026_3-signed.signed.pdf</a></p>
+<p>Văn phòng Quốc hội. (2026). <em>Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ</em> (Quốc hội thông qua luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ ngày 21/11/2026, sau ngày hợp nhất). <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/160-vbhn-vpqh.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/160-vbhn-vpqh.signed.pdf</a></p>
+</section>
+<section id="e.-báo-chí" class="level2">
+<h2 class="anchored" data-anchor-id="e.-báo-chí">E. Báo chí</h2>
+<p><em>Bài báo không ghi tên tác giả được xếp theo tên tờ báo hoặc trang tin, đặt ở vị trí tác giả; thân bài dẫn theo đúng lối ấy, ví dụ (Tuổi Trẻ, 2023b). APA 7 đưa tựa bài lên vị trí tác giả khi bài không ký tên; sách chọn tên tờ báo để người đọc nhận ra nguồn ngay trong lời dẫn. Bài có ký tên được xếp theo tác giả như ở nhóm A.</em></p>
+<p>Angwin, J., Larson, J., Mattu, S., &amp; Kirchner, L. (2016, 23 tháng 5). Machine bias. <em>ProPublica</em>. <a href="https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing" class="uri">https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing</a></p>
+<p>Báo Công Thương. (2026, 13 tháng 11). Sửa đổi Luật Cạnh tranh và Luật Bảo vệ quyền lợi người tiêu dùng: Những điểm mới đáng chú ý. <em>Báo Công Thương điện tử</em>. <a href="https://congthuong.vn/sua-doi-luat-canh-tranh-va-luat-bao-ve-quyen-loi-nguoi-tieu-dung-nhung-diem-moi-dang-chu-y-481088.html" class="uri">https://congthuong.vn/sua-doi-luat-canh-tranh-va-luat-bao-ve-quyen-loi-nguoi-tieu-dung-nhung-diem-moi-dang-chu-y-481088.html</a></p>
+<p>Báo Đầu tư. (2022, 21 tháng 4). Chặn núp bóng P2P Lending. <em>Báo Đầu tư điện tử</em>. <a href="https://baodautu.vn/chan-nup-bong-p2p-lending-d164277.html" class="uri">https://baodautu.vn/chan-nup-bong-p2p-lending-d164277.html</a></p>
+<p>Báo Đấu thầu. (2026, 7 tháng 10). Nới điều kiện, đơn giản hồ sơ tham gia cơ chế thử nghiệm Fintech. <em>Báo Đấu thầu</em>. <a href="https://baodauthau.vn/noi-dieu-kien-don-gian-ho-so-tham-gia-co-che-thu-nghiem-fintech-post209312.html" class="uri">https://baodauthau.vn/noi-dieu-kien-don-gian-ho-so-tham-gia-co-che-thu-nghiem-fintech-post209312.html</a></p>
+<p>Báo Lào Cai. (2025, 14 tháng 8). Bán hơn 53 triệu dữ liệu cá nhân cho môi giới bất động sản, dịch vụ tài chính, thu gần tỉ đồng. <em>Báo Lào Cai</em>. <a href="https://baolaocai.vn/ban-hon-53-trieu-du-lieu-ca-nhan-cho-moi-gioi-bat-dong-san-dich-vu-tai-chinh-thu-gan-ti-dong-post879494.html" class="uri">https://baolaocai.vn/ban-hon-53-trieu-du-lieu-ca-nhan-cho-moi-gioi-bat-dong-san-dich-vu-tai-chinh-thu-gan-ti-dong-post879494.html</a></p>
+<p>Báo Xây dựng. (2026, 21 tháng 11). Chưa mở rộng đối tượng tham gia bảo hiểm xã hội và bảo hiểm hưu trí bổ sung. <em>Báo Xây dựng</em>. <a href="https://baoxaydung.vn/chua-mo-rong-doi-tuong-tham-gia-bao-hiem-xa-hoi-va-bao-hiem-huu-tri-bo-sung-192261121134504994.htm" class="uri">https://baoxaydung.vn/chua-mo-rong-doi-tuong-tham-gia-bao-hiem-xa-hoi-va-bao-hiem-huu-tri-bo-sung-192261121134504994.htm</a></p>
+<p>beck-aktuell. (2025, 22 tháng 12). Betroffene haben Anspruch auf umfassende Auskunft. <em>beck-aktuell</em>. <a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-wiesbaden-6k7820wi-schufascore-auskunft-transparenz-datenschutzbeauftragter-dsgvo-2025-12-22" class="uri">https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-wiesbaden-6k7820wi-schufascore-auskunft-transparenz-datenschutzbeauftragter-dsgvo-2025-12-22</a></p>
+<p>Business Today. (2024, 31 tháng 12). NPCI extends 30% UPI market share cap deadline on 3rd party apps to December 2026. <em>Business Today</em>. <a href="https://www.businesstoday.in/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31" class="uri">https://www.businesstoday.in/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31</a></p>
+<p>Business Today. (2026, 14 tháng 9). Finance Ministry bars charges on UPI transactions up to Rs 2,000. <em>Business Today</em>. <a href="https://www.businesstoday.in/latest/economy/story/upi-stays-free-finance-ministry-bars-charges-on-transactions-up-to-rs-2000-555475-2026-09-14" class="uri">https://www.businesstoday.in/latest/economy/story/upi-stays-free-finance-ministry-bars-charges-on-transactions-up-to-rs-2000-555475-2026-09-14</a></p>
+<p>Chính sách và Cuộc sống. (2026, 13 tháng 11). Thông qua Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng. <em>Chính sách và Cuộc sống (Thông tấn xã Việt Nam)</em>. <a href="https://chinhsachcuocsong.vnanet.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly-ngoai-thuong-luat-bao-ve-quyen-loi-nguoi-tieu-dung/101592.html" class="uri">https://chinhsachcuocsong.vnanet.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly-ngoai-thuong-luat-bao-ve-quyen-loi-nguoi-tieu-dung/101592.html</a></p>
+<p>Đại biểu Nhân dân. (2023, 16 tháng 3). Nhóm đối tượng thu tiền tỷ từ bán thông tin cá nhân của khách hàng lĩnh án. <em>Báo Đại biểu Nhân dân</em>. <a href="https://daibieunhandan.vn/tin-phap-luat/pho-truong-trung-tam-an-ninh-mang-thuoc-vnpt-cung-nhom-dong-pham-thu-tien-ty-tu-ban-thong-tin-ca-nhan-cua-khach-hang-i318971/" class="uri">https://daibieunhandan.vn/tin-phap-luat/pho-truong-trung-tam-an-ninh-mang-thuoc-vnpt-cung-nhom-dong-pham-thu-tien-ty-tu-ban-thong-tin-ca-nhan-cua-khach-hang-i318971/</a></p>
+<p>Đại biểu Nhân dân. (2025, 25 tháng 2). Bộ Công an ra mắt Trung tâm Dữ liệu quốc gia. <em>Báo Đại biểu Nhân dân</em>. <a href="https://daibieunhandan.vn/bo-cong-an-ra-mat-trung-tam-du-lieu-quoc-gia-10360348.html" class="uri">https://daibieunhandan.vn/bo-cong-an-ra-mat-trung-tam-du-lieu-quoc-gia-10360348.html</a></p>
+<p>Đại biểu Nhân dân. (2026, 13 tháng 11). Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng. <em>Báo Đại biểu Nhân dân</em>. <a href="https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly-ngoai-thuong-luat-bao-ve-quyen-loi-nguoi-tieu-dung-10443272.html" class="uri">https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly-ngoai-thuong-luat-bao-ve-quyen-loi-nguoi-tieu-dung-10443272.html</a></p>
+<p>Doanh nhân. (2019, 24 tháng 6). Việt Nam không phạt vụ Grab mua Uber như các nước, tại sao? <em>Doanh nhân (Báo Pháp luật Việt Nam)</em>. <a href="https://doanhnhan.baophapluat.vn/viet-nam-khong-phat-vu-grab-mua-uber-nhu-cac-nuoc-tai-sao-19821.html" class="uri">https://doanhnhan.baophapluat.vn/viet-nam-khong-phat-vu-grab-mua-uber-nhu-cac-nuoc-tai-sao-19821.html</a></p>
+<p>Doanh nhân Pháp luật Việt Nam. (2025, 10 tháng 1). Nhiều người chưa thể hoàn tất xác thực sinh trắc học [theo Người Lao Động]. <a href="https://doanhnhan.baophapluat.vn/nhieu-nguoi-chua-the-hoan-tat-xac-thuc-sinh-trac-hoc-80163.html" class="uri">https://doanhnhan.baophapluat.vn/nhieu-nguoi-chua-the-hoan-tat-xac-thuc-sinh-trac-hoc-80163.html</a></p>
+<p>ERR News. (2025, 16 tháng 12). Estonia planning to make data tracker mandatory for all public databases. <em>ERR News</em>. <a href="https://news.err.ee/1609886842/estonia-planning-to-make-data-tracker-mandatory-for-all-public-databases" class="uri">https://news.err.ee/1609886842/estonia-planning-to-make-data-tracker-mandatory-for-all-public-databases</a></p>
+<p>EY. (2026, 26 tháng 1). Guatemala joins OECD/G20 Inclusive Framework on BEPS. <em>EY Global Tax News</em>. <a href="https://globaltaxnews.ey.com/news/2026-0286-guatemala-joins-oecd-g20-inclusive-framework-on-beps" class="uri">https://globaltaxnews.ey.com/news/2026-0286-guatemala-joins-oecd-g20-inclusive-framework-on-beps</a></p>
+<p>Fox Mandal. (2026, 15 tháng 9). <em>Govt notifies charge-free payment modes under PSS Act</em>. <a href="https://foxmandal.in/news/govt-notifies-charge-free-payment-modes-under-pss-act/" class="uri">https://foxmandal.in/news/govt-notifies-charge-free-payment-modes-under-pss-act/</a></p>
+<p>Green SM. (2023, 8 tháng 4). Taxi Xanh SM chính thức hoạt động tại Hà Nội từ ngày 14/04/2023 [trang hiện ghi tên Green SM]. <a href="https://www.greensm.com/vn-vi/news/taxi-xanh-sm-chinh-thuc-hoat-dong-tai-ha-noi-tu-ngay-14-04-2023" class="uri">https://www.greensm.com/vn-vi/news/taxi-xanh-sm-chinh-thuc-hoat-dong-tai-ha-noi-tu-ngay-14-04-2023</a></p>
+<p>Green SM. (2024, 22 tháng 3). GSM chính thức chiêu mộ đối tác tài xế tự doanh trên nền tảng Xanh SM Platform. <a href="https://www.greensm.com/vn-vi/news/gsm-chinh-thuc-chieu-mo-doi-tac-tai-xe-tu-doanh-tren-nen-tang-xanh-sm-platform" class="uri">https://www.greensm.com/vn-vi/news/gsm-chinh-thuc-chieu-mo-doi-tac-tai-xe-tu-doanh-tren-nen-tang-xanh-sm-platform</a></p>
+<p>Hiệp hội Ngân hàng Việt Nam. (2024, 23 tháng 12). Người Việt Nam ở nước ngoài xác thực sinh trắc học ngân hàng như thế nào? [theo Markettimes]. <a href="https://vnba.org.vn/vi/nguoi-viet-nam-o-nuoc-ngoai-xac-thuc-sinh-trac-hoc-ngan-hang-nhu-the-nao-16323.htm" class="uri">https://vnba.org.vn/vi/nguoi-viet-nam-o-nuoc-ngoai-xac-thuc-sinh-trac-hoc-ngan-hang-nhu-the-nao-16323.htm</a></p>
+<p>Larson, J., Mattu, S., Kirchner, L., &amp; Angwin, J. (2016, 23 tháng 5). How we analyzed the COMPAS recidivism algorithm. <em>ProPublica</em>. <a href="https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm" class="uri">https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm</a></p>
+<p>Luật sư Việt Nam. (2026a, 13 tháng 10). Lãnh đạo GSM: Gần 100% “bác tài Xanh” được bảo hiểm tích lũy để bảo vệ… <em>Tạp chí Luật sư Việt Nam điện tử</em>. <a href="https://lsvn.vn/lanh-dao-gsm-gan-100-bac-tai-xanh-duoc-bao-hiem-tich-luy-de-bao-ve-a180841.html" class="uri">https://lsvn.vn/lanh-dao-gsm-gan-100-bac-tai-xanh-duoc-bao-hiem-tich-luy-de-bao-ve-a180841.html</a></p>
+<p>Luật sư Việt Nam. (2026b, 20 tháng 10). Tạo động lực bứt phá cho môi trường đầu tư kinh doanh khi sửa đổi, bổ sung một số điều của 4 luật trong lĩnh vực công nghiệp và thương mại. <em>Tạp chí Luật sư Việt Nam điện tử</em>. <a href="https://lsvn.vn/tao-dong-luc-but-pha-cho-moi-truong-dau-tu-kinh-doanh-khi-sua-doi-bo-sung-mot-so-dieu-cua-4-luat-trong-linh-vuc-cong-nghiep-va-thuong-mai-a181207.html" class="uri">https://lsvn.vn/tao-dong-luc-but-pha-cho-moi-truong-dau-tu-kinh-doanh-khi-sua-doi-bo-sung-mot-so-dieu-cua-4-luat-trong-linh-vuc-cong-nghiep-va-thuong-mai-a181207.html</a></p>
+<p>MediaNama. (2026, 24 tháng 10). PhonePe &amp; Google Pay’s combined UPI app share fell to 77.8% in Sept 2026. <em>MediaNama</em>. <a href="https://www.medianama.com/2026/10/223-phonepe-google-pay-upi-share-sept-2026/" class="uri">https://www.medianama.com/2026/10/223-phonepe-google-pay-upi-share-sept-2026/</a></p>
+<p>Mekong ASEAN. (2025, 8 tháng 7). Đã xử lý 56 vụ việc liên quan đến mua bán trái phép dữ liệu cá nhân. <em>Mekong ASEAN</em>. <a href="https://mekongasean.vn/da-xu-ly-56-vu-viec-lien-quan-den-mua-ban-trai-phep-du-lieu-ca-nhan-43501.html" class="uri">https://mekongasean.vn/da-xu-ly-56-vu-viec-lien-quan-den-mua-ban-trai-phep-du-lieu-ca-nhan-43501.html</a></p>
+<p>Người Quan Sát. (2025, 6 tháng 9). Grab và Be đồng loạt lên tiếng về số liệu báo cáo thị trường xe công nghệ Việt. <a href="https://nguoiquansat.vn/grab-va-be-dong-loat-len-tieng-ve-so-lieu-bao-cao-thi-truong-xe-cong-nghe-viet-241741.html" class="uri">https://nguoiquansat.vn/grab-va-be-dong-loat-len-tieng-ve-so-lieu-bao-cao-thi-truong-xe-cong-nghe-viet-241741.html</a></p>
+<p>Nhân Dân. (2023, 5 tháng 10). Bộ Thông tin và Truyền thông công bố kết luận kiểm tra TikTok Việt Nam. <em>Nhân Dân điện tử</em>. <a href="https://nhandan.vn/bo-thong-tin-va-truyen-thong-cong-bo-ket-luan-kiem-tra-tiktok-viet-nam-post776047.html" class="uri">https://nhandan.vn/bo-thong-tin-va-truyen-thong-cong-bo-ket-luan-kiem-tra-tiktok-viet-nam-post776047.html</a></p>
+<p>Nhân Dân. (2026, 7 tháng 6). Mở rộng hệ sinh thái tiện ích số trên VNeID. <em>Nhân Dân điện tử</em>. <a href="https://nhandan.vn/mo-rong-he-sinh-thai-tien-ich-so-tren-vneid-post967527.html" class="uri">https://nhandan.vn/mo-rong-he-sinh-thai-tien-ich-so-tren-vneid-post967527.html</a></p>
+<p>Niyonzima, O. (2018, 23 tháng 1). Rwanda adopts drone performance instrument. <em>KT Press</em>. <a href="https://www.ktpress.rw/2018/01/rwanda-adopts-drone-performance-instrument/" class="uri">https://www.ktpress.rw/2018/01/rwanda-adopts-drone-performance-instrument/</a></p>
+<p>Outlook Money. (2026, 11 tháng 11). UPI MDR charges: When will new merchant transaction fees take effect. <em>Outlook Money</em>. <a href="https://www.outlookmoney.com/banking/upi-mdr-charges-when-will-new-merchant-transaction-fees-take-effect" class="uri">https://www.outlookmoney.com/banking/upi-mdr-charges-when-will-new-merchant-transaction-fees-take-effect</a></p>
+<p>Pháp Luật TP. Hồ Chí Minh. (2018, 28 tháng 12). Tòa tuyên Grab bồi thường hơn 4,8 tỉ cho Vinasun. <em>Pháp Luật TP. Hồ Chí Minh</em>. <a href="https://tuoitre.vn/plo/toa-tuyen-grab-boi-thuong-hon-48-ti-cho-vinasun-post509353.html" class="uri">https://tuoitre.vn/plo/toa-tuyen-grab-boi-thuong-hon-48-ti-cho-vinasun-post509353.html</a></p>
+<p>Pháp Luật TP. Hồ Chí Minh. (2023, 7 tháng 12). TikTok đã thực hiện 4 trong 9 nội dung mà Bộ TT&amp;TT yêu cầu. <em>Pháp Luật TP. Hồ Chí Minh</em>. <a href="https://tuoitre.vn/plo/tiktok-da-thuc-hien-4-trong-9-noi-dung-ma-bo-tttt-yeu-cau-post765607.html" class="uri">https://tuoitre.vn/plo/tiktok-da-thuc-hien-4-trong-9-noi-dung-ma-bo-tttt-yeu-cau-post765607.html</a></p>
+<p>Sài Gòn Giải Phóng. (2023, 15 tháng 3). Tuyên án nhóm mua bán trái phép dữ liệu cá nhân. <em>Sài Gòn Giải Phóng Online</em>. <a href="https://www.sggp.org.vn/tuyen-an-nhom-mua-ban-trai-phep-du-lieu-ca-nhan-post682118.html" class="uri">https://www.sggp.org.vn/tuyen-an-nhom-mua-ban-trai-phep-du-lieu-ca-nhan-post682118.html</a></p>
+<p>Sài Gòn Giải Phóng. (2025, 18 tháng 8). Chính thức vận hành hệ thống cơ sở dữ liệu Trung tâm Dữ liệu quốc gia. <em>Sài Gòn Giải Phóng Online</em>. <a href="https://www.sggp.org.vn/chinh-thuc-van-hanh-he-thong-co-so-du-lieu-trung-tam-du-lieu-quoc-gia-post808994.html" class="uri">https://www.sggp.org.vn/chinh-thuc-van-hanh-he-thong-co-so-du-lieu-trung-tam-du-lieu-quoc-gia-post808994.html</a></p>
+<p>Sài Gòn Giải Phóng. (2026, 24 tháng 6). Gỡ bỏ hơn 94% nội dung xấu độc trên nền tảng xuyên biên giới. <em>Sài Gòn Giải Phóng Online</em>. <a href="https://www.sggp.org.vn/go-bo-hon-94-noi-dung-xau-doc-tren-nen-tang-xuyen-bien-gioi-post858921.html" class="uri">https://www.sggp.org.vn/go-bo-hon-94-noi-dung-xau-doc-tren-nen-tang-xuyen-bien-gioi-post858921.html</a></p>
+<p>Scroll.in. (2017, 16 tháng 10). Denied food because she did not have Aadhaar-linked ration card, Jharkhand girl dies of starvation. <em>Scroll.in</em>. <a href="https://scroll.in/article/854225/denied-food-because-she-did-not-have-aadhaar-linked-ration-card-jharkhand-girl-dies-of-starvation" class="uri">https://scroll.in/article/854225/denied-food-because-she-did-not-have-aadhaar-linked-ration-card-jharkhand-girl-dies-of-starvation</a></p>
+<p>Tạp chí Công Thương. (2019, 19 tháng 6). Hội đồng Cạnh tranh: Vụ Grab mua lại Uber không vi phạm Luật Cạnh tranh. <em>Tạp chí Công Thương</em>. <a href="https://tapchicongthuong.vn/hoi-dong-canh-tranh-\-vu-grab-mua-lai-uber-khong-vi-pham-luat-canh-tranh-63332.htm" class="uri">https://tapchicongthuong.vn/hoi-dong-canh-tranh-\-vu-grab-mua-lai-uber-khong-vi-pham-luat-canh-tranh-63332.htm</a></p>
+<p>Tạp chí Ngân hàng. (2021, 14 tháng 10). Kiểm tra tình trạng nợ dễ dàng với CIC Credit Connect. <a href="https://tapchinganhang.gov.vn/kiem-tra-tinh-trang-no-de-dang-voi-cic-credit-connect-3865.html" class="uri">https://tapchinganhang.gov.vn/kiem-tra-tinh-trang-no-de-dang-voi-cic-credit-connect-3865.html</a></p>
+<p>The Korea Herald. (2026, 21 tháng 1). Korea sets AI safety rules, first in world. <em>The Korea Herald</em>. <a href="https://www.koreaherald.com/article/10659711" class="uri">https://www.koreaherald.com/article/10659711</a></p>
+<p>The Quint. (2018, 27 tháng 3). Aadhaar authentication for govt services fails 12% of time: UIDAI. <em>The Quint</em>. <a href="https://www.thequint.com/news/india/uidai-ceo-admits-aadhaar-authentication-failure-rate-12" class="uri">https://www.thequint.com/news/india/uidai-ceo-admits-aadhaar-authentication-failure-rate-12</a></p>
+<p>Thị trường Tài chính Tiền tệ. (2025, 4 tháng 10). 128,9 triệu hồ sơ khách hàng được xác thực, lừa đảo tài chính giảm mạnh. <a href="https://thitruongtaichinhtiente.vn/128-9-trieu-ho-so-khach-hang-duoc-xac-thuc-lua-dao-tai-chinh-giam-manh-70878.html" class="uri">https://thitruongtaichinhtiente.vn/128-9-trieu-ho-so-khach-hang-duoc-xac-thuc-lua-dao-tai-chinh-giam-manh-70878.html</a></p>
+<p>Thu Giang. (2025, 22 tháng 12). Hoàn thiện hệ thống tiêu chuẩn, dẫn dắt phát triển AI và bảo đảm an ninh mạng. <em>Báo Điện tử Chính phủ</em>. <a href="https://baochinhphu.vn/hoan-thien-he-thong-tieu-chuan-dan-dat-phat-trien-ai-va-bao-dam-an-ninh-mang-102251220184226554.htm" class="uri">https://baochinhphu.vn/hoan-thien-he-thong-tieu-chuan-dan-dat-phat-trien-ai-va-bao-dam-an-ninh-mang-102251220184226554.htm</a></p>
+<p>Tuổi Trẻ. (2023a, 11 tháng 8). Cục trưởng C06 Bộ Công an: Người dân hãy cung cấp khó khăn, vướng mắc về VNeID cho chúng tôi. <em>Tuổi Trẻ Online</em>. <a href="https://tuoitre.vn/cuc-truong-c06-bo-cong-an-nguoi-dan-hay-cung-cap-kho-khan-vuong-mac-ve-vneid-cho-chung-toi-20230811100445121.htm" class="uri">https://tuoitre.vn/cuc-truong-c06-bo-cong-an-nguoi-dan-hay-cung-cap-kho-khan-vuong-mac-ve-vneid-cho-chung-toi-20230811100445121.htm</a></p>
+<p>Tuổi Trẻ. (2023b, 5 tháng 10). Công bố hàng loạt vi phạm của TikTok tại Việt Nam. <em>Tuổi Trẻ Online</em>. <a href="https://tuoitre.vn/cong-bo-hang-loat-vi-pham-cua-tiktok-tai-viet-nam-20231005165326883.htm" class="uri">https://tuoitre.vn/cong-bo-hang-loat-vi-pham-cua-tiktok-tai-viet-nam-20231005165326883.htm</a></p>
+<p>Tuổi Trẻ. (2023c, 16 tháng 3). Phạt tù 8 bị cáo trong vụ bán dữ liệu thông tin cá nhân. <em>Tuổi Trẻ Online</em>. <a href="https://tuoitre.vn/plo/phat-tu-8-bi-cao-trong-vu-ban-du-lieu-thong-tin-ca-nhan-109724088.htm" class="uri">https://tuoitre.vn/plo/phat-tu-8-bi-cao-trong-vu-ban-du-lieu-thong-tin-ca-nhan-109724088.htm</a></p>
+<p>Tuổi Trẻ. (2026a, 23 tháng 6). Tài xế công nghệ, shipper, bán hàng online chưa được bổ sung vào diện đóng bảo hiểm bắt buộc: Bộ Nội vụ nêu lý do. <em>Tuổi Trẻ Online</em>. <a href="https://tuoitre.vn/tai-xe-cong-nghe-shipper-ban-hang-online-chua-duoc-bo-sung-vao-dien-dong-bao-hiem-bat-buoc-bo-noi-vu-neu-ly-do-100260623132934575.htm" class="uri">https://tuoitre.vn/tai-xe-cong-nghe-shipper-ban-hang-online-chua-duoc-bo-sung-vao-dien-dong-bao-hiem-bat-buoc-bo-noi-vu-neu-ly-do-100260623132934575.htm</a></p>
+<p>Tuổi Trẻ. (2026b, 15 tháng 8). Đề xuất tài xế công nghệ, bán hàng online, lao động tại công trường xây dựng đóng bảo hiểm bắt buộc. <em>Tuổi Trẻ Online</em>. <a href="https://tuoitre.vn/de-xuat-tai-xe-cong-nghe-ban-hang-online-lao-dong-tai-cong-truong-xay-dung-dong-bao-hiem-bat-buoc-100260815100110913.htm" class="uri">https://tuoitre.vn/de-xuat-tai-xe-cong-nghe-ban-hang-online-lao-dong-tai-cong-truong-xay-dung-dong-bao-hiem-bat-buoc-100260815100110913.htm</a></p>
+<p>Vietnam+. (2019, 2 tháng 7). Cục Cạnh tranh khiếu nại quyết định xử lý vụ việc Grab mua lại Uber. <em>Vietnam+ (Thông tấn xã Việt Nam)</em>. <a href="https://www.vietnamplus.vn/cuc-canh-tranh-khieu-nai-quyet-dinh-xu-ly-vu-viec-grab-mua-lai-uber-post579988.vnp" class="uri">https://www.vietnamplus.vn/cuc-canh-tranh-khieu-nai-quyet-dinh-xu-ly-vu-viec-grab-mua-lai-uber-post579988.vnp</a></p>
+<p>VietnamFinance. (2020, 10 tháng 3). Bác kháng cáo, buộc Grab bồi thường gần 5 tỷ cho Vinasun. <em>VietnamFinance</em>. <a href="https://vietnamfinance.vn/bac-khang-cao-buoc-grab-boi-thuong-gan-5-ty-cho-vinasun-d47505.html" class="uri">https://vietnamfinance.vn/bac-khang-cao-buoc-grab-boi-thuong-gan-5-ty-cho-vinasun-d47505.html</a></p>
+<p>VietnamFinance. (2026, 12 tháng 11). Sàn tài sản số chưa đáp ứng đủ điều kiện, nhà đầu tư bao giờ được giao dịch hợp pháp? <em>VietnamFinance</em>. <a href="https://vietnamfinance.vn/san-tai-san-so-chua-dap-ung-du-dieu-kien-nha-dau-tu-bao-gio-duoc-giao-dich-hop-phap-d153537.html" class="uri">https://vietnamfinance.vn/san-tai-san-so-chua-dap-ung-du-dieu-kien-nha-dau-tu-bao-gio-duoc-giao-dich-hop-phap-d153537.html</a></p>
+<p>VietNamNet. (2025, 6 tháng 5). Tỷ lệ hồ sơ trực tuyến toàn trình của cả nước tăng nhẹ trong tháng 4. <em>VietNamNet</em>. <a href="https://vietnamnet.vn/ty-le-ho-so-truc-tuyen-toan-trinh-cua-ca-nuoc-tang-nhe-trong-thang-4-2398156.html" class="uri">https://vietnamnet.vn/ty-le-ho-so-truc-tuyen-toan-trinh-cua-ca-nuoc-tang-nhe-trong-thang-4-2398156.html</a></p>
+<p>VietNamNet. (2026, 1 tháng 6). Millions of mobile subscribers risk suspension after June 15 VNeID deadline. <em>VietNamNet Global</em>. <a href="https://vietnamnet.vn/en/millions-of-mobile-subscribers-risk-suspension-after-june-15-vneid-deadline-2521521.html" class="uri">https://vietnamnet.vn/en/millions-of-mobile-subscribers-risk-suspension-after-june-15-vneid-deadline-2521521.html</a></p>
+<p>VnEconomy. (2019, 19 tháng 6). Thương vụ Grab mua Uber: Thị phần vượt 50% nhưng Grab vẫn được tuyên “vô tội”. <em>VnEconomy</em>. <a href="https://vneconomy.vn/thuong-vu-grab-mua-uber-thi-phan-vuot-50-nhung-grab-van-duoc-tuyen-vo-toi.htm" class="uri">https://vneconomy.vn/thuong-vu-grab-mua-uber-thi-phan-vuot-50-nhung-grab-van-duoc-tuyen-vo-toi.htm</a></p>
+<p>VnExpress. (2026, 7 tháng 2). Mordor Intelligence: Xanh SM vượt 50% thị phần gọi xe công nghệ. <em>VnExpress</em>. <a href="https://vnexpress.net/mordor-intelligence-xanh-sm-vuot-50-thi-phan-goi-xe-cong-nghe-5015512.html" class="uri">https://vnexpress.net/mordor-intelligence-xanh-sm-vuot-50-thi-phan-goi-xe-cong-nghe-5015512.html</a></p>
+<p>VnExpress International. (2019, 25 tháng 6). Why Vietnam bucked the trend on Grab-Uber deal. <em>VnExpress International</em>. <a href="https://e.vnexpress.net/news/business/companies/why-vietnam-bucked-the-trend-on-grab-uber-deal-3942842.html" class="uri">https://e.vnexpress.net/news/business/companies/why-vietnam-bucked-the-trend-on-grab-uber-deal-3942842.html</a></p>
+<p>VOV. (2026, 30 tháng 9). Ngành công nghệ số tăng trưởng 36%, 4,86 tỷ giao dịch dữ liệu quốc gia. <em>VOV.VN</em>. <a href="https://vov.vn/xa-hoi/nganh-cong-nghe-so-tang-truong-36-486-ty-giao-dich-du-lieu-quoc-gia-post1337222.vov" class="uri">https://vov.vn/xa-hoi/nganh-cong-nghe-so-tang-truong-36-486-ty-giao-dich-du-lieu-quoc-gia-post1337222.vov</a></p>
+<p>Whittaker, S. (2018, 24 tháng 1). Zipline spearheads drone performance regulations in Rwanda. <em>Drone Below</em>. <a href="https://dronebelow.com/2018/01/24/zipline-spearheads-drone-performance-regulations-rwanda/" class="uri">https://dronebelow.com/2018/01/24/zipline-spearheads-drone-performance-regulations-rwanda/</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/dongkien\.github\.io\/quantriso\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Bùi Thị Lý và Đỗ Ngọc Kiên · Trang đồng hành của sách <em>Quản trị số</em> (Nhà xuất bản Kinh tế - Tài chính)</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

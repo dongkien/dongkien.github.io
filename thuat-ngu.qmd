@@ -1,0 +1,326 @@
+---
+title: "Thuật ngữ Việt - Anh"
+---
+
+*Danh mục các thuật ngữ chính dùng trong sách, sắp theo trật tự tiếng Việt. Thuật ngữ tiếng Anh
+in nghiêng là dạng gốc trong tài liệu nghiên cứu quốc tế.*
+
+**AI đáng tin cậy**: *trustworthy AI*
+
+**Ba đòn bẩy thiết kế**: *three design levers* (pháp luật, kiến trúc kỹ thuật, thị trường: ba nhóm
+công cụ mà nhà nước có thể dùng để chủ động đặt yêu cầu; Dẫn nhập mục 3, mục 2.4)
+
+**Bảo mật theo thiết kế**: *security by design*
+
+**Bắt chước đồng dạng**: *isomorphic mimicry* (bộ máy mang hình thức của một nhà nước có năng lực mà không làm được chức năng tương ứng; Pritchett và cộng sự, 2013; Dẫn nhập mục 4)
+
+**Bất định chiến lược**: *strategic uncertainty* (khi không ai biết trước lời giải đúng; Sabel và Zeitlin, 2010; mục 12.6)
+
+**Bẫy năng lực**: *capability trap* (trạng thái tự duy trì trong đó năng lực thực thi của bộ máy
+đứng yên hoặc sa sút suốt nhiều năm dù cải cách vẫn diễn ra; bắt chước đồng dạng là một cơ chế dẫn
+tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017; Dẫn nhập mục 4, mục 12.2)
+
+**Bốn tầng của tập hợp văn bản**: *four tiers of the legal corpus* (Chương 10)
+
+**Bốn thất bại của cơ chế cũ**: *four failures of the classical regulatory mechanism* (Chương 2)
+
+**Cạnh tranh phi giá**: *nonprice competition*
+
+**Cấu trúc quản trị**: *governance structure*
+
+**Cấu trúc quản trị hình thức**: *decoupled governance structure* (nhãn phân tích của cuốn sách, gần với *decoupling* và *symbolic compliance* trong lý thuyết thể chế; không đồng nghĩa với *formal governance*, tức quản trị đã được chính thức hóa)
+
+**Cấu trúc quản trị thích ứng**: *adaptive governance structure*
+
+**Chấm điểm xã hội**: *social scoring*
+
+**Chế độ điều tiết đa tâm**: *polycentric regulatory regime*
+
+**Chế tài dựa trên khuyến khích**: *incentive-based sanction*
+
+**Chi phí chuyển đổi**: *switching costs*
+
+**Chỉ hỏi một lần**: *once-only*
+
+**Chính phủ như một nền tảng**: *government as a platform*
+
+**Chống độc quyền**: *antitrust*
+
+**Chu trình quản trị động**: *dynamic governance cycle* (Chương 8)
+
+**Chủ nghĩa hiến định số**: *digital constitutionalism*
+
+**Chủ nghĩa quản lý**: *managerialism* (Cohen, 2019)
+
+**Chủ thể (của quản trị)**: *actor*
+
+**Chuẩn mực chung**: *standard* (đối lập với quy tắc, *rule*, theo Kaplow, 1992)
+
+**Chuẩn mực xã hội**: *social norms* (một trong bốn phương thức điều tiết của Lessig, phương thức
+duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mục 2.4)
+
+**Có thể tiên liệu**: *predictability*
+
+**Con người trong vòng lặp**: *human-in-the-loop*
+
+**Công nghệ pháp quy**: *regtech*
+
+**Công nghệ vì cộng đồng**: *civic tech*
+
+**Công nhận theo thành tích tuân thủ**: *earned recognition*
+
+**Cơ chế đặt chuẩn đa bên**: *multistakeholder standard setting* (cơ chế để nhiều bên cùng soạn chuẩn, thuộc bình diện thiết chế; khác với *social norms*, phương thức chuẩn mực xã hội của Lessig)
+
+**Dịch chuyển dữ liệu**: *data portability*
+
+**Dịch vụ tin cậy**: *trust services*
+
+**Dựa trên hiệu năng**: *performance-based*
+
+**Dựa trên mục tiêu / dựa trên kết quả**: *goal-based / outcome-based*
+
+**Dựa trên quy tắc**: *rule-based*
+
+**Dương tính giả / âm tính giả**: *false positive / false negative*
+
+**Đa kết nối**: *multi-homing*
+
+**Đa nhiệm vụ**: *multitask* (mô hình trong đó thưởng mạnh cho phần việc đo được sẽ kéo sự chú ý khỏi phần không đo được; Holmstrom và Milgrom, 1991; mục 12.3)
+
+**Điểm nghẽn**: *bottleneck* (Chương 12)
+
+**Điều tiết bằng thuật toán**: *algorithmic regulation*
+
+**Điều tiết dựa trên quản trị nội bộ**: *management-based regulation*
+
+**Điều tiết dựa trên rủi ro**: *risk-based regulation*
+
+**Điều tiết đáp ứng**: *responsive regulation*
+
+**Điều tiết phi tập trung**: *decentred regulation*
+
+**Định danh số gốc**: *foundational digital identity*
+
+**Đồng điều tiết**: *co-regulation*
+
+**Đồng kiến tạo**: *co-create*
+
+**Động cơ nghề nghiệp**: *career concerns* (động cơ xuất phát từ triển vọng thăng tiến, yếu đi khi
+cơ quan theo đuổi nhiều sứ mệnh; Dewatripont và cộng sự, 1999; mục 12.3)
+
+**Đơn kết nối**: *single-homing*
+
+**Gánh tải quá sớm**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt năng lực hiện có của nó; Pritchett và cộng sự, 2013; mục 12.4)
+
+**Hạ tầng số công**: *digital public infrastructure (DPI)*
+
+**Hàng hóa niềm tin**: *credence goods*
+
+**Hệ sinh thái số mở**: *open digital ecosystem*
+
+**Hệ thống của các hệ thống**: *system of systems*
+
+**Hiến định hóa**: *constitutionalisation*
+
+**Hiệu ứng mạng**: *network effects* (giá trị của một sản phẩm hay nền tảng với mỗi người dùng
+tăng theo số người dùng, ở cùng phía hay ở phía bên kia của nền tảng; mục 2.3, Chương 6, NCTH
+7.5.4)
+
+**Học tăng cường**: *reinforcement learning*
+
+**Hội tụ thực - số**: *cyber-physical convergence*
+
+**Hộp đen**: *black box*
+
+**Kẻ thắng ăn cả**: *winner-take-all*
+
+**Khả dụng và quy mô**: *availability and scale*
+
+**Khả năng dự đoán**: *foreseeability*
+
+**Khóa chân**: *lock-in*
+
+**Khoảng cách ẩn**: *hidden implementation gap*
+
+**Khoảng trống quản trị**: *governance gap*
+
+**Không gian dữ liệu**: *data space*
+
+**Khống chế cơ quan điều tiết**: *regulatory capture*
+
+**Khử nhận dạng**: *de-identification*
+
+**Kiểm thử đối kháng**: *red-teaming* (một dạng của *adversarial testing*; khác với kiểm thử độ bền, *robustness testing*)
+
+**Kiểm toán thuật toán**: *algorithmic audit*
+
+**Kiến trúc lựa chọn**: *choice architecture*
+
+**Kiến trúc như hạ tầng xã hội**: *architecture as social infrastructure*
+
+**Lấy con người làm trung tâm**: *human-centred*
+
+**Liên thông**: *interoperability*
+
+**Lớp chắn tự động**: *guardrails*
+
+**Mã là luật**: *code is law*
+
+**Mệnh lệnh và kiểm soát**: *command-and-control*
+
+**Môi giới dữ liệu**: *data broker*
+
+**Mục đích / phương tiện**: *ends / means*
+
+**Năm trụ thiết kế**: *five design pillars* (Chương 11)
+
+**Năng lực kiến trúc**: *architectural capability*
+
+**Năng lực nhà nước**: *state capacity*
+
+**Nghi thức hóa điều tiết**: *regulatory ritualism* (cơ quan điều tiết hay bên bị điều tiết, có
+khi cả hai, chấp nhận các thủ tục, phương tiện điều tiết đã được thể chế hóa mà không còn chú ý
+tới mục tiêu chúng phục vụ; Braithwaite và cộng sự, 2007; Dẫn nhập mục 4)
+
+**Ngoại ứng**: *externality* (chi phí hay lợi ích mà một hoạt động sản xuất, tiêu dùng hay giao
+dịch gây ra cho người ngoài cuộc và không được phản ánh trong giá; mục 1.4, 3.3, 4.2, 4.3)
+
+**Người gác cổng**: *gatekeeper*
+
+**Người tránh chi phí rẻ nhất**: *cheapest cost avoider* (bên có thể tránh tổn thất với chi phí
+thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Calabresi (1970); mục 5.3, 5.6)
+
+**Nhà quản trị mới**: *the new governors*
+
+**Nút cổ chai cạnh tranh**: *competitive bottleneck* (cấu hình thị trường hai mặt trong đó một phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, nên mỗi nền tảng giữ độc quyền cục bộ đối với quyền tiếp cận phía thứ nhất; Armstrong, 2006; NCTH 6.5.4)
+
+**Phình mục đích**: *function creep*
+
+**Phúc lợi người tiêu dùng**: *consumer welfare*
+
+**Phương thức điều tiết**: *modalities of regulation*
+
+**Quản lý bằng thuật toán**: *algorithmic management*
+
+**Quản trị**: *governance*
+
+**Quản trị bằng thiết kế**: *governance by design*
+
+**Quản trị đa bên**: *multistakeholder governance*
+
+**Quản trị đón đầu**: *anticipatory governance*
+
+**Quản trị không cần chính quyền**: *governing without government*
+
+**Quản trị linh hoạt**: *agile governance* (tên gọi trong khung của METI và Diễn đàn Kinh tế Thế giới)
+
+**Quản trị số**: *digital governance*
+
+**Quản trị thích ứng**: *adaptive governance* (cơ chế mà cuốn sách đề xuất, mục 8.5)
+
+**Quản trị thử nghiệm**: *experimentalist governance*
+
+**Quy định trước / thực thi sau**: *ex-ante / ex-post*
+
+**Quy tắc không chuyển nhượng**: *inalienability rule*
+
+**Quy tắc tài sản**: *property rule* (Calabresi và Melamed, 1972)
+
+**Quy tắc trách nhiệm**: *liability rule*
+
+**Quyền được lãng quên**: *right to be forgotten*
+
+**Quyền lực phân tán**: *polyarchic distribution of power* (khi không chủ thể nào đủ sức áp đặt lời giải của mình lên các bên còn lại; Sabel và Zeitlin, 2010; mục 12.6)
+
+**Riêng tư sai biệt**: *differential privacy*
+
+**Riêng tư theo thiết kế**: *privacy by design*
+
+**Sàn dữ liệu**: *data exchange*
+
+**Sản xuất ngang hàng dựa trên tài sản chung**: *commons-based peer production*
+
+**Sáu trụ cột**: *six pillars* (nhãn của cuốn sách cho khung quản trị linh hoạt của METI, *Governance Innovation*; mục 8.6)
+
+**Siêu điều tiết**: *meta-regulation*
+
+**Siêu thúc đẩy**: *hypernudge*
+
+**Society 5.0**: *Society 5.0*
+
+**Sự đứt kết nối pháp lý**: *regulatory disconnection*
+
+**Tách bạch cấu trúc**: *structural separation*
+
+**Tách rời**: *decoupling* (khoảng cách giữa cấu trúc hình thức dựng lên để được coi là chính danh với hoạt động thực của tổ chức; Meyer và Rowan, 1977; Dẫn nhập mục 4)
+
+**Tài nguyên / tài sản / quyền (về dữ liệu)**: *resource / asset / right*
+
+**Tài sản mã hóa**: *crypto-assets*
+
+**Thái độ thiết kế**: *design attitude*
+
+**Thâu tóm triệt tiêu**: *killer acquisition*
+
+**Thế độc quyền mua**: *monopsony*
+
+**Thế lưỡng nan Collingridge**: *Collingridge dilemma*
+
+**Thị trường nhiều phía**: *multi-sided market*
+
+**Thiên lệch (thuật toán)**: *(algorithmic) bias*
+
+**Thiên lệch tự động hóa**: *automation bias*
+
+**Thiết kế cấu trúc quản trị**: *governance design* (gần với *institutional design* trong các nghiên cứu đã có)
+
+**Thử nghiệm có kiểm soát**: *regulatory sandbox*
+
+**Thực thi có chọn lọc**: *selective enforcement* (cách giải thích cạnh tranh với giả thuyết thước
+đo; cách giải thích này dự báo cường độ kiểm tra chênh nhau nhiều giữa các doanh nghiệp cùng
+ngành, cùng quy mô, đồng thời không đổi khi bộ tiêu chí đổi; mục 12.3)
+
+**Tính bất định**: *uncertainty*
+
+**Tính giải thích được**: *explainability*
+
+**Tính khả tranh**: *contestability*
+
+**Tính sinh sôi (của hạ tầng mở)**: *generativity*
+
+**Trách nhiệm giải trình**: *accountability*
+
+**Trách nhiệm nghiêm ngặt / không cần lỗi**: *strict / no-fault liability*
+
+**Trung gian dữ liệu**: *data intermediation*
+
+**Tuân thủ biểu tượng**: *symbolic compliance* (tổ chức lập chính sách, quy trình khiếu nại hay
+khóa đào tạo để ứng phó với một đạo luật mơ hồ, rồi chính các cấu trúc ấy được coi là bằng chứng
+tuân thủ; Edelman, 1992, 2016; Dẫn nhập mục 4)
+
+**Tuân thủ hoặc giải trình**: *comply or explain*
+
+**Tuân thủ tích hợp trong thiết kế**: *compliance by design*
+
+**Tuân thủ trang điểm**: *cosmetic compliance* (bên bị điều tiết dựng cơ cấu tuân thủ nội bộ chủ
+yếu để làm đẹp hồ sơ và giảm trách nhiệm pháp lý, còn cơ quan điều tiết và tòa án chấp nhận cơ cấu
+ấy vì khó phân biệt nó với tuân thủ thực chất; Krawiec, 2003; Dẫn nhập mục 4)
+
+**Tuân thủ và giải trình**: *comply and explain* (cách gọi của METI 2020, mục 5.2.1 của báo cáo;
+xem mục 9.3; khác với *comply or explain*, tức tuân thủ hoặc giải trình, trong quản trị công ty)
+
+**Tự điều tiết**: *self-regulation*
+
+**Tự ưu đãi**: *self-preferencing*
+
+**Vấn đề nhịp độ**: *the pacing problem*
+
+**Ví danh tính số**: *digital identity wallet*
+
+**Vị trí ở giữa mạng thông tin**: *nodality*
+
+**Vùng hấp thụ trách nhiệm**: *moral crumple zone*
+
+**Vùng xám pháp lý**: *regulatory grey area*
+
+**Xuất trình chọn lọc**: *selective disclosure*

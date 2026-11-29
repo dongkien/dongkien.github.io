@@ -1,0 +1,4 @@
+table { font-size: 0.88em; }
+td, th { vertical-align: top; }
+.quarto-title-meta { display: none; }
+@media print { nav, .sidebar, #quarto-margin-sidebar, footer { display: none !important; } }

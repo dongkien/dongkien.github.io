@@ -1,0 +1,1939 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Tình trạng văn bản – Quản trị số</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ca88c1ef08ab62f081f459136bd5e805.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Quản trị số</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Giới thiệu</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./van-ban.html" aria-current="page"> 
+<span class="menu-text">Tình trạng văn bản</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cap-nhat.html"> 
+<span class="menu-text">Cập nhật và đính chính</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cong-cu.html"> 
+<span class="menu-text">Công cụ rà dự thảo</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./thuat-ngu.html"> 
+<span class="menu-text">Thuật ngữ</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./tai-lieu.html"> 
+<span class="menu-text">Tài liệu tham khảo</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Trong trang</h2>
+   
+  <ul>
+  <li><a href="#a.-văn-bản-pháp-luật-và-chính-sách-việt-nam" id="toc-a.-văn-bản-pháp-luật-và-chính-sách-việt-nam" class="nav-link active" data-scroll-target="#a.-văn-bản-pháp-luật-và-chính-sách-việt-nam">A. Văn bản pháp luật và chính sách Việt Nam</a></li>
+  <li><a href="#b.-các-mốc-áp-dụng-còn-treo-sau-ngày-30-tháng-11-năm-2026" id="toc-b.-các-mốc-áp-dụng-còn-treo-sau-ngày-30-tháng-11-năm-2026" class="nav-link" data-scroll-target="#b.-các-mốc-áp-dụng-còn-treo-sau-ngày-30-tháng-11-năm-2026">B. Các mốc áp dụng còn treo sau ngày 30 tháng 11 năm 2026</a></li>
+  <li><a href="#c.-văn-bản-quốc-tế-chính" id="toc-c.-văn-bản-quốc-tế-chính" class="nav-link" data-scroll-target="#c.-văn-bản-quốc-tế-chính">C. Văn bản quốc tế chính</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Tình trạng văn bản</h1>
+<p class="subtitle lead">Phụ lục 1 của sách, cập nhật sau mốc chốt</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Bảng dưới đây là Phụ lục 1 của sách. Thay đổi sau mốc chốt được ghi ở trang <a href="./cap-nhat.html">Cập nhật và đính chính</a> và đưa vào bảng này, kèm ngày tra. Trước khi dùng cho một việc cụ thể, người đọc nên tra tình trạng hiện hành ở nguồn chính thức (Công báo, Cơ sở dữ liệu quốc gia về văn bản pháp luật).</p>
+</div>
+</div>
+<p><em>Văn bản pháp luật và số liệu trong sách được chốt đến ngày 30 tháng 11 năm 2026; ở những chỗ thân bài ghi “tính đến tháng 9 năm 2026” hay “tính đến ngày 31 tháng 10 năm 2026”, mốc ấy là thời điểm dữ kiện được kiểm tra lần cuối (Cách đọc cuốn sách). Ba luật Quốc hội thông qua trong tháng 11 năm 2026 mà sách phân tích (luật sửa đổi Luật Cạnh tranh và ba luật khác, Luật An ninh dữ liệu, Luật Định danh và xác thực điện tử) chưa có hiệu lực tại mốc chốt, chưa có số hiệu và chưa đăng Công báo tới ngày 21/11/2026. Sách ghi chúng theo thông cáo báo chí của Kỳ họp thứ Hai và theo dự thảo: hai luật thông qua ngày 20/11 theo toàn văn dự thảo trình Quốc hội thông qua, luật thông qua ngày 13/11 theo dự thảo lấy ý kiến tháng 6 năm 2026. Những luật khác của Kỳ họp thứ Hai có sửa hay thay văn bản sách dẫn không có dòng riêng ở mục A mà chỉ được ghi ở dòng của văn bản bị sửa, theo tin báo chí; luật nào đã biết mốc hiệu lực thì có thêm một dòng ở mục B. Phụ lục gom về một chỗ số hiệu, ngày ban hành, ngày có hiệu lực và tình trạng của những văn bản sách dẫn. Nhiều văn bản sẽ còn được sửa đổi, thay thế hoặc hướng dẫn thêm sau mốc chốt; trước khi dùng một phân tích của sách cho việc cụ thể, người đọc nên tra tình trạng hiện hành ở nguồn chính thức.</em></p>
+<p><em>Quy ước. “Đang hiệu lực” nghĩa là đến mốc chốt sách không ghi nhận văn bản thay thế hay bãi bỏ, chứ không xác nhận rằng văn bản chưa từng được sửa. Dấu “-” ở cột ngày nghĩa là sách không nêu ngày hiệu lực; với văn kiện chỉ đạo, dấu này đi kèm ghi chú “(văn kiện chỉ đạo)”. Ở mục B, mốc chưa xác định được ngày cụ thể thì ghi bằng lời. “Sách không ghi” ở cột tình trạng nghĩa là sách không nêu dữ kiện ấy. “Theo bản gốc” nghĩa là dữ kiện được đối chiếu với toàn văn văn bản gốc. Cột cuối ghi chương dẫn chính: DN là Dẫn nhập, KL là Kết luận, PL2 và PL3 là Phụ lục 2 và Phụ lục 3, số là số chương. Bảng 10.1 ở mục 10.2 xếp các văn bản trụ cột theo nhịp lập pháp; phụ lục này rộng hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.</em></p>
+<section id="a.-văn-bản-pháp-luật-và-chính-sách-việt-nam" class="level2">
+<h2 class="anchored" data-anchor-id="a.-văn-bản-pháp-luật-và-chính-sách-việt-nam">A. Văn bản pháp luật và chính sách Việt Nam</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 21%">
+<col style="width: 31%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Văn bản (số hiệu, tên ngắn)</th>
+<th style="text-align: left;">Ban hành; hiệu lực</th>
+<th style="text-align: left;">Tình trạng tại 30/11/2026</th>
+<th style="text-align: left;">Chương</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Văn kiện của Đảng</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị quyết 57-NQ/TW về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số</td>
+<td style="text-align: left;">22/12/2024; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Đang hiệu lực; mục tiêu đến 2030, tầm nhìn 2045</td>
+<td style="text-align: left;">DN, 5, 8, 10, 11, 12, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị quyết 68-NQ/TW về kinh tế tư nhân</td>
+<td style="text-align: left;">4/5/2025; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 229-QĐ/TW thành lập Ban Chỉ đạo Trung ương</td>
+<td style="text-align: left;">10/1/2025; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Đang hiệu lực; Ban Chỉ đạo được kiện toàn nhân sự theo Quyết định 208-QĐ/TW</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quy định 230-QĐ/TW về chức năng, nhiệm vụ Ban Chỉ đạo</td>
+<td style="text-align: left;">10/1/2025; -</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Quy định 215-QĐ/TW</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 208-QĐ/TW kiện toàn nhân sự Ban Chỉ đạo</td>
+<td style="text-align: left;">30/7/2026; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Đang hiệu lực; sách chỉ thấy văn bản này được nêu trong phần căn cứ của Quy định 215-QĐ/TW (mục 10.3)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quy định 215-QĐ/TW sửa Quy định 230-QĐ/TW</td>
+<td style="text-align: left;">18/8/2026; từ ngày ký (Điều 3, theo bản gốc)</td>
+<td style="text-align: left;">Đang hiệu lực; Bộ Công an là Cơ quan Thường trực Ban Chỉ đạo (khoản 7 Điều 1, tức Điều 9 sửa đổi)</td>
+<td style="text-align: left;">10, 12, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Hiến pháp, bộ luật, luật và nghị quyết của Quốc hội</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hiến pháp năm 2013</td>
+<td style="text-align: left;">2013; -</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Nghị quyết 203/2025/QH15 (thông qua và có hiệu lực 16/6/2025; Điều 9, 10, khoản 1 Điều 84, Điều 110, 111)</td>
+<td style="text-align: left;">3, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Cạnh tranh 27/2004/QH11</td>
+<td style="text-align: left;">3/12/2004; 1/7/2005</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/7/2019, thay bằng Luật 23/2018/QH14; vụ Grab tiếp nhận mảng của Uber được xử lý theo luật này (NCTH 6.5.4)</td>
+<td style="text-align: left;">DN, 6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Giao dịch điện tử 51/2005/QH11</td>
+<td style="text-align: left;">29/11/2005; 1/3/2006</td>
+<td style="text-align: left;">Hết hiệu lực, thay bằng Luật 20/2023/QH15</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Sở hữu trí tuệ 50/2005/QH11 (văn bản hợp nhất 160/2026/VBHN-LQ-VPQH)</td>
+<td style="text-align: left;">29/11/2005; 1/7/2006</td>
+<td style="text-align: left;">Đang hiệu lực; theo văn bản hợp nhất, lần sửa gần nhất là Luật 131/2025/QH15 (từ 1/4/2026) và Luật 11/2026/QH16 sửa Luật Hải quan (từ 1/3/2027); sau ngày hợp nhất còn được sửa bởi luật thông qua 21/11/2026, sách chưa đối chiếu toàn văn</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Công nghệ thông tin 67/2006/QH11</td>
+<td style="text-align: left;">29/6/2006; 1/1/2007</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/7/2026, thay bằng Luật 148/2025/QH15</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật An toàn thông tin mạng 86/2015/QH13</td>
+<td style="text-align: left;">19/11/2015; 1/7/2016</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/7/2026, thay bằng Luật 116/2025/QH15 (Điều 44, theo bản gốc)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bộ luật Dân sự 91/2015/QH13</td>
+<td style="text-align: left;">24/11/2015; 1/1/2017</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">2, 4, 5, 11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bộ luật Tố tụng dân sự 92/2015/QH13</td>
+<td style="text-align: left;">25/11/2015; 1/7/2016</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật 85/2025/QH15 từ 1/7/2025 (chưa đối chiếu Điều 106 mà sách dẫn)</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bộ luật Hình sự 100/2015/QH13</td>
+<td style="text-align: left;">27/11/2015; -</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật 12/2017/QH14, 59/2024/QH15 và 86/2025/QH15 (theo văn bản hợp nhất 137/VBHN-VPQH); Quốc hội đã thông qua Bộ luật Hình sự (sửa đổi) ngày 20/11/2026, hiệu lực từ 1/3/2027 (theo tin Kỳ họp thứ Hai, chưa đọc toàn văn)</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Cạnh tranh 23/2018/QH14</td>
+<td style="text-align: left;">12/6/2018; 1/7/2019</td>
+<td style="text-align: left;">Đang hiệu lực; được sửa bởi luật thông qua 13/11/2026</td>
+<td style="text-align: left;">6, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật An ninh mạng 24/2018/QH14</td>
+<td style="text-align: left;">12/6/2018; 1/1/2019</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/7/2026, thay bằng Luật 116/2025/QH15 (Điều 44, theo bản gốc)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Tố cáo 25/2018/QH14</td>
+<td style="text-align: left;">12/6/2018; 1/1/2019</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật 136/2025/QH15 từ 1/7/2026 (Điều 9 sách dẫn không bị sửa)</td>
+<td style="text-align: left;">9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bộ luật Lao động 45/2019/QH14</td>
+<td style="text-align: left;">20/11/2019; 1/1/2021</td>
+<td style="text-align: left;">Đang hiệu lực; được sửa bởi luật thông qua 21/11/2026 (sửa Bộ luật này cùng Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ, Luật Việc làm), sách chưa đối chiếu toàn văn</td>
+<td style="text-align: left;">1, 9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Bảo hiểm xã hội 41/2024/QH15</td>
+<td style="text-align: left;">29/6/2024; 1/7/2025</td>
+<td style="text-align: left;">Đang hiệu lực; được sửa bởi luật thông qua 21/11/2026; theo tin báo chí, luật sửa đổi này chưa mở rộng diện đóng bắt buộc cho người làm việc qua nền tảng (NCTH 1.5.1), sách chưa đối chiếu toàn văn</td>
+<td style="text-align: left;">1, 9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Đầu tư 61/2020/QH14</td>
+<td style="text-align: left;">17/6/2020; 1/1/2021</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/3/2026 (Điều 7, Phụ lục IV từ 1/7/2026), thay bằng Luật 143/2025/QH15 (Điều 51 khoản 4, theo bản gốc)</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Đầu tư 143/2025/QH15</td>
+<td style="text-align: left;">11/12/2025; 1/3/2026 (khoản 3 Điều 50 từ 1/1/2026; Điều 7, Phụ lục IV từ 1/7/2026)</td>
+<td style="text-align: left;">Đang hiệu lực; vẫn cấm kinh doanh dịch vụ đòi nợ (Điều 6 khoản 1 điểm h); được sửa bởi Luật 24/2026/QH16 (thông qua 24/8/2026, hiệu lực 1/3/2027; điểm m mới về khí N2O từ 1/1/2027, không đụng điểm h) rồi bởi một luật thông qua 20/11/2026, cả hai chưa có hiệu lực</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Giao dịch điện tử 20/2023/QH15</td>
+<td style="text-align: left;">22/6/2023; 1/7/2024</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật 60/2024/QH15, 116/2025/QH15 (Điều 43 khoản 8, từ 1/7/2026), 148/2025/QH15 và Luật 20/2026/QH16 (thông qua 24/8/2026; Điều 3 sửa khoản 4 Điều 28 và đổi tên bộ quản lý ở một số điều, hiệu lực 1/3/2027); danh sách theo phần căn cứ của Luật 20/2026/QH16 (theo bản gốc); Luật Định danh và xác thực điện tử sửa khoản 2 Điều 33 từ 1/7/2027 (Điều 43 khoản 1 dự thảo trình thông qua)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Đấu thầu 22/2023/QH15</td>
+<td style="text-align: left;">23/6/2023; 1/1/2024</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật 57/2024/QH15, 90/2025/QH15 và một số luật tháng 12/2025, trong đó có Luật 116/2025/QH15 (Điều 43 khoản 15, theo bản gốc); Luật Đấu thầu (sửa đổi), 8 chương, 59 điều, thông qua 21/11/2026, hiệu lực 1/3/2027 (theo báo chí; sách chưa đọc điều khoản thay thế)</td>
+<td style="text-align: left;">PL3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15</td>
+<td style="text-align: left;">20/6/2023; 1/7/2024</td>
+<td style="text-align: left;">Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16, 19 từ 1/7/2026 (Điều 43 khoản 2, theo bản gốc), không đụng Điều 3, 34, 35 sách dẫn; được sửa bởi luật thông qua 13/11/2026</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị quyết 107/2023/QH15 về thuế thu nhập doanh nghiệp bổ sung</td>
+<td style="text-align: left;">29/11/2023; 1/1/2024, áp dụng từ năm tài chính 2024</td>
+<td style="text-align: left;">Đang hiệu lực; hướng dẫn bằng Nghị định 236/2025/NĐ-CP</td>
+<td style="text-align: left;">9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Căn cước 26/2023/QH15</td>
+<td style="text-align: left;">27/11/2023; 1/7/2024</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật 118/2025/QH15 từ 1/7/2026; Luật Định danh và xác thực điện tử bổ sung Điều 31, 34, bãi bỏ khoản 14, 15, 16 Điều 3</td>
+<td style="text-align: left;">7, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Dữ liệu 60/2024/QH15</td>
+<td style="text-align: left;">30/11/2024; 1/7/2025</td>
+<td style="text-align: left;">Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 25, 33, 39, 43 từ 1/7/2026 (Điều 43 khoản 5, theo bản gốc); Luật An ninh dữ liệu sửa Điều 8, 22, 25, 27, bãi bỏ Điều 23 từ 1/7/2027</td>
+<td style="text-align: left;">DN, 3, 4, 9, 10, 12, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Ban hành văn bản quy phạm pháp luật 64/2025/QH15</td>
+<td style="text-align: left;">19/2/2025; 1/4/2025</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật 87/2025/QH15; Luật Văn bản quy phạm pháp luật thông qua 20/11/2026, hiệu lực 1/3/2027, được giới thiệu là văn bản thay luật này (theo báo chí, sách chưa đọc toàn văn)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Công nghiệp công nghệ số 71/2025/QH15</td>
+<td style="text-align: left;">14/6/2025; 1/1/2026 (Điều 11, 28, 29 từ 1/7/2025, theo bản gốc)</td>
+<td style="text-align: left;">Đang hiệu lực; Chương IV (AI) và một số khoản bị Luật 134/2025/QH15 bãi bỏ (Điều 33); Luật 116/2025/QH15 thay thế, bãi bỏ cụm từ ở Điều 10, 25 (Điều 43 khoản 4)</td>
+<td style="text-align: left;">2, 8, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15</td>
+<td style="text-align: left;">26/6/2025; 1/1/2026</td>
+<td style="text-align: left;">Đang hiệu lực; nghị định xử phạt riêng có hiệu lực từ 19/8/2026</td>
+<td style="text-align: left;">DN, 3, 4, 5, 6, 10, 11, 12, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Khoa học, công nghệ và đổi mới sáng tạo 93/2025/QH15</td>
+<td style="text-align: left;">27/6/2025; 1/10/2025, riêng Điều 15, 61-66 từ 1/7/2025 (Điều 72)</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị quyết 222/2025/QH15 về Trung tâm tài chính quốc tế</td>
+<td style="text-align: left;">27/6/2025; 1/9/2025</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật An ninh mạng 116/2025/QH15</td>
+<td style="text-align: left;">10/12/2025; 1/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực; Luật An ninh dữ liệu bãi bỏ khoản 3 Điều 2, sửa Điều 26, 28</td>
+<td style="text-align: left;">1, 9, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật 118/2025/QH15 sửa 10 luật về an ninh, trật tự</td>
+<td style="text-align: left;">10/12/2025; 1/7/2026 (điểm a khoản 20 Điều 7 từ 1/1/2026, theo bản gốc)</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">7, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Thương mại điện tử 122/2025/QH15</td>
+<td style="text-align: left;">10/12/2025; 1/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực; Luật Định danh và xác thực điện tử sửa quy định xác thực người bán</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Trí tuệ nhân tạo 134/2025/QH15</td>
+<td style="text-align: left;">10/12/2025; 1/3/2026, trừ nội dung chuyển tiếp (Điều 35)</td>
+<td style="text-align: left;">Đang hiệu lực; hệ thống AI hiện hữu còn chuyển tiếp (mục B)</td>
+<td style="text-align: left;">DN, 5, 8, 10, 11, 12, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật Chuyển đổi số 148/2025/QH15</td>
+<td style="text-align: left;">11/12/2025; 1/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực; Luật Định danh và xác thực điện tử sửa Điều 22</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật sửa Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng</td>
+<td style="text-align: left;">Thông qua 13/11/2026; 1/7/2027 (theo thông cáo báo chí)</td>
+<td style="text-align: left;">Chưa có hiệu lực; toàn văn chưa công bố</td>
+<td style="text-align: left;">6, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Luật An ninh dữ liệu</td>
+<td style="text-align: left;">Thông qua 20/11/2026; 1/7/2027 (Điều 27), chuyển tiếp ở mục B</td>
+<td style="text-align: left;">Chưa có hiệu lực</td>
+<td style="text-align: left;">4, 10, 11, 12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Luật Định danh và xác thực điện tử</td>
+<td style="text-align: left;">Thông qua 20/11/2026; 1/7/2027, riêng cấp chứng thư chữ ký số công cộng qua cơ quan quản lý định danh quốc gia từ 1/3/2027 (Điều 44)</td>
+<td style="text-align: left;">Chưa có hiệu lực</td>
+<td style="text-align: left;">7, 10, 11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Nghị quyết và nghị định của Chính phủ</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 35/2020/NĐ-CP hướng dẫn Luật Cạnh tranh</td>
+<td style="text-align: left;">24/3/2020; 15/5/2020</td>
+<td style="text-align: left;">Đang hiệu lực; ngưỡng thông báo ở Điều 13 được điều chỉnh từ 1/7/2026 đến 28/2/2027 theo Nghị quyết 66.18/2026/NQ-CP; dự thảo nghị định thay thế đã lấy ý kiến tháng 8/2026</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 47/2020/NĐ-CP về chia sẻ dữ liệu số của cơ quan nhà nước</td>
+<td style="text-align: left;">9/4/2020; -</td>
+<td style="text-align: left;">Hết hiệu lực, thay bằng Nghị định 278/2025/NĐ-CP (Điều 23 khoản 2, theo bản gốc)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 123/2020/NĐ-CP về hóa đơn, chứng từ</td>
+<td style="text-align: left;">19/10/2020; -</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/7/2026, thay bằng Nghị định 254/2026/NĐ-CP (Điều 43, theo bản gốc)</td>
+<td style="text-align: left;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 15/2020/NĐ-CP xử phạt về bưu chính, viễn thông, tần số vô tuyến điện, công nghệ thông tin, giao dịch điện tử (được dẫn cho giai đoạn trước Nghị định 330)</td>
+<td style="text-align: left;">3/2/2020; 15/4/2020</td>
+<td style="text-align: left;">Sách không ghi văn bản thay thế; sửa theo Nghị định 14/2022/NĐ-CP và 211/2025/NĐ-CP (theo trang tra cứu pháp luật)</td>
+<td style="text-align: left;">12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân</td>
+<td style="text-align: left;">17/4/2023 (theo bản gốc Nghị định 356); 1/7/2023</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/1/2026, thay bằng Nghị định 356/2025/NĐ-CP</td>
+<td style="text-align: left;">12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 53/2022/NĐ-CP hướng dẫn Luật An ninh mạng 2018</td>
+<td style="text-align: left;">15/8/2022; 1/10/2022</td>
+<td style="text-align: left;">Luật được hướng dẫn đã hết hiệu lực từ 1/7/2026; Nghị định 333/2026/NĐ-CP hướng dẫn luật mới từ 19/8/2026, không có câu bãi bỏ Nghị định 53 mà chỉ nhắc ở điều khoản chuyển tiếp (Điều 31, theo bản Công báo); sách dẫn để đối chiếu</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị quyết 175/NQ-CP về Trung tâm dữ liệu quốc gia</td>
+<td style="text-align: left;">30/10/2023; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">4, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử</td>
+<td style="text-align: left;">25/6/2024; 1/7/2024</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Nghị định 169/2025/NĐ-CP từ 1/7/2025 (Điều 43, sửa Điều 3, Điều 21, khoản 1 Điều 23; theo bản gốc) và Nghị định 320/2026/NĐ-CP từ 28/9/2026</td>
+<td style="text-align: left;">7, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 147/2024/NĐ-CP về Internet và thông tin trên mạng</td>
+<td style="text-align: left;">9/11/2024; 25/12/2024</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Nghị định 116/2026/NĐ-CP (Chương VI) từ 8/4/2026, Điều 23 sách dẫn không bị sửa (theo trang tra cứu pháp luật)</td>
+<td style="text-align: left;">3, 9, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 158/2024/NĐ-CP về vận tải đường bộ</td>
+<td style="text-align: left;">18/12/2024; 1/1/2025</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Nghị định 218/2026/NĐ-CP từ 10/8/2026</td>
+<td style="text-align: left;">1, 8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 43/2025/NĐ-CP về chức năng Bộ Văn hóa, Thể thao và Du lịch</td>
+<td style="text-align: left;">28/2/2025; 1/3/2025</td>
+<td style="text-align: left;">Hết hiệu lực từ 28/7/2026, thay bằng Nghị định 298/2026/NĐ-CP ngày 27/7/2026 (Điều 5 khoản 2, theo bản gốc)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 55/2025/NĐ-CP về chức năng Bộ Khoa học và Công nghệ</td>
+<td style="text-align: left;">2/3/2025; 1/3/2025 (theo bản gốc)</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/7/2026, thay bằng Nghị định 225/2026/NĐ-CP</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 94/2025/NĐ-CP về sandbox ngân hàng</td>
+<td style="text-align: left;">29/4/2025; 1/7/2025</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Nghị định 382/2026/NĐ-CP từ 6/10/2026</td>
+<td style="text-align: left;">DN, 2, 5, 8, 10, 11, 12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 117/2025/NĐ-CP về thuế kinh doanh trên nền tảng số</td>
+<td style="text-align: left;">9/6/2025; 1/7/2025</td>
+<td style="text-align: left;">Hết hiệu lực từ 1/7/2026, thay bằng Nghị định 252/2026/NĐ-CP</td>
+<td style="text-align: left;">9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 165/2025/NĐ-CP hướng dẫn Luật Dữ liệu</td>
+<td style="text-align: left;">30/6/2025; 1/7/2025</td>
+<td style="text-align: left;">Đang hiệu lực; Điều 14 sửa theo Nghị định 278/2025/NĐ-CP, Điều 16 theo Nghị định 356/2025/NĐ-CP (theo bản gốc)</td>
+<td style="text-align: left;">4, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 169/2025/NĐ-CP về sản phẩm, dịch vụ dữ liệu</td>
+<td style="text-align: left;">30/6/2025; 1/7/2025</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Nghị định 347/2026/NĐ-CP từ 15/9/2026</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 236/2025/NĐ-CP hướng dẫn Nghị quyết 107/2023/QH15</td>
+<td style="text-align: left;">29/8/2025; -</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị quyết 05/2025/NQ-CP thí điểm thị trường tài sản mã hóa</td>
+<td style="text-align: left;">9/9/2025; 9/9/2025 (theo bản gốc)</td>
+<td style="text-align: left;">Đang hiệu lực; thí điểm 5 năm</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 273/2025/NĐ-CP về thanh tra Công an nhân dân</td>
+<td style="text-align: left;">16/10/2025; 20/10/2025</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 278/2025/NĐ-CP về chia sẻ dữ liệu bắt buộc</td>
+<td style="text-align: left;">22/10/2025; từ ngày ký (theo bản gốc)</td>
+<td style="text-align: left;">Đang hiệu lực; hạn kết nối ở mục B</td>
+<td style="text-align: left;">10, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 356/2025/NĐ-CP hướng dẫn Luật Bảo vệ dữ liệu cá nhân</td>
+<td style="text-align: left;">31/12/2025; 1/1/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">10, 11, 12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị quyết 22/2026/NQ-CP cắt giảm, phân cấp thủ tục hành chính thuộc phạm vi quản lý của Bộ Công an</td>
+<td style="text-align: left;">Sách không ghi ngày ký; áp dụng từ 29/4/2026 đến hết 1/3/2027</td>
+<td style="text-align: left;">Đang hiệu lực (theo bản tóm tắt văn bản, sách chưa đọc toàn văn)</td>
+<td style="text-align: left;">12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 142/2026/NĐ-CP hướng dẫn Luật Trí tuệ nhân tạo</td>
+<td style="text-align: left;">30/4/2026; 1/5/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">5, 8, 10, 11, 12, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị quyết 66.18/2026/NQ-CP phân quyền, cắt giảm thủ tục hành chính, điều kiện kinh doanh của 11 bộ, ngành</td>
+<td style="text-align: left;">18/5/2026; phần ngưỡng thông báo tập trung kinh tế từ 1/7/2026 đến 28/2/2027</td>
+<td style="text-align: left;">Đang hiệu lực (theo Bộ Công Thương, sách chưa đọc toàn văn)</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 218/2026/NĐ-CP sửa Nghị định 158/2024/NĐ-CP</td>
+<td style="text-align: left;">19/6/2026; 10/8/2026</td>
+<td style="text-align: left;">Đang hiệu lực; nghĩa vụ chia sẻ dữ liệu từ 1/1/2028</td>
+<td style="text-align: left;">1, 8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 225/2026/NĐ-CP về chức năng Bộ Khoa học và Công nghệ</td>
+<td style="text-align: left;">24/6/2026; 1/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">10, 11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 252/2026/NĐ-CP hướng dẫn Luật Quản lý thuế</td>
+<td style="text-align: left;">30/6/2026; 1/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 254/2026/NĐ-CP về hóa đơn, chứng từ điện tử</td>
+<td style="text-align: left;">30/6/2026; 1/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực; thay Nghị định 123/2020/NĐ-CP, 70/2025/NĐ-CP (theo bản gốc)</td>
+<td style="text-align: left;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 284/2026/NĐ-CP xử phạt về tài sản mã hóa</td>
+<td style="text-align: left;">16/7/2026; 1/9/2026</td>
+<td style="text-align: left;">Đang hiệu lực, đến khi Nghị quyết 05/2025/NQ-CP hết hiệu lực (Điều 21, theo bản gốc)</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 298/2026/NĐ-CP về chức năng, nhiệm vụ của Bộ Văn hóa, Thể thao và Du lịch</td>
+<td style="text-align: left;">27/7/2026; 28/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực; thay Nghị định 43/2025/NĐ-CP</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 314/2026/NĐ-CP về sàn dữ liệu</td>
+<td style="text-align: left;">8/8/2026; 25/9/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">4, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 320/2026/NĐ-CP sửa Nghị định 69/2024/NĐ-CP</td>
+<td style="text-align: left;">13/8/2026; 28/9/2026</td>
+<td style="text-align: left;">Đang hiệu lực; hạn liên kết tài khoản ở mục B</td>
+<td style="text-align: left;">7, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 328/2026/NĐ-CP về phòng, chống tin giả, tin sai sự thật</td>
+<td style="text-align: left;">19/8/2026; 5/10/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 330/2026/NĐ-CP xử phạt về an ninh mạng, dữ liệu cá nhân</td>
+<td style="text-align: left;">19/8/2026; 19/8/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">3, 5, 11, 12, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 333/2026/NĐ-CP hướng dẫn Luật An ninh mạng 2025</td>
+<td style="text-align: left;">19/8/2026; 19/8/2026</td>
+<td style="text-align: left;">Đang hiệu lực (theo bản đăng Công báo)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 347/2026/NĐ-CP sửa Nghị định 169/2025/NĐ-CP và ba nghị định khác</td>
+<td style="text-align: left;">8/9/2026; 15/9/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 363/2026/NĐ-CP xử phạt về dữ liệu</td>
+<td style="text-align: left;">19/9/2026; 11/11/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 382/2026/NĐ-CP sửa Nghị định 94/2025/NĐ-CP</td>
+<td style="text-align: left;">6/10/2026; 6/10/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">5, 8, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị định 401/2026/NĐ-CP xử phạt về công nghiệp công nghệ số</td>
+<td style="text-align: left;">4/11/2026; 22/12/2026</td>
+<td style="text-align: left;">Chưa có hiệu lực</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nghị định 415/2026/NĐ-CP xử phạt về khoa học và công nghệ</td>
+<td style="text-align: left;">19/11/2026; 5/1/2027</td>
+<td style="text-align: left;">Chưa có hiệu lực</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Quyết định và công điện của Thủ tướng Chính phủ</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 127/QĐ-TTg, Chiến lược quốc gia về AI đến 2030</td>
+<td style="text-align: left;">26/1/2021; -</td>
+<td style="text-align: left;">Hết hiệu lực từ 28/8/2026, thay bằng Quyết định 1671/QĐ-TTg (theo Bộ Khoa học và Công nghệ; chưa đối chiếu bản gốc)</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quyết định 06/QĐ-TTg, Đề án 06 (2022-2025, tầm nhìn 2030)</td>
+<td style="text-align: left;">6/1/2022; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Sách không ghi văn bản thay thế</td>
+<td style="text-align: left;">7, 9, 10, 12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Công điện 36/CĐ-TTg về kỷ luật ban hành văn bản quy định chi tiết</td>
+<td style="text-align: left;">25/4/2026; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Sách không ghi văn bản thay thế; đưa việc ban hành văn bản quy định chi tiết vào tiêu chí bắt buộc khi đánh giá, thi đua, khen thưởng (theo bản gốc)</td>
+<td style="text-align: left;">DN, 12, PL3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quyết định 33/2026/QĐ-TTg, Danh mục hệ thống AI có rủi ro cao</td>
+<td style="text-align: left;">30/6/2026; 15/8/2026</td>
+<td style="text-align: left;">Đang hiệu lực; hạn tuân thủ ở mục B (Điều 4, theo bản gốc)</td>
+<td style="text-align: left;">5, 11, 12, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 1205/QĐ-TTg, thí điểm chấm điểm công tác xây dựng pháp luật</td>
+<td style="text-align: left;">6/7/2026; từ ngày ký (Điều 2, theo bản gốc)</td>
+<td style="text-align: left;">Đang hiệu lực; thí điểm quý III/2026 đến hết quý III/2027</td>
+<td style="text-align: left;">12, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quyết định 1308/QĐ-TTg, Chiến lược dữ liệu quốc gia 2026-2030</td>
+<td style="text-align: left;">18/7/2026; - (văn kiện chỉ đạo)</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">4, 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 1528/QĐ-TTg, Chương trình phát triển nhân lực AI</td>
+<td style="text-align: left;">11/8/2026; -</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">11, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Văn bản của bộ, ngành</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 874/QĐ-BTTTT, Bộ Quy tắc ứng xử trên mạng xã hội</td>
+<td style="text-align: left;">17/6/2021; -</td>
+<td style="text-align: left;">Bị thay thế bởi Bộ Quy tắc ứng xử văn hóa trên môi trường số (Quyết định 423/QĐ-BVHTTDL ngày 5/3/2026, hiệu lực từ ngày ký; theo trang tra cứu pháp luật, chưa đối chiếu bản gốc)</td>
+<td style="text-align: left;">8, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thông tư 15/2023/TT-NHNN về thông tin tín dụng</td>
+<td style="text-align: left;">5/12/2023; 1/1/2025</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Thông tư 46/2026/TT-NHNN ngày 9/9/2026, hiệu lực 1/11/2026 (theo văn bản hợp nhất 104/VBHN-NHNN)</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 2345/QĐ-NHNN về an toàn thanh toán trực tuyến và thẻ</td>
+<td style="text-align: left;">18/12/2023; 1/7/2024</td>
+<td style="text-align: left;">Bị bãi bỏ toàn bộ từ 1/1/2025 theo Quyết định 2872/QĐ-NHNN ngày 30/12/2024 (Điều 1, Điều 2; theo trang tra cứu pháp luật); ngưỡng xác thực sinh trắc được giữ trong Thông tư 50/2024/TT-NHNN</td>
+<td style="text-align: left;">7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quyết định 1290/QĐ-BKHCN, hướng dẫn nguyên tắc nghiên cứu, phát triển hệ thống AI có trách nhiệm</td>
+<td style="text-align: left;">11/6/2024; -</td>
+<td style="text-align: left;">Chưa thấy văn bản thay thế; Thông tư 05/2026/TT-BKHCN không bãi bỏ</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 1091/QĐ-BTTTT về thiết bị đọc chip thẻ căn cước</td>
+<td style="text-align: left;">1/7/2024 (ngày ký số trên Phụ lục); -</td>
+<td style="text-align: left;">Sách không ghi</td>
+<td style="text-align: left;">7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thông tư 50/2024/TT-NHNN về an toàn dịch vụ trực tuyến ngân hàng</td>
+<td style="text-align: left;">31/10/2024; 1/1/2025</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Thông tư 77/2025/TT-NHNN</td>
+<td style="text-align: left;">7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Thông tư 64/2024/TT-NHNN về giao diện lập trình ứng dụng mở ngân hàng</td>
+<td style="text-align: left;">31/12/2024; 1/3/2025</td>
+<td style="text-align: left;">Đang hiệu lực; hạn cho kết nối cũ ở mục B</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TCVN ISO/IEC 42001:2025 về hệ thống quản lý AI</td>
+<td style="text-align: left;">28/5/2025 (Quyết định 1001/QĐ-BKHCN); -</td>
+<td style="text-align: left;">Đang hiệu lực (theo cơ sở dữ liệu tiêu chuẩn quốc gia)</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 1187/QĐ-BNV, Đề án Chỉ số cải cách hành chính</td>
+<td style="text-align: left;">15/10/2025; từ ngày ký (Điều 2, theo bản gốc)</td>
+<td style="text-align: left;">Đang hiệu lực; thay Quyết định 892/QĐ-BNV ngày 5/12/2024</td>
+<td style="text-align: left;">12, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quyết định 1223/QĐ-BNV, Kế hoạch Chỉ số cải cách hành chính 2025</td>
+<td style="text-align: left;">23/10/2025; -</td>
+<td style="text-align: left;">Sách không ghi</td>
+<td style="text-align: left;">12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Thông tư 77/2025/TT-NHNN sửa Thông tư 50/2024/TT-NHNN</td>
+<td style="text-align: left;">31/12/2025; 1/3/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thông tư 83/2025/TT-NHNN về kiểm soát nội bộ ngân hàng</td>
+<td style="text-align: left;">31/12/2025; 1/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực; thay Thông tư 13/2018/TT-NHNN; mốc ở mục B (theo bản gốc)</td>
+<td style="text-align: left;">12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quyết định 31/QĐ-BYT, công bố dữ liệu sổ sức khỏe điện tử trên VNeID</td>
+<td style="text-align: left;">6/1/2026; 6/1/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thông tư 05/2026/TT-BKHCN, Khung đạo đức AI quốc gia</td>
+<td style="text-align: left;">10/3/2026; 10/3/2026</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">5, 11, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Thông tư 19/2026/TT-NHNN phân cấp thẩm quyền trong sandbox ngân hàng</td>
+<td style="text-align: left;">19/5/2026; 30/6/2026 (Điều 4)</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Thông tư 53/2026/TT-NHNN về ứng dụng AI ngành Ngân hàng</td>
+<td style="text-align: left;">30/9/2026; 15/11/2026, một số điều theo lộ trình (Điều 23, 24; mục B)</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">5, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Văn bản của Hội đồng Thẩm phán Tòa án nhân dân tối cao</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nghị quyết 02/2022/NQ-HĐTP về bồi thường thiệt hại ngoài hợp đồng</td>
+<td style="text-align: left;">6/9/2022; 1/1/2023</td>
+<td style="text-align: left;">Đang hiệu lực (chưa đối chiếu bản gốc)</td>
+<td style="text-align: left;">2, 5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Hồ sơ, báo cáo và dự thảo</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Báo cáo 1145/BC-CP tiếp thu, giải trình dự thảo Luật Trí tuệ nhân tạo</td>
+<td style="text-align: left;">3/12/2025; không áp dụng</td>
+<td style="text-align: left;">Hồ sơ lập pháp Luật 134/2025/QH15</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Báo cáo tóm tắt 1246/BC-CP về dự thảo Luật Trí tuệ nhân tạo</td>
+<td style="text-align: left;">10/12/2025; không áp dụng</td>
+<td style="text-align: left;">Hồ sơ lập pháp Luật 134/2025/QH15</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Báo cáo 268/BC-NHNN tổng kết Nghị định 94/2025/NĐ-CP</td>
+<td style="text-align: left;">5/6/2026; không áp dụng</td>
+<td style="text-align: left;">Hồ sơ thẩm định, đăng 12/6/2026</td>
+<td style="text-align: left;">DN, 8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Báo cáo Chỉ số cải cách hành chính 2025 của Bộ Nội vụ</td>
+<td style="text-align: left;">Công bố 11/5/2026; không áp dụng</td>
+<td style="text-align: left;">Dữ liệu dùng cho phép ghép thử với PCI (Phụ lục 2, mục F)</td>
+<td style="text-align: left;">PL2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Dự thảo luật sửa đổi bốn luật nêu trên</td>
+<td style="text-align: left;">Lấy ý kiến 1/6/2026-20/6/2026; trình Quốc hội 20/10/2026</td>
+<td style="text-align: left;">Thông qua 13/11/2026; sách dẫn dự thảo vì toàn văn luật chưa công bố</td>
+<td style="text-align: left;">6, 10</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="b.-các-mốc-áp-dụng-còn-treo-sau-ngày-30-tháng-11-năm-2026" class="level2">
+<h2 class="anchored" data-anchor-id="b.-các-mốc-áp-dụng-còn-treo-sau-ngày-30-tháng-11-năm-2026">B. Các mốc áp dụng còn treo sau ngày 30 tháng 11 năm 2026</h2>
+<p><em>Những mốc dưới đây nằm sau ngày chốt dữ liệu nên mới chỉ là lịch trên giấy; các phân tích gắn với chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đối chiếu lại khi mốc đã qua.</em></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 25%">
+<col style="width: 39%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Mốc</th>
+<th style="text-align: left;">Văn bản</th>
+<th style="text-align: left;">Nội dung</th>
+<th style="text-align: left;">Chương</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2/12/2026</td>
+<td style="text-align: left;">Chỉ thị (EU) 2024/2831 về lao động nền tảng</td>
+<td style="text-align: left;">Hạn chuyển hóa vào nội luật</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2/12/2026</td>
+<td style="text-align: left;">Đạo luật AI của EU, sửa theo Quy định (EU) 2026/1744 (Điều 111 khoản 4)</td>
+<td style="text-align: left;">Hệ thống AI tạo nội dung tổng hợp, kể cả AI đa dụng, đã ra thị trường trước 2/8/2026 phải đánh dấu nội dung (Điều 50 khoản 2)</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">9/12/2026</td>
+<td style="text-align: left;">Chỉ thị (EU) 2024/2853 về sản phẩm có khuyết tật</td>
+<td style="text-align: left;">Áp dụng với sản phẩm đưa ra thị trường sau ngày này (mốc ghi ở danh mục tài liệu)</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">22/12/2026</td>
+<td style="text-align: left;">Nghị định 401/2026/NĐ-CP</td>
+<td style="text-align: left;">Có hiệu lực; không lấy Luật Trí tuệ nhân tạo làm căn cứ</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cuối năm 2026 (24/12/2026)</td>
+<td style="text-align: left;">Quy định (EU) 2024/1183 (eIDAS 2)</td>
+<td style="text-align: left;">Mỗi nước thành viên cung cấp Ví danh tính số châu Âu cho mọi cá nhân, pháp nhân</td>
+<td style="text-align: left;">7 (NCTH 7.5.2)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">31/12/2026</td>
+<td style="text-align: left;">Nghị định 320/2026/NĐ-CP</td>
+<td style="text-align: left;">Tài khoản giao dịch điện tử tạo lập trước 28/9/2026 thuộc 11 lĩnh vực ngoài ngân hàng (trong 12 lĩnh vực ở khoản 9 Điều 40 Nghị định 69/2024/NĐ-CP, do Nghị định 320 bổ sung) phải liên kết, xác thực với tài khoản định danh điện tử</td>
+<td style="text-align: left;">10 (NCTH 10.4.1)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">31/12/2026</td>
+<td style="text-align: left;">Nghị định 278/2025/NĐ-CP</td>
+<td style="text-align: left;">Chia sẻ dữ liệu bắt buộc phải qua Nền tảng chia sẻ, điều phối dữ liệu quốc gia, trừ kết nối trực tiếp hai cơ quan đã thống nhất với Bộ Công an</td>
+<td style="text-align: left;">10, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/1/2027</td>
+<td style="text-align: left;">Thông tư 53/2026/TT-NHNN (Điều 23 khoản 2)</td>
+<td style="text-align: left;">Điều 14 có hiệu lực: khung quản lý rủi ro cho ứng dụng AI</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/1/2027</td>
+<td style="text-align: left;">Bang Colorado, Senate Bill 26-189 (ký và có hiệu lực 14/5/2026)</td>
+<td style="text-align: left;">Bên phát triển cung cấp thông tin cho bên triển khai công nghệ ra quyết định tự động; hạn Tổng chưởng lý bang ban hành quy tắc</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">5/1/2027</td>
+<td style="text-align: left;">Nghị định 415/2026/NĐ-CP</td>
+<td style="text-align: left;">Có hiệu lực; không lấy Luật Trí tuệ nhân tạo làm căn cứ</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Một năm sau 22/1/2026 (sách không nêu ngày cụ thể)</td>
+<td style="text-align: left;">Luật khung về phát triển AI của Hàn Quốc</td>
+<td style="text-align: left;">Hết thời gian hoãn xử phạt (ít nhất một năm) do Bộ Khoa học và Công nghệ thông tin, Truyền thông (MSIT) công bố; luật không quy định việc hoãn</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">28/2/2027</td>
+<td style="text-align: left;">Nghị quyết 66.18/2026/NQ-CP</td>
+<td style="text-align: left;">Hết thời hạn áp dụng các ngưỡng tổng tài sản, doanh thu hoặc doanh số mua vào, giá trị giao dịch để thông báo tập trung kinh tế, được nâng gấp đôi so với Điều 13 Nghị định 35/2020/NĐ-CP (ngưỡng thị phần kết hợp giữ nguyên; mức nâng không áp dụng cho tổ chức tín dụng, doanh nghiệp bảo hiểm, công ty chứng khoán; theo Bộ Công Thương)</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/3/2027</td>
+<td style="text-align: left;">Luật 134/2025/QH15 (Điều 35); Quyết định 33/2026/QĐ-TTg (Điều 4)</td>
+<td style="text-align: left;">Hạn tuân thủ, ngoài y tế, giáo dục, tài chính: hệ thống AI hoạt động trước 1/3/2026 (Luật 134) và hệ thống thuộc Danh mục hoạt động trước 15/8/2026 (Điều 4 khoản 1 điểm b); mọi lĩnh vực: hệ thống thuộc Danh mục đưa vào hoạt động trong sáu tháng sau 15/8/2026 (khoản 3)</td>
+<td style="text-align: left;">5, 11, 12, KL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/3/2027</td>
+<td style="text-align: left;">Thông tư 64/2024/TT-NHNN</td>
+<td style="text-align: left;">Hạn tuân thủ của kết nối có từ trước</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/3/2027</td>
+<td style="text-align: left;">Thông tư 53/2026/TT-NHNN (Điều 24)</td>
+<td style="text-align: left;">Hệ thống AI vận hành trước 15/11/2026 phải tuân thủ Chương II, III, IV</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/3/2027</td>
+<td style="text-align: left;">Bộ luật Hình sự (sửa đổi), thông qua 20/11/2026</td>
+<td style="text-align: left;">Có hiệu lực</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/3/2027</td>
+<td style="text-align: left;">Luật Văn bản quy phạm pháp luật, thông qua 20/11/2026</td>
+<td style="text-align: left;">Có hiệu lực (theo báo chí); được giới thiệu là văn bản thay Luật 64/2025/QH15</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/3/2027</td>
+<td style="text-align: left;">Luật Đấu thầu (sửa đổi), thông qua 21/11/2026</td>
+<td style="text-align: left;">Có hiệu lực (theo báo chí), riêng khoản 4 Điều 35 từ 1/7/2027</td>
+<td style="text-align: left;">PL3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2027-2035</td>
+<td style="text-align: left;">Quy định (EU) 2025/327 (Không gian Dữ liệu Y tế châu Âu)</td>
+<td style="text-align: left;">Áp dụng theo đợt: 26/3/2027, 2029, 2031; một phần từ 26/3/2035</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">30/6/2027</td>
+<td style="text-align: left;">Nghị định 320/2026/NĐ-CP</td>
+<td style="text-align: left;">Hạn liên kết, xác thực tài khoản giao dịch điện tử thuộc lĩnh vực ngân hàng tạo lập trước 28/9/2026</td>
+<td style="text-align: left;">10 (NCTH 10.4.1)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/7/2027</td>
+<td style="text-align: left;">Luật sửa Luật Thương mại, Luật Cạnh tranh và hai luật khác</td>
+<td style="text-align: left;">Hiệu lực chung (thông cáo báo chí); mốc 1/1/2028 cho phần bãi bỏ ở Luật Thương mại (tin báo chí) chưa đối chiếu được</td>
+<td style="text-align: left;">6 (NCTH 6.5.4), 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/7/2027</td>
+<td style="text-align: left;">Luật An ninh dữ liệu (Điều 27 khoản 1); Luật Định danh và xác thực điện tử (Điều 44 khoản 1)</td>
+<td style="text-align: left;">Có hiệu lực: phân cấp rủi ro an ninh dữ liệu, thẩm định hệ thống cấp 4, 5, đánh giá an ninh dữ liệu với hệ thống AI từ cấp 3 (Bộ Công an); liên kết tài khoản ở lĩnh vực rủi ro cao với danh tính điện tử quốc gia theo lộ trình; đồng bộ nhật ký xác thực và khai thác danh tính điện tử về hệ thống quốc gia</td>
+<td style="text-align: left;">7, 10, 11, 12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2/8/2027</td>
+<td style="text-align: left;">Đạo luật AI của EU</td>
+<td style="text-align: left;">Hạn cho mô hình AI đa dụng ra thị trường trước 2/8/2025</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/9/2027</td>
+<td style="text-align: left;">Luật 134/2025/QH15 (Điều 35); Quyết định 33/2026/QĐ-TTg (Điều 4)</td>
+<td style="text-align: left;">Hạn tuân thủ của hệ thống AI trong y tế, giáo dục, tài chính hoạt động trước 1/3/2026 (Luật 134) hoặc thuộc Danh mục và hoạt động trước 15/8/2026 (Điều 4 khoản 1 điểm a)</td>
+<td style="text-align: left;">5, 11, 12, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/9/2027</td>
+<td style="text-align: left;">Thông tư 53/2026/TT-NHNN (Điều 23 khoản 3, 4)</td>
+<td style="text-align: left;">Điểm b khoản 1 Điều 6 (phòng, chống rủi ro, lỗ hổng, tấn công mạng theo chuẩn quốc tế như OWASP, cho hệ thống rủi ro cao và hệ thống rủi ro trung bình ra quyết định nghiệp vụ) và Điều 21 (nhân lực) có hiệu lực; hệ thống rủi ro cao áp dụng Điều 21 từ 15/11/2026, hệ thống vận hành trước ngày ấy từ 1/3/2027 (Điều 24)</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hết kỳ quý III/2027</td>
+<td style="text-align: left;">Quyết định 1205/QĐ-TTg (Điều 2 khoản 1)</td>
+<td style="text-align: left;">Kết thúc thí điểm chấm điểm công tác xây dựng pháp luật</td>
+<td style="text-align: left;">12, KL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2/12/2027</td>
+<td style="text-align: left;">Đạo luật AI của EU, sửa theo Quy định (EU) 2026/1744</td>
+<td style="text-align: left;">Hệ thống rủi ro cao theo mục đích sử dụng (mốc cũ 2/8/2026)</td>
+<td style="text-align: left;">2, 5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/1/2028</td>
+<td style="text-align: left;">Nghị định 218/2026/NĐ-CP (khoản 11 Điều 7 mới của Nghị định 158/2024/NĐ-CP)</td>
+<td style="text-align: left;">Vận tải hành khách theo hợp đồng phải chia sẻ dữ liệu hợp đồng cho Bộ Công an trước chuyến đi</td>
+<td style="text-align: left;">8 (NCTH 8.10.4)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/1/2028</td>
+<td style="text-align: left;">Thông tư 83/2025/TT-NHNN (Điều 74 khoản 3)</td>
+<td style="text-align: left;">Hạn hoàn thành quản lý rủi ro mô hình</td>
+<td style="text-align: left;">12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/7/2028</td>
+<td style="text-align: left;">Luật An ninh dữ liệu (Điều 27 khoản 2 điểm b)</td>
+<td style="text-align: left;">Hệ thống cấp 4, 5 vận hành trước 1/7/2027 phải kiểm toán an ninh dữ liệu lần đầu và được tổ chức giám sát</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2/8/2028</td>
+<td style="text-align: left;">Đạo luật AI của EU, sửa theo Quy định (EU) 2026/1744</td>
+<td style="text-align: left;">Hệ thống rủi ro cao tích hợp trong sản phẩm (mốc cũ 2/8/2027)</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1/7/2029</td>
+<td style="text-align: left;">Luật An ninh dữ liệu (Điều 27 khoản 2 điểm a, b)</td>
+<td style="text-align: left;">Hệ thống từ cấp 3 vận hành trước 1/7/2027 xác định cấp độ, đánh giá tác động, tự khắc phục (trừ doanh nghiệp nhỏ và vừa); hệ thống cấp 4, 5 có phương án biện pháp kỹ thuật khẩn cấp (dự thảo dẫn khoản 9 Điều 22, nghĩa vụ ở khoản 8)</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1/7/2030</td>
+<td style="text-align: left;">Luật An ninh dữ liệu (Điều 27 khoản 2 điểm a)</td>
+<td style="text-align: left;">Hạn của doanh nghiệp nhỏ và vừa cho việc xác định cấp độ rủi ro, đánh giá tác động và tự khắc phục đối với hệ thống từ cấp 3 trở lên đã vận hành trước 1/7/2027</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Năm 2030</td>
+<td style="text-align: left;">Đạo luật AI của EU</td>
+<td style="text-align: left;">Hệ thống rủi ro cao cơ quan công quyền đang dùng</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Năm 2030 (5 năm kể từ 9/9/2025)</td>
+<td style="text-align: left;">Nghị quyết 05/2025/NQ-CP; Nghị định 284/2026/NĐ-CP</td>
+<td style="text-align: left;">Hết thí điểm; thị trường vận hành theo Nghị quyết đến khi có quy định sửa đổi, bổ sung hoặc thay thế (Điều 18 khoản 3), nên Nghị định 284 còn hiệu lực (Điều 21)</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Năm 2030 và 2045</td>
+<td style="text-align: left;">Nghị quyết 57-NQ/TW</td>
+<td style="text-align: left;">Mốc mục tiêu, không phải mốc áp dụng: kinh tế số tối thiểu 30% GDP năm 2030, 50% năm 2045</td>
+<td style="text-align: left;">5, 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Chưa có mốc cố định</td>
+<td style="text-align: left;">Nghị quyết 05/2025/NQ-CP (Điều 7 khoản 2); Nghị định 284/2026/NĐ-CP (Điều 9 khoản 1)</td>
+<td style="text-align: left;">Chế tài với nhà đầu tư trong nước giao dịch ngoài tổ chức được cấp phép áp dụng sáu tháng sau khi tổ chức đầu tiên được cấp phép; tới giữa tháng 11/2026 chưa tổ chức nào được cấp phép</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Chưa có mốc</td>
+<td style="text-align: left;">Đạo luật Aadhaar sửa đổi 2019 (Ấn Độ)</td>
+<td style="text-align: left;">Tính hợp hiến còn bị thách thức; tra ngày 31/10/2026 chưa thấy phán quyết</td>
+<td style="text-align: left;">7 (NCTH 7.5.1)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="c.-văn-bản-quốc-tế-chính" class="level2">
+<h2 class="anchored" data-anchor-id="c.-văn-bản-quốc-tế-chính">C. Văn bản quốc tế chính</h2>
+<p><em>Chỉ ghi văn bản mà thân bài phân tích kèm ngày ban hành hoặc ngày áp dụng; danh sách đầy đủ ở mục C của danh mục tài liệu tham khảo.</em></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 21%">
+<col style="width: 31%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Văn bản</th>
+<th style="text-align: left;">Ban hành, ký; hiệu lực, áp dụng</th>
+<th style="text-align: left;">Tình trạng tại 30/11/2026</th>
+<th style="text-align: left;">Chương</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">GDPR, Quy định (EU) 2016/679</td>
+<td style="text-align: left;">2016; -</td>
+<td style="text-align: left;">Đang áp dụng</td>
+<td style="text-align: left;">2, 4, 5, 10, 12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Đạo luật Thị trường Số (DMA), Quy định (EU) 2022/1925</td>
+<td style="text-align: left;">2022; từ 2/5/2023</td>
+<td style="text-align: left;">Đang áp dụng</td>
+<td style="text-align: left;">6, 8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Đạo luật Dịch vụ Số (DSA), Quy định (EU) 2022/2065</td>
+<td style="text-align: left;">2022; đầy đủ từ 17/2/2024</td>
+<td style="text-align: left;">Đang áp dụng</td>
+<td style="text-align: left;">2, 3, 8, 9, 12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Đạo luật Quản trị Dữ liệu (DGA), Quy định (EU) 2022/868</td>
+<td style="text-align: left;">2022; từ 24/9/2023</td>
+<td style="text-align: left;">Đang áp dụng; đề xuất Digital Omnibus (COM(2025) 837) đề nghị bãi bỏ, chưa được thông qua</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quy định (EU) 2019/1150 về dịch vụ trung gian trực tuyến (P2B)</td>
+<td style="text-align: left;">20/6/2019; -</td>
+<td style="text-align: left;">Đang áp dụng; đề xuất Digital Omnibus (COM(2025) 837) đề nghị bãi bỏ, chưa được thông qua</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MiCA, Quy định (EU) 2023/1114</td>
+<td style="text-align: left;">31/5/2023; chuyển tiếp cho nhà cung cấp cũ kết thúc muộn nhất 1/7/2026</td>
+<td style="text-align: left;">Áp dụng đầy đủ</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Đạo luật Dữ liệu (Data Act), Quy định (EU) 2023/2854</td>
+<td style="text-align: left;">13/12/2023; từ 12/9/2025, yêu cầu thiết kế với sản phẩm ra thị trường sau 12/9/2026</td>
+<td style="text-align: left;">Đang áp dụng</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">eIDAS 2, Quy định (EU) 2024/1183</td>
+<td style="text-align: left;">11/4/2024; -</td>
+<td style="text-align: left;">Đang hiệu lực; hạn ví danh tính số ở mục B</td>
+<td style="text-align: left;">7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Đạo luật AI, Quy định (EU) 2024/1689</td>
+<td style="text-align: left;">2024; hiệu lực 1/8/2024, lệnh cấm từ 2/2/2025 (hai lệnh cấm do Quy định (EU) 2026/1744 bổ sung áp dụng từ 2/12/2026), AI đa dụng từ 2/8/2025, áp dụng chung từ 2/8/2026</td>
+<td style="text-align: left;">Áp dụng theo lộ trình; sửa theo Quy định (EU) 2026/1744, nhóm rủi ro cao còn treo (mục B)</td>
+<td style="text-align: left;">DN, 2, 3, 5, 11, PL3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quy định (EU) 2026/1744 sửa Đạo luật AI (gói Digital Omnibus)</td>
+<td style="text-align: left;">8/7/2026; 27/7/2026</td>
+<td style="text-align: left;">Đang hiệu lực; lùi mốc rủi ro cao (mục B)</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Chỉ thị (EU) 2024/2831 về lao động nền tảng</td>
+<td style="text-align: left;">23/10/2024; hạn chuyển hóa 2/12/2026</td>
+<td style="text-align: left;">Chưa ràng buộc trực tiếp</td>
+<td style="text-align: left;">1, 8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Chỉ thị (EU) 2024/2853 về trách nhiệm đối với sản phẩm có khuyết tật</td>
+<td style="text-align: left;">23/10/2024; sản phẩm ra thị trường sau 9/12/2026</td>
+<td style="text-align: left;">Chưa áp dụng; dự thảo chỉ thị về trách nhiệm AI đã bị rút tháng 10/2025</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quy định (EU) 2025/327, Không gian Dữ liệu Y tế châu Âu</td>
+<td style="text-align: left;">11/2/2025; lộ trình 2027-2031, một phần từ 2035</td>
+<td style="text-align: left;">Chưa áp dụng</td>
+<td style="text-align: left;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Công ước khung của Hội đồng châu Âu về AI (CETS No.&nbsp;225)</td>
+<td style="text-align: left;">Mở ký 5/9/2024; chưa có hiệu lực</td>
+<td style="text-align: left;">Chưa có hiệu lực; Liên minh châu Âu phê chuẩn 15/5/2026, Bosnia và Herzegovina phê chuẩn 28/10/2026</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">CPTPP, Chương 14 Thương mại điện tử</td>
+<td style="text-align: left;">Ký 8/3/2018; ân hạn Điều 14.18 cho Việt Nam hết từ 14/1/2021</td>
+<td style="text-align: left;">Đang ràng buộc Việt Nam</td>
+<td style="text-align: left;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Đức, Điều 19a Luật Chống hạn chế cạnh tranh (GWB)</td>
+<td style="text-align: left;">Sửa đổi lần thứ 10; 19/1/2021</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">2, 6, 9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Anh, Đạo luật Thị trường Số, Cạnh tranh và Người tiêu dùng (DMCC Act 2024)</td>
+<td style="text-align: left;">24/5/2024; Phần 1 từ 1/1/2025</td>
+<td style="text-align: left;">Đang hiệu lực; năm 2025 Cơ quan Cạnh tranh và Thị trường (CMA) chỉ định Google (tìm kiếm), Apple và Google (nền tảng di động) có vị thế thị trường chiến lược; tháng 6/2026 CMA áp đặt ba yêu cầu hành vi đầu tiên với Google tìm kiếm</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nhật Bản, Luật số 38 năm 2020 về nền tảng số được chỉ định</td>
+<td style="text-align: left;">2020; -</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nhật Bản, Luật số 58 năm 2024 về phần mềm điện thoại thông minh</td>
+<td style="text-align: left;">19/6/2024; đầy đủ từ 18/12/2025</td>
+<td style="text-align: left;">Đang hiệu lực, chưa sửa đổi; Apple Inc., iTunes K.K. và Google LLC được chỉ định ngày 26/3/2025</td>
+<td style="text-align: left;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nhật Bản, Luật số 53 năm 2025 thúc đẩy nghiên cứu, phát triển và sử dụng AI</td>
+<td style="text-align: left;">4/6/2025; đầy đủ từ 1/9/2025</td>
+<td style="text-align: left;">Đang hiệu lực, chưa sửa đổi</td>
+<td style="text-align: left;">5, 8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hàn Quốc, Luật khung về phát triển AI và xây dựng nền tảng tin cậy</td>
+<td style="text-align: left;">Công bố 21/1/2025; 22/1/2026</td>
+<td style="text-align: left;">Đang hiệu lực; sửa theo Luật số 21311 công bố 20/1/2026 và Luật số 22076 công bố 20/10/2026 về dữ liệu huấn luyện AI (hiệu lực 21/4/2027); xử phạt hoãn (mục B)</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Trung Quốc, Biện pháp ghi nhãn nội dung tổng hợp do AI tạo ra</td>
+<td style="text-align: left;">14/3/2025; 1/9/2025</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hoa Kỳ, sắc lệnh về khung chính sách quốc gia cho AI</td>
+<td style="text-align: left;">11/12/2025; -</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bang California, Senate Bill 53 (minh bạch cho mô hình AI tiên tiến)</td>
+<td style="text-align: left;">Ký 29/9/2025; -</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bang Colorado, Senate Bill 24-205 về AI</td>
+<td style="text-align: left;">Ký 17/5/2024; -</td>
+<td style="text-align: left;">Bị thay bằng SB 26-189, hẹp hơn nhiều, ký 14/5/2026 (State of Colorado, 2026)</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Indonesia, Peraturan Presiden số 27 năm 2026 về vận tải dựa trên nền tảng số</td>
+<td style="text-align: left;">Ký 30/4/2026; trần phí ứng dụng (Điều 12) áp cho xe máy chở khách từ 1/7/2026 theo quyết định của Bộ trưởng Giao thông</td>
+<td style="text-align: left;">Đang hiệu lực</td>
+<td style="text-align: left;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ấn Độ, Đạo luật Aadhaar 2016 và Đạo luật sửa đổi 2019</td>
+<td style="text-align: left;">2016, 2019; -</td>
+<td style="text-align: left;">Đang hiệu lực; luật sửa đổi còn bị thách thức về tính hợp hiến (mục B)</td>
+<td style="text-align: left;">7, 10, 12</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/dongkien\.github\.io\/quantriso\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Bùi Thị Lý và Đỗ Ngọc Kiên · Trang đồng hành của sách <em>Quản trị số</em> (Nhà xuất bản Kinh tế - Tài chính)</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

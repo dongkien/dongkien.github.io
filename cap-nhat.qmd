@@ -1,0 +1,32 @@
+---
+title: "Cập nhật và đính chính"
+subtitle: "Thay đổi pháp lý sau mốc chốt của sách và ảnh hưởng tới từng mục"
+---
+
+Sách chốt văn bản pháp luật và số liệu theo mốc ghi ở mục *Cách đọc cuốn sách*. Trang này ghi lại
+những thay đổi sau mốc ấy, theo thứ tự thời gian, mỗi mục nêu văn bản, ngày tra và các mục của sách
+chịu ảnh hưởng. Bảng [Tình trạng văn bản](van-ban.qmd) được cập nhật theo cùng nhịp.
+
+## Đang theo dõi
+
+Ba luật Quốc hội khóa XVI thông qua tại Kỳ họp thứ Hai mà sách phân tích theo dự thảo, vì tới ngày
+tra cuối chưa có số hiệu và chưa đăng Công báo:
+
+| Luật | Ngày thông qua | Sách phân tích theo | Các mục của sách cần đối chiếu | Tình trạng |
+|---|---|---|---|---|
+| Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng | 13/11/2026 | Dự thảo lấy ý kiến tháng 6/2026 | Chương 2; Chương 6 (NCTH 6.5.4, mục 6.6); Chương 10 | Chờ Công báo |
+| Luật An ninh dữ liệu | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 10, 11; Kết luận | Chờ Công báo |
+| Luật Định danh và xác thực điện tử | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 7, 10, 11 | Chờ Công báo |
+
+Các luật khác của kỳ họp có sửa hay thay văn bản sách dẫn (Bộ luật Hình sự sửa đổi, Luật Văn bản
+quy phạm pháp luật, Luật Đấu thầu sửa đổi, luật sửa Luật Đầu tư, luật sửa Luật Sở hữu trí tuệ,
+luật sửa Bộ luật Lao động, luật sửa Luật Bảo hiểm xã hội) sẽ được ghi tại đây khi có toàn văn.
+
+## Nhật ký cập nhật
+
+*Chưa có cập nhật sau mốc chốt.*
+
+## Đính chính
+
+*Chưa có đính chính.* Người đọc phát hiện sai sót xin báo cho tác giả qua mục
+[Issues](https://github.com/dongkien/quantriso/issues) của trang này.

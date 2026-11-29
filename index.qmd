@@ -1,0 +1,60 @@
+---
+title: "Quản trị số"
+subtitle: "Thiết kế cấu trúc quản trị cho kỷ nguyên hội tụ thực - số"
+---
+
+**PGS. TS. Bùi Thị Lý và TS. Đỗ Ngọc Kiên** · Sách chuyên khảo · Nhà xuất bản Kinh tế - Tài chính, Hà Nội, 2026
+
+Đây là trang đồng hành của cuốn sách. Sách chốt văn bản pháp luật tại một mốc, trong khi luật số
+của Việt Nam còn được sửa đổi, thay thế và hướng dẫn thêm liên tục. Trang này giữ phần của sách cần
+được cập nhật sau khi in, cùng những công cụ người đọc có thể dùng ngay khi soạn hay thẩm định văn bản:
+
+- [Tình trạng văn bản](van-ban.qmd): số hiệu, ngày hiệu lực và tình trạng của các văn bản sách dẫn.
+- [Cập nhật và đính chính](cap-nhat.qmd): thay đổi pháp lý sau mốc chốt và ảnh hưởng tới từng mục của sách.
+- [Công cụ rà dự thảo](cong-cu.qmd): năm dấu hiệu kiểm tra từ bên ngoài, phép tách bốn trạng thái, các cơ chế sinh cấu trúc quản trị hình thức.
+- [Thuật ngữ Việt - Anh](thuat-ngu.qmd) và [Tài liệu tham khảo](tai-lieu.qmd).
+
+## Từ Lời nói đầu
+
+Ở Việt Nam, câu hỏi ấy trở nên cấp bách. Trong ba năm, các đạo luật nền cho không gian số ra đời gần như liên tiếp, nhanh hơn nhiều so với cuộc thảo luận học thuật bằng tiếng Việt về chúng. Càng đọc kỹ từng điều khoản, chúng tôi càng gặp lại một khoảng cách: luật đã có, còn thực tại mà luật nhắm tới thì chưa chắc đã được điều tiết. Chúng tôi gọi tình trạng ấy là *cấu trúc quản trị hình thức*. Cuốn sách tìm cách giải thích vì sao nó tồn tại và khó tự mất đi, rồi chỉ ra những chỗ có thể thiết kế lại.
+
+Sách viết cho chuyên viên soạn thảo chính sách ở các bộ, ngành; cho các nhà nghiên cứu chính sách công, luật và kinh tế số muốn dùng lại khung phân tích hoặc thử bác bỏ các mệnh đề của sách; cho học viên cao học và nghiên cứu sinh cần một lập luận đi một mạch từ lý thuyết điều tiết tới trường hợp Việt Nam.
+
+Nếu trước một đạo luật số mới, người đọc hỏi ngay ai kiểm chứng thông tin tự khai báo của bên bị điều tiết, ai điều phối khi luật này va chạm với luật khác và cơ quan quản lý đang được đo bằng thước đo nào, thì cuốn sách đã làm tròn việc của mình.
+
+## Mục lục
+
+- Dẫn nhập
+
+**Phần I. Khung lý thuyết**
+
+- Chương 1. Từ nhà nước làm trung tâm đến quản trị đa chủ thể
+- Chương 2. Khoảng trống quản trị và các phương thức điều tiết
+- Chương 3. Mục tiêu và giá trị nền tảng của quản trị số
+
+**Phần II. Các lĩnh vực điều tiết**
+
+- Chương 4. Dữ liệu giữa tài nguyên, tài sản và quyền
+- Chương 5. Trí tuệ nhân tạo và vấn đề phân định trách nhiệm
+- Chương 6. Quyền lực nền tảng số và chi phí chứng minh trong pháp luật cạnh tranh
+- Chương 7. Kiến trúc định danh số và sự phân bổ quyền lực
+
+**Phần III. Công cụ và mô hình quản trị**
+
+- Chương 8. Quản trị thích ứng: cơ sở lý luận, mô hình và giới hạn
+- Chương 9. Phân vai giữa các chủ thể và khoảng trống trách nhiệm giải trình
+
+**Phần IV. Quản trị số ở Việt Nam**
+
+- Chương 10. Tập hợp văn bản pháp lý số của Việt Nam và khoảng trống điều phối
+- Chương 11. Luật Trí tuệ nhân tạo 2025: thiết kế dựa vào tự khai báo và năng lực kiểm chứng
+- Chương 12. Cấu trúc quản trị hình thức: động cơ, điểm nghẽn và lộ trình thích ứng
+- Kết luận
+- Phụ lục 1. Tình trạng văn bản đến ngày 30 tháng 11 năm 2026
+- Phụ lục 2. Quy trình tìm tài liệu, chọn tình huống và đối chiếu dữ kiện
+- Phụ lục 3. Hai kịch bản phân tích bổ sung và thiết kế kiểm định
+
+## Cách trích dẫn
+
+Bùi Thị Lý, & Đỗ Ngọc Kiên. (2026). *Quản trị số: Thiết kế cấu trúc quản trị cho kỷ nguyên hội tụ
+thực - số*. Nhà xuất bản Kinh tế - Tài chính.

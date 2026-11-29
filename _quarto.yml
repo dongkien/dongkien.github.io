@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Quản trị số"
+  site-url: "https://dongkien.github.io/quantriso/"
+  description: "Trang đồng hành của sách chuyên khảo Quản trị số (Bùi Thị Lý, Đỗ Ngọc Kiên; NXB Kinh tế - Tài chính, 2026)"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Giới thiệu
+      - href: van-ban.qmd
+        text: Tình trạng văn bản
+      - href: cap-nhat.qmd
+        text: Cập nhật và đính chính
+      - href: cong-cu.qmd
+        text: Công cụ rà dự thảo
+      - href: thuat-ngu.qmd
+        text: Thuật ngữ
+      - href: tai-lieu.qmd
+        text: Tài liệu tham khảo
+  page-footer:
+    center: "© 2026 Bùi Thị Lý và Đỗ Ngọc Kiên · Trang đồng hành của sách *Quản trị số* (Nhà xuất bản Kinh tế - Tài chính)"
+
+lang: vi
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    toc-title: "Trong trang"
+    mainfont: "Noto Serif"
+    fontsize: "1.05em"
+    css: styles.css
