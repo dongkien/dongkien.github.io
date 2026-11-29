@@ -36,10 +36,10 @@ rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi th�
 thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới
 (NCTH 8.10.2), thiếu lối ra định trước thì sandbox thất bại bất kể kéo dài bao lâu.
 
-Chỉ số đặt trước là điều kiện để kết quả của một quy định thử nghiệm có *tính giá trị nội tại*
-(internal validity), còn tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng và tính hợp
-pháp (Ranchordás, 2021). Riêng với kịch bản thoát, OECD (2025a) khuyến cáo rà soát cơ sở pháp lý
-cho xong ngay ở bước thiết kế.
+Chỉ số đặt trước là điều kiện để có thể tin rằng kết quả đo được do chính quy định thử nghiệm tạo
+ra, điều mà nghiên cứu đánh giá gọi là *giá trị nội tại* (internal validity). Tiêu chí công bố
+trước thì là đòi hỏi của nguyên tắc bình đẳng và tính hợp pháp (Ranchordás, 2021). Riêng với kịch
+bản thoát, OECD (2025a) khuyến cáo rà soát cơ sở pháp lý cho xong ngay ở bước thiết kế.
 
 Bản thân các dấu hiệu này không đo được cơ chế có thực chất hay không. Một cơ chế đủ cả năm vẫn có
 thể chỉ làm cho có, chẳng hạn công bố số liệu đúng hạn mà không dùng chúng để sửa quy định. Muốn
@@ -49,9 +49,9 @@ có được bảo vệ hay không.
 
 ## Phép tách bốn trạng thái (mục 12.2)
 
-Khi xem xét một cơ chế qua dữ liệu công khai, hai dạng ấy dễ lẫn với hai trạng thái khác, nên cần
-phân biệt bốn trạng thái: *thiết kế thiếu*, khi văn bản chưa có mắt xích cần thiết; *chưa đủ thông
-tin*, khi cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá; *thực hiện
+Khi xem xét một cơ chế qua dữ liệu công khai, hai dạng ấy dễ lẫn với hai trạng thái khác. Vì vậy
+cần phân biệt bốn trạng thái: *thiết kế thiếu* (văn bản chưa có mắt xích cần thiết); *chưa đủ
+thông tin* (cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá); *thực hiện
 không đạt* (dạng thứ nhất); *thực hiện đủ mà công cụ không hiệu quả* (dạng thứ hai). Phép tách này
 giúp tránh hai kết luận vội: không tìm thấy kết quả công khai mới chỉ cho thấy giới hạn về minh
 bạch, chưa chứng minh hành vi không đổi; một chỉ số xấu đi cũng chưa chứng minh thực thi kém nếu
