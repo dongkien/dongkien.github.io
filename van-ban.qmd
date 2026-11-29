@@ -41,7 +41,7 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Nghị quyết 57-NQ/TW về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số | 22/12/2024; - (văn kiện chỉ đạo) | Đang hiệu lực; mục tiêu đến 2030, tầm nhìn 2045 | DN, 5, 8, 10, 11, 12, KL |
 | Nghị quyết 68-NQ/TW về kinh tế tư nhân | 4/5/2025; - (văn kiện chỉ đạo) | Đang hiệu lực | 10 |
 | Quyết định 229-QĐ/TW thành lập Ban Chỉ đạo Trung ương | 10/1/2025; - (văn kiện chỉ đạo) | Đang hiệu lực; Ban Chỉ đạo được kiện toàn nhân sự theo Quyết định 208-QĐ/TW | 10 |
-| Quy định 230-QĐ/TW về chức năng, nhiệm vụ Ban Chỉ đạo | 10/1/2025; - | Đang hiệu lực; sửa theo Quy định 215-QĐ/TW | 10 |
+| Quy định 230-QĐ/TW về chức năng, nhiệm vụ Ban Chỉ đạo | 10/1/2025; - (văn kiện chỉ đạo) | Đang hiệu lực; sửa theo Quy định 215-QĐ/TW | 10 |
 | Quyết định 208-QĐ/TW kiện toàn nhân sự Ban Chỉ đạo | 30/7/2026; - (văn kiện chỉ đạo) | Đang hiệu lực; sách chỉ thấy văn bản này được nêu trong phần căn cứ của Quy định 215-QĐ/TW (mục 10.3) | 10 |
 | Quy định 215-QĐ/TW sửa Quy định 230-QĐ/TW | 18/8/2026; từ ngày ký (Điều 3, theo bản gốc) | Đang hiệu lực; Bộ Công an là Cơ quan Thường trực Ban Chỉ đạo (khoản 7 Điều 1, tức Điều 9 sửa đổi) | 10, 12, KL |
 | **Hiến pháp, bộ luật, luật và nghị quyết của Quốc hội** | | | |
@@ -164,10 +164,10 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 |:-------------------|:--------------------------|:----------------------------------------|:---------------|
 | 2/12/2026 | Chỉ thị (EU) 2024/2831 về lao động nền tảng | Hạn chuyển hóa vào nội luật | 1 |
 | 2/12/2026 | Đạo luật AI của EU, sửa theo Quy định (EU) 2026/1744 (Điều 111 khoản 4) | Hệ thống AI tạo nội dung tổng hợp, kể cả AI đa dụng, đã ra thị trường trước 2/8/2026 phải đánh dấu nội dung (Điều 50 khoản 2) | 11 |
-| 9/12/2026 | Chỉ thị (EU) 2024/2853 về sản phẩm có khuyết tật | Áp dụng với sản phẩm đưa ra thị trường sau ngày này (mốc ghi ở danh mục tài liệu) | 11 |
+| 9/12/2026 | Chỉ thị (EU) 2024/2853 về sản phẩm có khuyết tật | Áp dụng với sản phẩm đưa ra thị trường sau ngày này (mốc ghi ở danh mục tài liệu) | 2, 11 |
 | 22/12/2026 | Nghị định 401/2026/NĐ-CP | Có hiệu lực; không lấy Luật Trí tuệ nhân tạo làm căn cứ | 11 |
 | Cuối năm 2026 (24/12/2026) | Quy định (EU) 2024/1183 (eIDAS 2) | Mỗi nước thành viên cung cấp Ví danh tính số châu Âu cho mọi cá nhân, pháp nhân | 7 (NCTH 7.5.2) |
-| 31/12/2026 | Nghị định 320/2026/NĐ-CP | Tài khoản giao dịch điện tử tạo lập trước 28/9/2026 thuộc 11 lĩnh vực ngoài ngân hàng (trong 12 lĩnh vực ở khoản 9 Điều 40 Nghị định 69/2024/NĐ-CP, do Nghị định 320 bổ sung) phải liên kết, xác thực với tài khoản định danh điện tử | 10 (NCTH 10.4.1) |
+| 31/12/2026 | Nghị định 320/2026/NĐ-CP | Tài khoản giao dịch điện tử tạo lập trước 28/9/2026 thuộc 11 lĩnh vực ngoài ngân hàng (trong 12 lĩnh vực ở khoản 9 Điều 40 Nghị định 69/2024/NĐ-CP, do Nghị định 320 bổ sung) phải liên kết, xác thực với tài khoản định danh điện tử | 7 (NCTH 7.5.2) |
 | 31/12/2026 | Nghị định 278/2025/NĐ-CP | Chia sẻ dữ liệu bắt buộc phải qua Nền tảng chia sẻ, điều phối dữ liệu quốc gia, trừ kết nối trực tiếp hai cơ quan đã thống nhất với Bộ Công an | 10, KL |
 | 1/1/2027 | Thông tư 53/2026/TT-NHNN (Điều 23 khoản 2) | Điều 14 có hiệu lực: khung quản lý rủi ro cho ứng dụng AI | 5 |
 | 1/1/2027 | Bang Colorado, Senate Bill 26-189 (ký và có hiệu lực 14/5/2026) | Bên phát triển cung cấp thông tin cho bên triển khai công nghệ ra quyết định tự động; hạn Tổng chưởng lý bang ban hành quy tắc | 5 |
@@ -181,7 +181,7 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 | 1/3/2027 | Luật Văn bản quy phạm pháp luật, thông qua 20/11/2026 | Có hiệu lực (theo báo chí); được giới thiệu là văn bản thay Luật 64/2025/QH15 | 10 |
 | 1/3/2027 | Luật Đấu thầu (sửa đổi), thông qua 21/11/2026 | Có hiệu lực (theo báo chí), riêng khoản 4 Điều 35 từ 1/7/2027 | PL3 |
 | 2027-2035 | Quy định (EU) 2025/327 (Không gian Dữ liệu Y tế châu Âu) | Áp dụng theo đợt: 26/3/2027, 2029, 2031; một phần từ 26/3/2035 | 4 |
-| 30/6/2027 | Nghị định 320/2026/NĐ-CP | Hạn liên kết, xác thực tài khoản giao dịch điện tử thuộc lĩnh vực ngân hàng tạo lập trước 28/9/2026 | 10 (NCTH 10.4.1) |
+| 30/6/2027 | Nghị định 320/2026/NĐ-CP | Hạn liên kết, xác thực tài khoản giao dịch điện tử thuộc lĩnh vực ngân hàng tạo lập trước 28/9/2026 | 7 (NCTH 7.5.2) |
 | 1/7/2027 | Luật sửa Luật Thương mại, Luật Cạnh tranh và hai luật khác | Hiệu lực chung (thông cáo báo chí); mốc 1/1/2028 cho phần bãi bỏ ở Luật Thương mại (tin báo chí) chưa đối chiếu được | 6 (NCTH 6.5.4), 10 |
 | 1/7/2027 | Luật An ninh dữ liệu (Điều 27 khoản 1); Luật Định danh và xác thực điện tử (Điều 44 khoản 1) | Có hiệu lực: phân cấp rủi ro an ninh dữ liệu, thẩm định hệ thống cấp 4, 5, đánh giá an ninh dữ liệu với hệ thống AI từ cấp 3 (Bộ Công an); liên kết tài khoản ở lĩnh vực rủi ro cao với danh tính điện tử quốc gia theo lộ trình; đồng bộ nhật ký xác thực và khai thác danh tính điện tử về hệ thống quốc gia | 7, 10, 11, 12 |
 | 2/8/2027 | Đạo luật AI của EU | Hạn cho mô hình AI đa dụng ra thị trường trước 2/8/2025 | 5 |
@@ -219,11 +219,11 @@ C của danh mục tài liệu tham khảo.*
 | Đạo luật AI, Quy định (EU) 2024/1689 | 2024; hiệu lực 1/8/2024, lệnh cấm từ 2/2/2025 (hai lệnh cấm do Quy định (EU) 2026/1744 bổ sung áp dụng từ 2/12/2026), AI đa dụng từ 2/8/2025, áp dụng chung từ 2/8/2026 | Áp dụng theo lộ trình; sửa theo Quy định (EU) 2026/1744, nhóm rủi ro cao còn treo (mục B) | DN, 2, 3, 5, 11, PL3 |
 | Quy định (EU) 2026/1744 sửa Đạo luật AI (gói Digital Omnibus) | 8/7/2026; 27/7/2026 | Đang hiệu lực; lùi mốc rủi ro cao (mục B) | 5 |
 | Chỉ thị (EU) 2024/2831 về lao động nền tảng | 23/10/2024; hạn chuyển hóa 2/12/2026 | Chưa ràng buộc trực tiếp | 1, 8 |
-| Chỉ thị (EU) 2024/2853 về trách nhiệm đối với sản phẩm có khuyết tật | 23/10/2024; sản phẩm ra thị trường sau 9/12/2026 | Chưa áp dụng; dự thảo chỉ thị về trách nhiệm AI đã bị rút tháng 10/2025 | 11 |
+| Chỉ thị (EU) 2024/2853 về trách nhiệm đối với sản phẩm có khuyết tật | 23/10/2024; sản phẩm ra thị trường sau 9/12/2026 | Chưa áp dụng; dự thảo chỉ thị về trách nhiệm AI đã bị rút tháng 10/2025 | 2, 5, 11 |
 | Quy định (EU) 2025/327, Không gian Dữ liệu Y tế châu Âu | 11/2/2025; lộ trình 2027-2031, một phần từ 2035 | Chưa áp dụng | 4 |
 | Công ước khung của Hội đồng châu Âu về AI (CETS No. 225) | Mở ký 5/9/2024; chưa có hiệu lực | Chưa có hiệu lực; Liên minh châu Âu phê chuẩn 15/5/2026, Bosnia và Herzegovina phê chuẩn 28/10/2026 | 5 |
 | CPTPP, Chương 14 Thương mại điện tử | Ký 8/3/2018; ân hạn Điều 14.18 cho Việt Nam hết từ 14/1/2021 | Đang ràng buộc Việt Nam | 10 |
-| Đức, Điều 19a Luật Chống hạn chế cạnh tranh (GWB) | Sửa đổi lần thứ 10; 19/1/2021 | Đang hiệu lực | 2, 6, 9 |
+| Đức, Điều 19a Luật Chống hạn chế cạnh tranh (GWB) | Sửa đổi lần thứ 10; 19/1/2021 | Đang hiệu lực | 6 |
 | Anh, Đạo luật Thị trường Số, Cạnh tranh và Người tiêu dùng (DMCC Act 2024) | 24/5/2024; Phần 1 từ 1/1/2025 | Đang hiệu lực; năm 2025 Cơ quan Cạnh tranh và Thị trường (CMA) chỉ định Google (tìm kiếm), Apple và Google (nền tảng di động) có vị thế thị trường chiến lược; tháng 6/2026 CMA áp đặt ba yêu cầu hành vi đầu tiên với Google tìm kiếm | 6 |
 | Nhật Bản, Luật số 38 năm 2020 về nền tảng số được chỉ định | 2020; - | Đang hiệu lực | 6 |
 | Nhật Bản, Luật số 58 năm 2024 về phần mềm điện thoại thông minh | 19/6/2024; đầy đủ từ 18/12/2025 | Đang hiệu lực, chưa sửa đổi; Apple Inc., iTunes K.K. và Google LLC được chỉ định ngày 26/3/2025 | 6 |

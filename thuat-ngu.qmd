@@ -290,7 +290,7 @@ ngành, cùng quy mô, đồng thời không đổi khi bộ tiêu chí đổi; 
 
 **Trách nhiệm giải trình**: *accountability*
 
-**Trách nhiệm nghiêm ngặt / không cần lỗi**: *strict / no-fault liability*
+**Trách nhiệm không cần lỗi**: *strict liability, no-fault liability*
 
 **Trung gian dữ liệu**: *data intermediation*
 
