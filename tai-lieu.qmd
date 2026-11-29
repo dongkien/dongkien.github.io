@@ -312,9 +312,6 @@ University Press. <https://doi.org/10.1017/9781139583473>
 Fukuyama, F. (2013). What is governance? *Governance, 26*(3), 347-368.
 <https://doi.org/10.1111/gove.12035>
 
-Fukuyama, F. (2021). Making the internet safe for democracy. *Journal of Democracy, 32*(2),
-37-44. <https://doi.org/10.1353/jod.2021.0017>
-
 Gao, J. (2015). Pernicious manipulation of performance measures in China's cadre evaluation system. *The China Quarterly, 223*, 618-637. <https://doi.org/10.1017/S0305741015000806>
 
 Gillespie, T. (2017). Governance of and by platforms. Trong J. Burgess, A. Marwick, & T. Poell
@@ -1344,12 +1341,12 @@ Chính phủ. (2024a). *Nghị định số 69/2024/NĐ-CP ngày 25/6/2024 quy �
 điện tử* (hiệu lực 1/7/2024; sửa đổi, bổ sung bởi Nghị định số 169/2025/NĐ-CP từ 1/7/2025 và Nghị
 định số 320/2026/NĐ-CP từ 28/9/2026).
 
-Chính phủ. (2024b). *Nghị định số 158/2024/NĐ-CP ngày 18/12/2024 quy định về hoạt động vận tải
+Chính phủ. (2024b). *Nghị định số 147/2024/NĐ-CP ngày 9/11/2024 quản lý, cung cấp, sử dụng dịch vụ
+Internet và thông tin trên mạng*.
+
+Chính phủ. (2024c). *Nghị định số 158/2024/NĐ-CP ngày 18/12/2024 quy định về hoạt động vận tải
 đường bộ* (hiệu lực 1/1/2025; thay thế Nghị định số 10/2020/NĐ-CP; sửa đổi, bổ sung bởi Nghị định
 số 218/2026/NĐ-CP từ 10/8/2026).
-
-Chính phủ. (2024c). *Nghị định số 147/2024/NĐ-CP ngày 9/11/2024 quản lý, cung cấp, sử dụng dịch vụ
-Internet và thông tin trên mạng*.
 
 Chính phủ. (2025a). *Nghị định số 43/2025/NĐ-CP ngày 28/2/2025 quy định chức năng, nhiệm vụ, quyền
 hạn và cơ cấu tổ chức của Bộ Văn hóa, Thể thao và Du lịch* (hiệu lực 1/3/2025; được thay thế bởi
@@ -1545,18 +1542,18 @@ Quốc hội. (2023a). *Luật Bảo vệ quyền lợi người tiêu dùng (Lu
 20/6/2023 (hiệu lực 1/7/2024; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16,
 19 từ 1/7/2026; được sửa đổi, bổ sung bởi luật thông qua ngày 13/11/2026, chưa có hiệu lực).
 
-Quốc hội. (2023b). *Luật Đấu thầu (Luật số 22/2023/QH15)*, thông qua 23/6/2023 (hiệu lực 1/1/2024;
+Quốc hội. (2023b). *Luật Giao dịch điện tử (Luật số 20/2023/QH15)*, thông qua 22/6/2023.
+
+Quốc hội. (2023c). *Luật Đấu thầu (Luật số 22/2023/QH15)*, thông qua 23/6/2023 (hiệu lực 1/1/2024;
 sửa đổi, bổ sung nhiều lần, trong đó có Luật số 57/2024/QH15, Luật số 90/2025/QH15 và Luật số
 116/2025/QH15; Quốc hội thông qua Luật Đấu thầu (sửa đổi) ngày 21/11/2026, hiệu lực 1/3/2027).
 
-Quốc hội. (2023c). *Luật Căn cước (Luật số 26/2023/QH15)*, thông qua 27/11/2023 (hiệu lực
+Quốc hội. (2023d). *Luật Căn cước (Luật số 26/2023/QH15)*, thông qua 27/11/2023 (hiệu lực
 1/7/2024; sửa đổi, bổ sung bởi Luật số 118/2025/QH15 từ 1/7/2026).
 
-Quốc hội. (2023d). *Nghị quyết số 107/2023/QH15 ngày 29/11/2023 về việc áp dụng thuế thu nhập
+Quốc hội. (2023e). *Nghị quyết số 107/2023/QH15 ngày 29/11/2023 về việc áp dụng thuế thu nhập
 doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu* (hiệu lực 1/1/2024; áp dụng
 từ năm tài chính 2024).
-
-Quốc hội. (2023e). *Luật Giao dịch điện tử (Luật số 20/2023/QH15)*, thông qua 22/6/2023.
 
 Quốc hội. (2024a). *Luật Bảo hiểm xã hội (Luật số 41/2024/QH15)*, thông qua 29/6/2024 (hiệu lực
 1/7/2025; được sửa đổi, bổ sung bởi luật thông qua ngày 21/11/2026).

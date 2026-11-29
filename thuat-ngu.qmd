@@ -181,7 +181,7 @@ khi cả hai, chấp nhận các thủ tục, phương tiện điều tiết đ�
 tới mục tiêu chúng phục vụ; Braithwaite và cộng sự, 2007; Dẫn nhập mục 4)
 
 **Ngoại ứng**: *externality* (chi phí hay lợi ích mà một hoạt động sản xuất, tiêu dùng hay giao
-dịch gây ra cho người ngoài cuộc và không được phản ánh trong giá; mục 1.4, 3.3, 4.3)
+dịch gây ra cho người ngoài cuộc và không được phản ánh trong giá; mục 1.4, 3.3, 4.2, 4.3)
 
 **Người gác cổng**: *gatekeeper*
 
