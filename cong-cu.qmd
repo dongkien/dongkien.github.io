@@ -91,7 +91,7 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 : Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là
 giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4
 và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4, riêng hàng ba còn dựa vào
-Điều 13 khoản 4 Nghị định 142/2026.
+khoản 4 Điều 13 Nghị định 142/2026.
 
 ## Phiếu rà dự thảo (Phụ lục 5 của sách)
 
