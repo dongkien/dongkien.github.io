@@ -73,7 +73,7 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 | Kiến trúc đi trước luật | Aadhaar: luật đến sau kiến trúc; đếm lần xác thực, không đếm người bị bỏ lại | NCTH 7.5.1 | Đặt yêu cầu cho kiến trúc từ bản vẽ |
 | Thử nghiệm không công bố kết quả | Sandbox ngân hàng công bố số hồ sơ, chưa phải công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
 | Quyền gỡ không kèm nghĩa vụ khôi phục | Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm | NCTH 9.5.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
-| Khoảng giữa các luật | Hai phép phân loại rủi ro (từ 1/7/2027 là ba) cho cùng một hệ thống AI; văn bản gộp hồ sơ, chưa nối kết quả | 10.3, NCTH 10.4.4 | Tầng điều phối kỹ thuật thường trực, trung lập |
+| Khoảng giữa các luật | Hai phép phân loại rủi ro (từ 1/7/2027 có thể là ba) cho cùng một hệ thống AI; văn bản gộp hồ sơ, chưa nối kết quả | 10.3, NCTH 10.4.4 | Tầng điều phối kỹ thuật thường trực, trung lập |
 | Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ, tự báo cáo sự cố | 11.1, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng |
 | Thước đo đếm đầu ra | Chỉ số cải cách hành chính chấm kế hoạch văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến | 12.2, 12.3 | Đo kết quả đã kiểm chứng |
 
@@ -113,24 +113,24 @@ biết văn bản sai. Những câu rút từ Bảng 12.2 dựa trên giả thuy
 3. Với cơ chế hiện hành, vấn đề đang ở trạng thái nào trong bốn trạng thái: thiết kế thiếu, chưa đủ
    thông tin, thực hiện không đạt hay thực hiện đủ mà công cụ không hiệu quả? (mục 12.2)
 4. Khi không tìm thấy kết quả công khai hay khi một chỉ số xấu đi, hồ sơ đã tránh kết luận vội
-   rằng hành vi không đổi hay thực thi kém chưa, kể cả xét khả năng rủi ro nền đang tăng? (mục 12.2)
+   rằng hành vi không đổi hay thực thi kém chưa? Đã xét khả năng rủi ro nền đang tăng chưa? (mục 12.2)
 5. Hồ sơ đánh giá tác động đã có mục nêu cách kiểm chứng từng nghĩa vụ mới và kế hoạch kiểm chứng
    chưa? (mục 12.4; Bảng 12.2)
 6. Văn phòng, quy trình hay bản tự đánh giá mà dự thảo lập ra sẽ cho biết hành vi đã đổi bằng cách
    nào, ngoài việc có mặt trên giấy? (Dẫn nhập, mục 4)
 7. Những giới hạn đã biết của công cụ được chọn, như sáu giới hạn của quản trị linh hoạt, đã được
-   lường trước từ trước khi soạn điều khoản chưa? (mục 8.8; mục 8.9)
+   tính đến từ trước khi soạn điều khoản chưa? (mục 8.8; mục 8.9)
 8. Nếu dự thảo dựa vào sự đồng ý của chủ thể dữ liệu, đã cân nhắc công cụ bổ sung như giới hạn mục
    đích, đánh giá tác động hay đại diện cho nhóm chưa? (Bảng 12.1; mục 4.1, 4.3)
-9. Trao thêm quyền cho từng người có bảo vệ được cả những người không tham gia giao dịch hay
-   không? (mục 4.2)
+9. Trao thêm quyền cho từng người có bảo vệ được cả người đứng ngoài giao dịch hay không?
+   (mục 4.2)
 
 ### B. Soạn thảo điều khoản
 
 1. Điều khoản đang viết đã định sẵn mức phải đạt, hay để cơ quan áp dụng định dần? Nếu là vế sau,
    văn bản có tính tới việc công bố các lần áp dụng không? (mục 8.2; mục 8.4)
-2. Với mỗi điều khoản về hệ thống, điều khoản ấy phục vụ nguyên tắc thiết kế nào và trả giá ở
-   nguyên tắc nào; đánh đổi ấy có được nêu công khai không? (mục 7.4)
+2. Mỗi điều khoản về hệ thống phục vụ nguyên tắc thiết kế nào và trả giá ở nguyên tắc nào; đánh
+   đổi ấy có được nêu công khai không? (mục 7.4)
 3. Một lệnh cấm có thật sự là quy tắc không chuyển nhượng không, tức các ngoại lệ của lệnh ấy có trả
    quyết định về tay hai bên giao dịch hay không? (mục 4.3)
 4. Bên mà văn bản dựa vào hiểu biết về rủi ro trước sự việc có phải cũng là bên chịu hậu quả sau
@@ -141,7 +141,7 @@ biết văn bản sai. Những câu rút từ Bảng 12.2 dựa trên giả thuy
    được kết quả không và nếu không thì bên chịu thiệt đưa sai sót tới đâu? (mục 9.6)
 7. Quyền gỡ nội dung có đi kèm nghĩa vụ khôi phục nội dung gỡ nhầm và một thời hạn giải quyết
    khiếu nại không? (Bảng 12.1; NCTH 9.5.3)
-8. Mỗi quy tắc tự động, như quy tắc tự động khóa tài khoản, có kèm một đường để người bị ảnh hưởng
+8. Mỗi quy tắc tự động, như quy tắc khóa tài khoản, có kèm một đường để người bị ảnh hưởng
    yêu cầu xem xét lại không? (NCTH 10.4.1)
 9. Khi văn bản dựa vào giám sát của con người hay một phê duyệt "độc lập", có tiêu chí đo được và
    có nói ai kiểm tra tính độc lập ấy không? (Bảng 12.1; mục 5.1; NCTH 5.5.1)
@@ -150,7 +150,7 @@ biết văn bản sai. Những câu rút từ Bảng 12.2 dựa trên giả thuy
 11. Mỗi nghĩa vụ mới có kênh phát hiện vi phạm không, gồm nghĩa vụ báo cáo và một cơ quan được giao
     theo dõi? (Bảng 12.1; mục 2.1; NCTH 2.5.1)
 12. Nếu chi phí chứng minh vi phạm dồn hết vào từng vụ việc, có thể chuyển một phần sang khâu thông
-    báo, tiền kiểm hay đảo nghĩa vụ chứng minh không? (Bảng 12.1; mục 6.1, 6.6)
+    báo, tiền kiểm hay đảo nghĩa vụ chứng minh không? (Bảng 12.1; mục 6.1, 6.4)
 13. Khi cùng một đối tượng chịu nhiều phép phân loại theo các luật khác nhau, văn bản có nối kết
     quả phân loại hay chỉ gộp hồ sơ? (Bảng 12.1; mục 10.3; NCTH 10.4.4)
 
@@ -210,9 +210,9 @@ của Hiến pháp 2013 về hạn chế quyền con người, quyền công dâ
    đổi quy định không? (mục 8.11)
 4. Ngoại lệ thử nghiệm có được gia hạn mà không có đánh giá công khai không? (mục 12.4)
 5. Thiết chế kiểm toán hay đánh giá có sống bằng phí theo từng vụ việc không? (mục 12.4; Bảng 12.2)
-6. Danh mục hệ thống phải chứng nhận có mở nhanh hơn năng lực đánh giá, hay giữ hẹp trong khi sự cố
-   ngoài danh mục tăng không? (mục 12.4; Bảng 12.2)
-7. Cơ chế phối hợp có họp mà không ra hướng dẫn, hay trở thành thêm một tầng xin ý kiến không?
+6. Danh mục hệ thống phải chứng nhận có mở nhanh hơn năng lực đánh giá hay bị giữ hẹp trong khi sự
+   cố ngoài danh mục tăng không? (mục 12.4; Bảng 12.2)
+7. Cơ chế phối hợp có họp mà không ra hướng dẫn hay trở thành thêm một tầng xin ý kiến không?
    (mục 12.4; Bảng 12.2)
 8. Điểm chỉ báo mới có tăng nhanh trong khi vi phạm sâu trong hệ thống vẫn không bị phát hiện
    không? (mục 12.4; Bảng 12.2)
