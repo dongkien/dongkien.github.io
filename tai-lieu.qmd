@@ -120,7 +120,7 @@ Bolton, P., Freixas, X., & Shapiro, J. (2012). The credit ratings game. *The Jou
 <https://doi.org/10.1111/j.1540-6261.2011.01708.x>
 
 Boudreau, K. J., & Hagiu, A. (2009). Platform rules: Multi-sided platforms as regulators. Trong A. Gawer
-(Ed.), *Platforms, markets and innovation* (tr. 163-191). Edward Elgar.
+(Biên tập), *Platforms, markets and innovation* (tr. 163-191). Edward Elgar.
 <https://doi.org/10.4337/9781849803311.00014>
 
 Bougette, P., Budzinski, O., & Marty, F. (2019). Exploitative abuse and abuse of economic
@@ -291,16 +291,13 @@ Enqvist, L. (2023). 'Human oversight' in the EU Artificial Intelligence Act: Wha
 whom? *Law, Innovation and Technology, 15*(2), 508-535.
 <https://doi.org/10.1080/17579961.2023.2245683>
 
-Facebook. (2019, tháng 9). *Oversight Board charter*.
-<https://about.fb.com/wp-content/uploads/2019/09/oversight_board_charter.pdf>
-
 Farrell, J., & Klemperer, P. (2007). Coordination and lock-in: Competition with switching costs
-and network effects. Trong M. Armstrong & R. Porter (Eds.), *Handbook of industrial organization*
+and network effects. Trong M. Armstrong & R. Porter (Biên tập), *Handbook of industrial organization*
 (Tập 3, tr. 1967-2072). Elsevier. <https://doi.org/10.1016/S1573-448X(06)03031-7>
 
 Ferracane, M. F., Kren, J., & van der Marel, E. (2020). Do data policy restrictions impact the productivity performance of firms and industries? *Review of International Economics, 28*(3), 676-722. <https://doi.org/10.1111/roie.12467>
 
-Finan, F., Olken, B. A., & Pande, R. (2017). The personnel economics of the developing state. Trong A. V. Banerjee & E. Duflo (Eds.), *Handbook of economic field experiments* (Tập 2, tr. 467-514). North-Holland. <https://doi.org/10.1016/bs.hefe.2016.08.001>
+Finan, F., Olken, B. A., & Pande, R. (2017). The personnel economics of the developing state. Trong A. V. Banerjee & E. Duflo (Biên tập), *Handbook of economic field experiments* (Tập 2, tr. 467-514). North-Holland. <https://doi.org/10.1016/bs.hefe.2016.08.001>
 
 Floridi, L. (2020). The fight for digital sovereignty: What it is, and why it matters,
 especially for the EU. *Philosophy & Technology, 33*(3), 369-378.
@@ -314,13 +311,13 @@ Fukuyama, F. (2013). What is governance? *Governance, 26*(3), 347-368.
 
 Gao, J. (2015). Pernicious manipulation of performance measures in China's cadre evaluation system. *The China Quarterly, 223*, 618-637. <https://doi.org/10.1017/S0305741015000806>
 
-Gillespie, T. (2017). Governance of and by platforms. Trong J. Burgess, A. Marwick, & T. Poell
-(Eds.), *The SAGE handbook of social media* (tr. 254-278). SAGE.
-<https://doi.org/10.4135/9781473984066.n15>
-
-Gillespie, T. (2018). *Custodians of the internet: Platforms, content moderation, and the
+Gillespie, T. (2018a). *Custodians of the internet: Platforms, content moderation, and the
 hidden decisions that shape social media*. Yale University Press.
 <https://doi.org/10.12987/9780300235029>
+
+Gillespie, T. (2018b). Regulation of and by platforms. Trong J. Burgess, A. Marwick, & T. Poell
+(Biên tập), *The SAGE handbook of social media* (tr. 254-278). SAGE.
+<https://doi.org/10.4135/9781473984066.n15>
 
 Golia, A., Jr. (2024). Critique of digital constitutionalism: Deconstruction and reconstruction
 from a societal perspective. *Global Constitutionalism, 13*(3), 488-518.
@@ -405,7 +402,7 @@ Kaplow, L., & Shavell, S. (1994). Optimal law enforcement with self-reporting of
 Economy, 102*(3), 583-606. <https://doi.org/10.1086/261947>
 
 Kattel, R., & Mergel, I. (2019). Estonia's digital transformation: Mission mystique and the hiding
-hand. Trong M. E. Compton & P. 't Hart (Eds.), *Great policy successes* (tr. 143-160). Oxford
+hand. Trong M. E. Compton & P. 't Hart (Biên tập), *Great policy successes* (tr. 143-160). Oxford
 University Press. <https://doi.org/10.1093/oso/9780198843719.003.0008>
 
 Kaushal, R., van de Kerkhof, J., Goanta, C., Spanakis, G., & Iamnitchi, A. (2024). Automated
@@ -426,7 +423,7 @@ Khan, L. M. (2019). The separation of platforms and commerce. *Columbia Law Revi
 Kleinberg, J., Lakkaraju, H., Leskovec, J., Ludwig, J., & Mullainathan, S. (2018). Human decisions and machine predictions. *The Quarterly Journal of Economics, 133*(1), 237-293. <https://doi.org/10.1093/qje/qjx032>
 
 Kleinberg, J., Mullainathan, S., & Raghavan, M. (2017). Inherent trade-offs in the fair
-determination of risk scores. Trong C. H. Papadimitriou (Ed.), *8th Innovations in Theoretical
+determination of risk scores. Trong C. H. Papadimitriou (Biên tập), *8th Innovations in Theoretical
 Computer Science Conference (ITCS 2017)* (Leibniz International Proceedings in Informatics, Tập
 67, tr. 43:1-43:23). Schloss Dagstuhl - Leibniz-Zentrum für Informatik.
 <https://doi.org/10.4230/LIPIcs.ITCS.2017.43>
@@ -513,12 +510,6 @@ better future*. University of California Press. <https://doi.org/10.1525/9780520
 McDonald, A. M., & Cranor, L. F. (2008). The cost of reading privacy policies. *I/S: A Journal of
 Law and Policy for the Information Society, 4*(3), 543-568. <https://kb.osu.edu/handle/1811/72839>
 
-Meta. (2025, 7 tháng 1). *More speech and fewer mistakes*. Meta Newsroom.
-<https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/>
-
-Meta. (2026, 27 tháng 8). *H1 2026 report on the Oversight Board*. Meta Transparency Center.
-<https://transparency.meta.com/oversight/meta-H1-2026-bi-annual-report/>
-
 Metaxa, D., Park, J. S., Robertson, R. E., Karahalios, K., Wilson, C., Hancock, J., & Sandvig,
 C. (2021). Auditing algorithms: Understanding algorithmic systems from the outside in.
 *Foundations and Trends in Human-Computer Interaction, 14*(4), 272-344.
@@ -583,9 +574,6 @@ action*. Cambridge University Press. <https://doi.org/10.1017/CBO9780511807763>
 
 Ostrom, E. (2010). Beyond markets and states: Polycentric governance of complex economic
 systems. *American Economic Review, 100*(3), 641-672. <https://doi.org/10.1257/aer.100.3.641>
-
-Oversight Board. (2025, tháng 8). *2024 annual report*.
-<https://www.oversightboard.com/wp-content/uploads/2025/08/2024-Annual-Report.pdf>
 
 Parker, C. (2002). *The open corporation: Effective self-regulation and democracy*. Cambridge
 University Press. <https://doi.org/10.1017/CBO9780511550034>
@@ -694,7 +682,7 @@ Văn Thị Hồng Nhung. (2026). Trách nhiệm giải trình về các quyết 
 tuệ nhân tạo theo Luật Trí tuệ nhân tạo Việt Nam năm 2025. *Tạp chí Khoa học Pháp lý Việt Nam*,
 (05/201), 52-61. <https://doi.org/10.70236/khplvn.659>
 
-Veale, M., & Zuiderveen Borgesius, F. (2021). Demystifying the Draft EU Artificial Intelligence
+Veale, M., & Zuiderveen Borgesius, F. (2021). Demystifying the draft EU Artificial Intelligence
 Act: Analysing the good, the bad, and the unclear elements of the proposed approach. *Computer
 Law Review International, 22*(4), 97-112. <https://doi.org/10.9785/cri-2021-220402>
 
@@ -783,13 +771,13 @@ Bộ Nội vụ. (2026b). *Báo cáo Chỉ số cải cách hành chính năm 20
 
 Cabinet Office, Government of Japan. (2016). *The 5th Science and Technology Basic Plan*.
 
-Catena-X Automotive Network. (2026, 22 tháng 7). *Catena-X launches world's first cross-border
-automotive industry data ecosystem between China and Europe*.
-<https://catena-x.net/news/catena-x-launches-worlds-first-cross-border-automotive-industry-data-ecosystem-between-china-and-europe/>
-
 Catena-X Automotive Network. (không ghi năm). *CX-0018 Dataspace Connectivity* (v4.2, CX-Titan)
 [truy cập ngày 17/11/2026].
 <https://catenax-ev.github.io/docs/standards/CX-0018-DataspaceConnectivity>
+
+Catena-X Automotive Network. (2026, 22 tháng 7). *Catena-X launches world's first cross-border
+automotive industry data ecosystem between China and Europe*.
+<https://catena-x.net/news/catena-x-launches-worlds-first-cross-border-automotive-industry-data-ecosystem-between-china-and-europe/>
 
 CECODES, RTA, & UNDP. (2024). *Chỉ số Hiệu quả Quản trị và Hành chính công cấp tỉnh ở Việt Nam (PAPI): Đo lường
 từ kinh nghiệm thực tiễn của người dân, năm 2023* [Báo cáo nghiên cứu chính sách chung của Trung tâm Nghiên cứu
@@ -846,10 +834,10 @@ European Commission. (2025d, 5 tháng 9). *Commission fines Google €2.95 billi
 practices in online advertising technology* [Thông cáo báo chí IP/25/1992; quyết định theo Điều
 102 TFEU trong vụ AT.40670 Google - Adtech]. <https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1992>
 
-European Commission. (2025e, 5 tháng 12). *Commission fines X €120 million under the Digital
-Services Act* [Thông cáo báo chí IP/25/2934].
+European Commission. (2025e, 19 tháng 11). *Proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/679, (EU) 2018/1724, (EU) 2018/1725, (EU) 2023/2854 and Directives 2002/58/EC, (EU) 2022/2555 and (EU) 2022/2557 as regards the simplification of the digital legislative framework, and repealing Regulations (EU) 2018/1807, (EU) 2019/1150, (EU) 2022/868, and Directive (EU) 2019/1024 (Digital Omnibus)* (COM(2025) 837 final; thủ tục 2025/0360(COD), chưa thông qua tới 28/11/2026). <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837>
 
-European Commission. (2025f, 19 tháng 11). *Proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/679, (EU) 2018/1724, (EU) 2018/1725, (EU) 2023/2854 and Directives 2002/58/EC, (EU) 2022/2555 and (EU) 2022/2557 as regards the simplification of the digital legislative framework, and repealing Regulations (EU) 2018/1807, (EU) 2019/1150, (EU) 2022/868, and Directive (EU) 2019/1024 (Digital Omnibus)* (COM(2025) 837 final; thủ tục 2025/0360(COD), chưa thông qua tới 28/11/2026). <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837>
+European Commission. (2025f, 5 tháng 12). *Commission fines X €120 million under the Digital
+Services Act* [Thông cáo báo chí IP/25/2934].
 
 European Commission. (2026a, 28 tháng 5). *Commission fines Temu €200 million for breaching the
 Digital Services Act* [Thông cáo báo chí IP/26/1178].
@@ -878,6 +866,9 @@ guidelines for trustworthy AI*.
 European Consumer Organisation [BEUC]. (2026, 17 tháng 3). *Meta's latest consent-for-ads model
 still unlawful according to consumer groups' analysis* [Thông cáo báo chí BEUC-PR-2026-006].
 <https://www.beuc.eu/press-releases/metas-latest-consent-ads-model-still-unlawful-according-consumer-groups-analysis>
+
+Facebook. (2019, tháng 9). *Oversight Board charter*.
+<https://about.fb.com/wp-content/uploads/2019/09/oversight_board_charter.pdf>
 
 Furman, J., Coyle, D., Fletcher, A., McAuley, D., & Marsden, P. (2019). *Unlocking digital
 competition: Report of the Digital Competition Expert Panel*. HM Treasury.
@@ -947,6 +938,12 @@ trí tuệ nhân tạo an toàn, bảo mật và đáng tin cậy vì phát tri�
 Matsumoto, T., & Ema, A. (2020). *RCModel, a risk chain model for risk reduction in AI services*.
 University of Tokyo.
 
+Meta. (2025, 7 tháng 1). *More speech and fewer mistakes*. Meta Newsroom.
+<https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/>
+
+Meta. (2026, 27 tháng 8). *H1 2026 report on the Oversight Board*. Meta Transparency Center.
+<https://transparency.meta.com/oversight/meta-H1-2026-bi-annual-report/>
+
 Ministry of Economy, Trade and Industry [METI]. (2020). *Governance innovation: Redesigning law
 and architecture for Society 5.0* [bản tiếng Anh, 13/7/2020].
 <https://www.meti.go.jp/shingikai/mono_info_service/governance_model_kento/pdf/20200713_2.pdf>
@@ -991,17 +988,17 @@ National New Generation Artificial Intelligence Governance Expert Committee. (20
 principles for a new generation of artificial intelligence: Develop responsible artificial
 intelligence*. Ministry of Science and Technology of the People's Republic of China.
 
-Ngân hàng Nhà nước Việt Nam. (2024b, 26 tháng 9). Thanh toán không dùng tiền mặt tiếp tục gặt hái
+Ngân hàng Nhà nước Việt Nam. (2024a, 26 tháng 9). Thanh toán không dùng tiền mặt tiếp tục gặt hái
 những "trái ngọt". *Cổng thông tin điện tử Ngân hàng Nhà nước Việt Nam*.
 <https://sbv.gov.vn/en/w/sbv615685>
 
-Ngân hàng Nhà nước Việt Nam. (2025b, 31 tháng 12). *Thông cáo báo chí về việc ban hành Thông tư
-sửa đổi, bổ sung một số điều của Thông tư số 50/2024/TT-NHNN*.
-<https://www.sbv.gov.vn/documents/20117/4269594/thong_cao_bao_chi_tt_50_v1_b6e0_0501.signed-1.pdf.pdf/05f4b2d5-310b-3594-e034-d9627a093cef>
-
-Ngân hàng Nhà nước Việt Nam. (2025d, 19 tháng 11). Thanh toán QR Code: Minh bạch và trải nghiệm
+Ngân hàng Nhà nước Việt Nam. (2025a, 19 tháng 11). Thanh toán QR Code: Minh bạch và trải nghiệm
 không giới hạn. *Cổng thông tin điện tử Ngân hàng Nhà nước Việt Nam*.
 <https://sbv.gov.vn/en/w/thanh-toán-qr-code-minh-bạch-và-trải-nghiệp-không-giới-hạn>
+
+Ngân hàng Nhà nước Việt Nam. (2025c, 31 tháng 12). *Thông cáo báo chí về việc ban hành Thông tư
+sửa đổi, bổ sung một số điều của Thông tư số 50/2024/TT-NHNN*.
+<https://www.sbv.gov.vn/documents/20117/4269594/thong_cao_bao_chi_tt_50_v1_b6e0_0501.signed-1.pdf.pdf/05f4b2d5-310b-3594-e034-d9627a093cef>
 
 Organisation for Economic Co-operation and Development [OECD]. (2013). *Recommendation of the Council
 concerning Guidelines governing the Protection of Privacy and Transborder Flows of Personal Data*
@@ -1022,12 +1019,12 @@ Organisation for Economic Co-operation and Development [OECD]. (2021c). *Tax cha
 the digitalisation of the economy: Global anti-base erosion model rules (Pillar Two)*. OECD
 Publishing. <https://doi.org/10.1787/782bac33-en>
 
-Organisation for Economic Co-operation and Development [OECD]. (2025a). *Regulatory sandbox toolkit*.
-OECD Publishing. <https://doi.org/10.1787/de36fa62-en>
-
-Organisation for Economic Co-operation and Development [OECD]. (2025b). *Agile mechanisms for
+Organisation for Economic Co-operation and Development [OECD]. (2025a). *Agile mechanisms for
 responsible technology development* (OECD Science, Technology and Industry Policy Papers No.
 176). OECD Publishing. <https://doi.org/10.1787/2a35358e-en>
+
+Organisation for Economic Co-operation and Development [OECD]. (2025b). *Regulatory sandbox toolkit*.
+OECD Publishing. <https://doi.org/10.1787/de36fa62-en>
 
 Organisation for Economic Co-operation and Development [OECD]. (2026). *Tax challenges arising
 from the digitalisation of the economy: Global anti-base erosion model rules (Pillar Two),
@@ -1037,6 +1034,9 @@ side-by-side package* [Khung bao trùm OECD/G20 về BEPS thông qua ngày 5/1/2
 Organisation for Economic Co-operation and Development [OECD], & Korea Development Institute [KDI]. (2021).
 *Case studies on the regulatory challenges raised by innovation and the regulatory responses*.
 OECD Publishing.
+
+Oversight Board. (2025, tháng 8). *2024 annual report*.
+<https://www.oversightboard.com/wp-content/uploads/2025/08/2024-Annual-Report.pdf>
 
 Press Information Bureau. (2025, 24 tháng 3). *Advancing cashless India: ₹1,500 cr incentive scheme for
 low-value BHIM-UPI transactions*. Ministry of Finance, Government of India.
@@ -1086,15 +1086,15 @@ certain air pollutants* [Thông cáo báo chí].
 Unique Identification Authority of India [UIDAI]. (2026, tháng 1). *Aadhaar offline
 verification handbook*. <https://www.uidai.gov.in/images/OVSE_Playbook.pdf>
 
-United Nations Development Programme [UNDP]. (2023). *The DPI approach: A playbook*.
-<https://www.undp.org/publications/dpi-approach-playbook>
-
 United Nations, & United Nations Development Programme [UNDP]. (2024). *Universal DPI safeguards
 framework* (phiên bản 1.0). Văn phòng Liên Hợp Quốc về Công nghệ số và Công nghệ mới nổi.
 <https://www.dpi-safeguards.org/>
 
 United Nations, High-level Advisory Body on Artificial Intelligence. (2024). *Governing AI for
 humanity: Final report*.
+
+United Nations Development Programme [UNDP]. (2023). *The DPI approach: A playbook*.
+<https://www.undp.org/publications/dpi-approach-playbook>
 
 World Bank. (2021). *Principles on identification for sustainable development: Toward the
 digital age* (ấn bản 2). World Bank.
@@ -1124,7 +1124,7 @@ Community* (OJ L 57, 2/3/1992, tr. 27-28; sửa đổi bởi Directive 2002/85/E
 European Union. (2012). *Charter of Fundamental Rights of the European Union* (OJ C 326/391,
 26/10/2012).
 
-European Union. (2016). *Regulation (EU) 2016/679, General Data Protection Regulation (GDPR)*.
+European Union. (2016). *Regulation (EU) 2016/679 ngày 27/4/2016, General Data Protection Regulation (GDPR)*.
 
 European Union. (2019a). *Directive (EU) 2019/790 ngày 17/4/2019 về quyền tác giả và quyền liên
 quan trên thị trường số chung*.
@@ -1132,12 +1132,12 @@ quan trên thị trường số chung*.
 European Union. (2019b). *Regulation (EU) 2019/1150 ngày 20/6/2019 về thúc đẩy công bằng và minh
 bạch cho người dùng doanh nghiệp của dịch vụ trung gian trực tuyến (P2B)*.
 
-European Union. (2022a). *Regulation (EU) 2022/868, Data Governance Act (DGA)* (áp dụng từ
+European Union. (2022a). *Regulation (EU) 2022/868 ngày 30/5/2022, Data Governance Act (DGA)* (áp dụng từ
 24/9/2023).
 
-European Union. (2022b). *Regulation (EU) 2022/1925, Digital Markets Act (DMA)*.
+European Union. (2022b). *Regulation (EU) 2022/1925 ngày 14/9/2022, Digital Markets Act (DMA)*.
 
-European Union. (2022c). *Regulation (EU) 2022/2065, Digital Services Act (DSA)*.
+European Union. (2022c). *Regulation (EU) 2022/2065 ngày 19/10/2022, Digital Services Act (DSA)*.
 
 European Union. (2023a). *Tuyên bố châu Âu về Quyền và Nguyên tắc số cho Thập kỷ số* (2023/C
 23/01, OJ C 23/1, 23/1/2023).
@@ -1151,15 +1151,15 @@ cận và sử dụng dữ liệu công bằng (Data Act)* (áp dụng từ 12/9
 European Union. (2024a). *Regulation (EU) 2024/1183 ngày 11/4/2024 sửa đổi Regulation (EU) No
 910/2014 về khuôn khổ Danh tính số châu Âu (eIDAS 2.0)*.
 
-European Union. (2024b). *Regulation (EU) 2024/1689, Artificial Intelligence Act (AI Act)* (sửa
+European Union. (2024b). *Regulation (EU) 2024/1689 ngày 13/6/2024, Artificial Intelligence Act (AI Act)* (sửa
 đổi bởi Regulation (EU) 2026/1744).
 
 European Union. (2024c). *Directive (EU) 2024/2831 ngày 23/10/2024 về cải thiện điều kiện làm
 việc trong lao động nền tảng* (hạn chuyển hóa vào nội luật: 2/12/2026).
 
 European Union. (2024d). *Directive (EU) 2024/2853 ngày 23/10/2024 về trách nhiệm đối với sản phẩm
-có khuyết tật* (thay thế Chỉ thị 85/374/EEC; áp dụng với sản phẩm đưa ra thị trường sau
-9/12/2026).
+có khuyết tật* (thay thế Chỉ thị 85/374/EEC; áp dụng với sản phẩm đưa ra thị trường hay đưa vào sử dụng sau
+8/12/2026, theo đính chính OJ L 2026/90364 ngày 7/5/2026).
 
 European Union. (2025). *Regulation (EU) 2025/327 ngày 11/2/2025 về Không gian Dữ liệu Y tế
 châu Âu (EHDS)*.
@@ -1382,88 +1382,88 @@ trường tài sản mã hóa tại Việt Nam*.
 Chính phủ. (2025i). *Nghị định số 273/2025/NĐ-CP ngày 16/10/2025 quy định về tổ chức và hoạt
 động thanh tra Công an nhân dân* (hiệu lực 20/10/2025).
 
-Chính phủ. (2025j). *Báo cáo số 1145/BC-CP ngày 3/12/2025 về việc tiếp thu, giải trình và chỉnh lý
+Chính phủ. (2025j). *Nghị định số 278/2025/NĐ-CP ngày 22/10/2025 quy định về kết nối, chia sẻ dữ
+liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị* (hiệu lực từ ngày ký).
+
+Chính phủ. (2025k). *Báo cáo số 1145/BC-CP ngày 3/12/2025 về việc tiếp thu, giải trình và chỉnh lý
 dự thảo Luật Trí tuệ nhân tạo* [gửi Ủy ban Thường vụ Quốc hội].
 <https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1145-bc.signed.pdf>
 
-Chính phủ. (2025k). *Báo cáo tóm tắt số 1246/BC-CP ngày 10/12/2025 về việc tiếp thu, giải trình,
+Chính phủ. (2025l). *Báo cáo tóm tắt số 1246/BC-CP ngày 10/12/2025 về việc tiếp thu, giải trình,
 chỉnh lý và hoàn thiện dự thảo Luật Trí tuệ nhân tạo* [gửi Quốc hội].
 <https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1246-bc.signed.pdf>
 
-Chính phủ. (2025l). *Nghị định số 356/2025/NĐ-CP ngày 31/12/2025 quy định chi tiết một số điều
+Chính phủ. (2025m). *Nghị định số 356/2025/NĐ-CP ngày 31/12/2025 quy định chi tiết một số điều
 và biện pháp thi hành Luật Bảo vệ dữ liệu cá nhân* (hiệu lực 1/1/2026; thay thế Nghị định số
 13/2023/NĐ-CP).
 
-Chính phủ. (2025m). *Nghị định số 278/2025/NĐ-CP ngày 22/10/2025 quy định về kết nối, chia sẻ dữ
-liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị* (hiệu lực từ ngày ký).
+Chính phủ. (2026a). *Nghị quyết số 22/2026/NQ-CP ngày 29/4/2026 về cắt giảm, phân cấp, đơn giản hóa thủ tục hành
+chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công an* (hiệu lực 29/4/2026 đến hết
+1/3/2027). <https://luatvietnam.vn/an-ninh-trat-tu/nghi-quyet-22-2026-nq-cp-cat-giam-don-gian-hoa-thu-tuc-hanh-chinh-bo-cong-an-433579-d1.html>
 
-Chính phủ. (2026a). *Nghị định số 142/2026/NĐ-CP ngày 30/4/2026 quy định chi tiết một số điều
+Chính phủ. (2026b). *Nghị định số 142/2026/NĐ-CP ngày 30/4/2026 quy định chi tiết một số điều
 và biện pháp thi hành Luật Trí tuệ nhân tạo* (hiệu lực 1/5/2026).
 
-Chính phủ. (2026b). *Nghị định số 218/2026/NĐ-CP ngày 19/6/2026 sửa đổi, bổ sung một số điều
-của Nghị định số 158/2024/NĐ-CP* (hiệu lực 10/8/2026).
-
-Chính phủ. (2026c). *Nghị định số 225/2026/NĐ-CP ngày 24/6/2026 quy định chức năng, nhiệm vụ,
-quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ* (hiệu lực 1/7/2026; thay thế Nghị định
-số 55/2025/NĐ-CP).
-
-Chính phủ. (2026d). *Nghị định số 252/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và
-biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế* (hiệu lực 1/7/2026).
-
-Chính phủ. (2026e). *Nghị định số 284/2026/NĐ-CP ngày 16/7/2026 quy định xử phạt vi phạm hành
-chính về tài sản mã hóa và thị trường tài sản mã hóa* (hiệu lực 1/9/2026).
-
-Chính phủ. (2026f). *Nghị định số 314/2026/NĐ-CP ngày 8/8/2026 quy định hoạt động của sàn dữ
-liệu* (hiệu lực 25/9/2026).
-
-Chính phủ. (2026g). *Nghị định số 320/2026/NĐ-CP ngày 13/8/2026 sửa đổi, bổ sung một số điều
-của Nghị định số 69/2024/NĐ-CP quy định về định danh và xác thực điện tử* (hiệu lực 28/9/2026).
-
-Chính phủ. (2026h). *Nghị định số 330/2026/NĐ-CP ngày 19/8/2026 quy định xử phạt vi phạm hành
-chính trong lĩnh vực an ninh mạng và bảo vệ dữ liệu cá nhân* (hiệu lực 19/8/2026).
-
-Chính phủ. (2026i). *Nghị định số 347/2026/NĐ-CP ngày 8/9/2026 sửa đổi, bổ sung một số điều của
-Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học,
-công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP; Nghị
-định số 106/2025/NĐ-CP; Nghị định số 282/2025/NĐ-CP* (hiệu lực 15/9/2026).
-
-Chính phủ. (2026j). *Nghị định số 382/2026/NĐ-CP ngày 6/10/2026 sửa đổi, bổ sung một số điều của
-Nghị định số 94/2025/NĐ-CP ngày 29/4/2025 quy định về cơ chế thử nghiệm có kiểm soát trong lĩnh
-vực ngân hàng* (hiệu lực 6/10/2026).
-
-Chính phủ. (2026k). *Nghị định số 254/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và
-biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử,
-chứng từ điện tử* (hiệu lực 1/7/2026).
-
-Chính phủ. (2026l). *Nghị định số 333/2026/NĐ-CP ngày 19/8/2026 quy định chi tiết một số điều và
-biện pháp thi hành Luật An ninh mạng* (hiệu lực 19/8/2026).
-<https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf>
-
-Chính phủ. (2026m). *Nghị định số 363/2026/NĐ-CP ngày 19/9/2026 quy định xử phạt vi phạm hành
-chính trong lĩnh vực dữ liệu* (hiệu lực 11/11/2026).
-<https://vanban.chinhphu.vn/?pageid=27160&docid=219598&classid=1>
-
-Chính phủ. (2026n). *Nghị định số 401/2026/NĐ-CP ngày 4/11/2026 quy định xử phạt vi phạm hành
-chính trong lĩnh vực công nghiệp công nghệ số* (hiệu lực 22/12/2026).
-<https://vanban.chinhphu.vn/?pageid=27160&docid=220209&classid=1>
-
-Chính phủ. (2026o). *Nghị định số 415/2026/NĐ-CP ngày 19/11/2026 quy định xử phạt vi phạm hành
-chính trong lĩnh vực khoa học và công nghệ* (hiệu lực 5/1/2027).
-<https://vanban.chinhphu.vn/?pageid=27160&docid=220324&classid=1>
-
-Chính phủ. (2026p). *Nghị quyết số 66.18/2026/NQ-CP ngày 18/5/2026 về phân quyền, cắt giảm, đơn
+Chính phủ. (2026c). *Nghị quyết số 66.18/2026/NQ-CP ngày 18/5/2026 về phân quyền, cắt giảm, đơn
 giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của 11 bộ, ngành* (ngưỡng
 thông báo tập trung kinh tế mới áp dụng từ 1/7/2026 đến 28/2/2027) [chưa đọc toàn văn; nội dung
 dẫn qua trang của Bộ Công Thương và bản tin pháp lý của hãng luật Allen & Gledhill].
 <https://moit.gov.vn/bo-cong-thuong-ho-tro-chinh-quyen-hai-cap/tin-tuc-chinh-sach/thay-doi-nguong-thong-bao-tap-trung-kinh-te.html>
 
-Chính phủ. (2026q). *Nghị định số 328/2026/NĐ-CP ngày 19/8/2026 quy định phòng, chống tin giả, tin sai sự thật* (hiệu lực 5/10/2026). <https://static3.luatvietnam.vn/uploaded/others/2026/08/22/328_2026_nd_cp_090335_2208091805.pdf>
+Chính phủ. (2026d). *Nghị định số 218/2026/NĐ-CP ngày 19/6/2026 sửa đổi, bổ sung một số điều
+của Nghị định số 158/2024/NĐ-CP* (hiệu lực 10/8/2026).
 
-Chính phủ. (2026r). *Nghị định số 298/2026/NĐ-CP ngày 27/7/2026 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hóa, Thể thao và Du lịch* (hiệu lực 28/7/2026; thay thế Nghị định số 43/2025/NĐ-CP). <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/298_2026_nd-cp_27072026_1-signed.signed.pdf>
+Chính phủ. (2026e). *Nghị định số 225/2026/NĐ-CP ngày 24/6/2026 quy định chức năng, nhiệm vụ,
+quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ* (hiệu lực 1/7/2026; thay thế Nghị định
+số 55/2025/NĐ-CP).
 
-Chính phủ. (2026s). *Nghị quyết số 22/2026/NQ-CP về cắt giảm, phân cấp, đơn giản hóa thủ tục hành
-chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công an* (hiệu lực 29/4/2026 đến hết
-1/3/2027). <https://luatvietnam.vn/an-ninh-trat-tu/nghi-quyet-22-2026-nq-cp-cat-giam-don-gian-hoa-thu-tuc-hanh-chinh-bo-cong-an-433579-d1.html>
+Chính phủ. (2026f). *Nghị định số 252/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và
+biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế* (hiệu lực 1/7/2026).
+
+Chính phủ. (2026g). *Nghị định số 254/2026/NĐ-CP ngày 30/6/2026 quy định chi tiết một số điều và
+biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử,
+chứng từ điện tử* (hiệu lực 1/7/2026).
+
+Chính phủ. (2026h). *Nghị định số 284/2026/NĐ-CP ngày 16/7/2026 quy định xử phạt vi phạm hành
+chính về tài sản mã hóa và thị trường tài sản mã hóa* (hiệu lực 1/9/2026).
+
+Chính phủ. (2026i). *Nghị định số 298/2026/NĐ-CP ngày 27/7/2026 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hóa, Thể thao và Du lịch* (hiệu lực 28/7/2026; thay thế Nghị định số 43/2025/NĐ-CP). <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/298_2026_nd-cp_27072026_1-signed.signed.pdf>
+
+Chính phủ. (2026j). *Nghị định số 314/2026/NĐ-CP ngày 8/8/2026 quy định hoạt động của sàn dữ
+liệu* (hiệu lực 25/9/2026).
+
+Chính phủ. (2026k). *Nghị định số 320/2026/NĐ-CP ngày 13/8/2026 sửa đổi, bổ sung một số điều
+của Nghị định số 69/2024/NĐ-CP quy định về định danh và xác thực điện tử* (hiệu lực 28/9/2026).
+
+Chính phủ. (2026l). *Nghị định số 330/2026/NĐ-CP ngày 19/8/2026 quy định xử phạt vi phạm hành
+chính trong lĩnh vực an ninh mạng và bảo vệ dữ liệu cá nhân* (hiệu lực 19/8/2026).
+
+Chính phủ. (2026m). *Nghị định số 333/2026/NĐ-CP ngày 19/8/2026 quy định chi tiết một số điều và
+biện pháp thi hành Luật An ninh mạng* (hiệu lực 19/8/2026).
+<https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf>
+
+Chính phủ. (2026n). *Nghị định số 328/2026/NĐ-CP ngày 19/8/2026 quy định phòng, chống tin giả, tin sai sự thật* (hiệu lực 5/10/2026). <https://static3.luatvietnam.vn/uploaded/others/2026/08/22/328_2026_nd_cp_090335_2208091805.pdf>
+
+Chính phủ. (2026o). *Nghị định số 347/2026/NĐ-CP ngày 8/9/2026 sửa đổi, bổ sung một số điều của
+Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học,
+công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP; Nghị
+định số 106/2025/NĐ-CP; Nghị định số 282/2025/NĐ-CP* (hiệu lực 15/9/2026).
+
+Chính phủ. (2026p). *Nghị định số 363/2026/NĐ-CP ngày 19/9/2026 quy định xử phạt vi phạm hành
+chính trong lĩnh vực dữ liệu* (hiệu lực 11/11/2026).
+<https://vanban.chinhphu.vn/?pageid=27160&docid=219598&classid=1>
+
+Chính phủ. (2026q). *Nghị định số 382/2026/NĐ-CP ngày 6/10/2026 sửa đổi, bổ sung một số điều của
+Nghị định số 94/2025/NĐ-CP ngày 29/4/2025 quy định về cơ chế thử nghiệm có kiểm soát trong lĩnh
+vực ngân hàng* (hiệu lực 6/10/2026).
+
+Chính phủ. (2026r). *Nghị định số 401/2026/NĐ-CP ngày 4/11/2026 quy định xử phạt vi phạm hành
+chính trong lĩnh vực công nghiệp công nghệ số* (hiệu lực 22/12/2026).
+<https://vanban.chinhphu.vn/?pageid=27160&docid=220209&classid=1>
+
+Chính phủ. (2026s). *Nghị định số 415/2026/NĐ-CP ngày 19/11/2026 quy định xử phạt vi phạm hành
+chính trong lĩnh vực khoa học và công nghệ* (hiệu lực 5/1/2027).
+<https://vanban.chinhphu.vn/?pageid=27160&docid=220324&classid=1>
 
 Hội đồng Cạnh tranh. (2019). *Quyết định số 26/QĐ-HĐXL ngày 17/6/2019 của Hội đồng xử lý vụ việc
 cạnh tranh trong vụ việc Grab nhận chuyển nhượng hoạt động của Uber tại Việt Nam* [chưa tìm được
@@ -1473,25 +1473,29 @@ Hội đồng Thẩm phán Tòa án nhân dân tối cao. (2022). *Nghị quyế
 hướng dẫn áp dụng một số quy định của Bộ luật Dân sự về trách nhiệm bồi thường thiệt hại ngoài hợp
 đồng* (hiệu lực 1/1/2023).
 
-Ngân hàng Nhà nước Việt Nam. (2023a). *Quyết định số 2345/QĐ-NHNN ngày 18/12/2023 về triển khai
-các giải pháp an toàn, bảo mật trong thanh toán trực tuyến và thanh toán thẻ ngân hàng* (hiệu lực
-1/7/2024; bị bãi bỏ toàn bộ bởi Quyết định số 2872/QĐ-NHNN ngày 30/12/2024, hiệu lực 1/1/2025).
+Ngân hàng Nhà nước Việt Nam. (không ghi năm). *Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân
+hàng* [trang công khai theo Nghị định số 94/2025/NĐ-CP, Điều 24; truy cập 17/11/2026].
+<https://sbv.gov.vn/vi/cơ-chế-thử-nghiệm-có-kiểm-soát-trong-lĩnh-vực-ngân-hàng>
 
-Ngân hàng Nhà nước Việt Nam. (2023b). *Thông tư số 15/2023/TT-NHNN ngày 5/12/2023 quy định về hoạt
+Ngân hàng Nhà nước Việt Nam. (2023a). *Thông tư số 15/2023/TT-NHNN ngày 5/12/2023 quy định về hoạt
 động thông tin tín dụng của Ngân hàng Nhà nước Việt Nam* (hiệu lực 1/1/2025; sửa đổi, bổ sung bởi
 Thông tư số 46/2026/TT-NHNN ngày 9/9/2026, hiệu lực 1/11/2026).
 
-Ngân hàng Nhà nước Việt Nam. (2024a). *Thông tư số 50/2024/TT-NHNN ngày 31/10/2024 quy định về an
+Ngân hàng Nhà nước Việt Nam. (2023b). *Quyết định số 2345/QĐ-NHNN ngày 18/12/2023 về triển khai
+các giải pháp an toàn, bảo mật trong thanh toán trực tuyến và thanh toán thẻ ngân hàng* (hiệu lực
+1/7/2024; bị bãi bỏ toàn bộ bởi Quyết định số 2872/QĐ-NHNN ngày 30/12/2024, hiệu lực 1/1/2025).
+
+Ngân hàng Nhà nước Việt Nam. (2024b). *Thông tư số 50/2024/TT-NHNN ngày 31/10/2024 quy định về an
 toàn, bảo mật cho việc cung cấp dịch vụ trực tuyến trong ngành Ngân hàng* (hiệu lực 1/1/2025; sửa
 đổi, bổ sung bởi Thông tư số 77/2025/TT-NHNN, hiệu lực 1/3/2026).
 
 Ngân hàng Nhà nước Việt Nam. (2024c). *Thông tư số 64/2024/TT-NHNN ngày 31/12/2024 quy định về
 triển khai giao diện lập trình ứng dụng mở trong ngành Ngân hàng* (hiệu lực 1/3/2025).
 
-Ngân hàng Nhà nước Việt Nam. (2025a). *Thông tư số 77/2025/TT-NHNN ngày 31/12/2025 sửa đổi, bổ
+Ngân hàng Nhà nước Việt Nam. (2025b). *Thông tư số 77/2025/TT-NHNN ngày 31/12/2025 sửa đổi, bổ
 sung một số điều của Thông tư số 50/2024/TT-NHNN* (hiệu lực 1/3/2026).
 
-Ngân hàng Nhà nước Việt Nam. (2025c). *Thông tư số 83/2025/TT-NHNN ngày 31/12/2025 quy định về hệ
+Ngân hàng Nhà nước Việt Nam. (2025d). *Thông tư số 83/2025/TT-NHNN ngày 31/12/2025 quy định về hệ
 thống kiểm soát nội bộ của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài* (hiệu lực
 1/7/2026; Công báo số 114 ngày 19/2/2026).
 
@@ -1511,10 +1515,6 @@ ngành Ngân hàng* (hiệu lực 15/11/2026, trừ một số quy định áp d
 thống đã vận hành trước đó phải tuân thủ từ 1/3/2027).
 
 Ngân hàng Nhà nước Việt Nam. (2026d). *Văn bản hợp nhất số 119/2026/VBHN-NĐ-NHNN ngày 12/11/2026 Nghị định quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng* [hợp nhất Nghị định số 94/2025/NĐ-CP và Nghị định số 382/2026/NĐ-CP]. <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/119-vbhn-nhnn.signed.pdf>
-
-Ngân hàng Nhà nước Việt Nam. (không ghi năm). *Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân
-hàng* [trang công khai theo Nghị định số 94/2025/NĐ-CP, Điều 24; truy cập 17/11/2026].
-<https://sbv.gov.vn/vi/cơ-chế-thử-nghiệm-có-kiểm-soát-trong-lĩnh-vực-ngân-hàng>
 
 Quốc hội. (2013). *Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013* (sửa đổi, bổ sung
 theo Nghị quyết số 203/2025/QH15 ngày 16/6/2025).
@@ -1562,53 +1562,53 @@ Quốc hội. (2024b). *Luật Dữ liệu (Luật số 60/2024/QH15)*, thông q
 Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 25, 33, 39, 43 từ 1/7/2026; Luật An
 ninh dữ liệu thông qua ngày 20/11/2026 sửa một số điều từ 1/7/2027).
 
-Quốc hội. (2025a). *Luật Công nghiệp công nghệ số (Luật số 71/2025/QH15)*, thông qua 14/6/2025
-(hiệu lực 1/1/2026; Chương IV về trí tuệ nhân tạo đã được Luật số 134/2025/QH15 bãi bỏ và thay
-thế; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 10, 25 từ 1/7/2026).
-
-Quốc hội. (2025b). *Luật Bảo vệ dữ liệu cá nhân (Luật số 91/2025/QH15)*, thông qua 26/6/2025 (hiệu
-lực 1/1/2026).
-
-Quốc hội. (2025c). *Luật Khoa học, công nghệ và đổi mới sáng tạo (Luật số 93/2025/QH15)*, thông
-qua 27/6/2025 (hiệu lực 1/10/2025).
-
-Quốc hội. (2025d). *Nghị quyết số 222/2025/QH15 ngày 27/6/2025 về Trung tâm tài chính quốc tế
-tại Việt Nam* (hiệu lực 1/9/2025).
-
-Quốc hội. (2025e). *Luật An ninh mạng (Luật số 116/2025/QH15)*, thông qua 10/12/2025 (8 chương,
-45 điều; hiệu lực 1/7/2026; thay thế Luật An toàn thông tin mạng 2015 và Luật An ninh mạng
-2018).
-
-Quốc hội. (2025f). *Luật sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh,
-trật tự (Luật số 118/2025/QH15)*, thông qua 10/12/2025.
-
-Quốc hội. (2025g). *Luật Thương mại điện tử (Luật số 122/2025/QH15)*, thông qua 10/12/2025
-(hiệu lực 1/7/2026).
-
-Quốc hội. (2025h). *Luật Trí tuệ nhân tạo (Luật số 134/2025/QH15)*, thông qua 10/12/2025 (8
-chương, 35 điều; hiệu lực 1/3/2026; thời gian chuyển tiếp tới 1/3/2027, riêng y tế, giáo dục và
-tài chính tới 1/9/2027).
-
-Quốc hội. (2025i). *Luật Đầu tư (Luật số 143/2025/QH15)*, thông qua 11/12/2025 (hiệu lực 1/3/2026;
-Điều 7 và Phụ lục IV từ 1/7/2026; thay thế Luật Đầu tư số 61/2020/QH14; được sửa đổi, bổ sung bởi
-Luật số 24/2026/QH16 ngày 24/8/2026, hiệu lực 1/3/2027, rồi bởi một luật thông qua ngày
-20/11/2026).
-
-Quốc hội. (2025j). *Luật Ban hành văn bản quy phạm pháp luật (Luật số 64/2025/QH15)*, thông qua
+Quốc hội. (2025a). *Luật Ban hành văn bản quy phạm pháp luật (Luật số 64/2025/QH15)*, thông qua
 19/2/2025 (hiệu lực 1/4/2025; được sửa đổi, bổ sung bởi Luật số 87/2025/QH15; Quốc hội thông qua
 Luật Văn bản quy phạm pháp luật ngày 20/11/2026, hiệu lực 1/3/2027, văn bản được giới thiệu là sẽ
 thay luật này).
 
+Quốc hội. (2025b). *Luật Công nghiệp công nghệ số (Luật số 71/2025/QH15)*, thông qua 14/6/2025
+(hiệu lực 1/1/2026; Chương IV về trí tuệ nhân tạo đã được Luật số 134/2025/QH15 bãi bỏ và thay
+thế; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 10, 25 từ 1/7/2026).
+
+Quốc hội. (2025c). *Luật Bảo vệ dữ liệu cá nhân (Luật số 91/2025/QH15)*, thông qua 26/6/2025 (hiệu
+lực 1/1/2026).
+
+Quốc hội. (2025d). *Luật Khoa học, công nghệ và đổi mới sáng tạo (Luật số 93/2025/QH15)*, thông
+qua 27/6/2025 (hiệu lực 1/10/2025).
+
+Quốc hội. (2025e). *Nghị quyết số 222/2025/QH15 ngày 27/6/2025 về Trung tâm tài chính quốc tế
+tại Việt Nam* (hiệu lực 1/9/2025).
+
+Quốc hội. (2025f). *Luật An ninh mạng (Luật số 116/2025/QH15)*, thông qua 10/12/2025 (8 chương,
+45 điều; hiệu lực 1/7/2026; thay thế Luật An toàn thông tin mạng 2015 và Luật An ninh mạng
+2018).
+
+Quốc hội. (2025g). *Luật sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh,
+trật tự (Luật số 118/2025/QH15)*, thông qua 10/12/2025.
+
+Quốc hội. (2025h). *Luật Thương mại điện tử (Luật số 122/2025/QH15)*, thông qua 10/12/2025
+(hiệu lực 1/7/2026).
+
+Quốc hội. (2025i). *Luật Trí tuệ nhân tạo (Luật số 134/2025/QH15)*, thông qua 10/12/2025 (8
+chương, 35 điều; hiệu lực 1/3/2026; thời gian chuyển tiếp tới 1/3/2027, riêng y tế, giáo dục và
+tài chính tới 1/9/2027).
+
+Quốc hội. (2025j). *Luật Đầu tư (Luật số 143/2025/QH15)*, thông qua 11/12/2025 (hiệu lực 1/3/2026;
+Điều 7 và Phụ lục IV từ 1/7/2026; thay thế Luật Đầu tư số 61/2020/QH14; được sửa đổi, bổ sung bởi
+Luật số 24/2026/QH16 ngày 24/8/2026, hiệu lực 1/3/2027, rồi bởi một luật thông qua ngày
+20/11/2026).
+
 Quốc hội. (2025k). *Luật Chuyển đổi số (Luật số 148/2025/QH15)*, thông qua 11/12/2025.
 
 Quốc hội. (2026a). *Luật An ninh dữ liệu*, thông qua 20/11/2026 (6 chương, 28 điều; hiệu lực
-1/7/2027; số hiệu chưa công bố tới 21/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông
+1/7/2027; số hiệu chưa công bố tới 30/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông
 qua, lần dự thảo 4).
 <https://duthaoonline.quochoi.vn/dt/luat-an-ninh-du-lieu/260720143159628016/nav-home>
 
 Quốc hội. (2026b). *Luật Định danh và xác thực điện tử*, thông qua 20/11/2026 (7 chương, 45 điều;
 hiệu lực 1/7/2027, riêng việc cấp chứng thư chữ ký số công cộng qua cơ quan quản lý định danh quốc
-gia từ 1/3/2027; số hiệu chưa công bố tới 21/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc
+gia từ 1/3/2027; số hiệu chưa công bố tới 30/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc
 hội thông qua, lần dự thảo 4).
 <https://duthaoonline.quochoi.vn/dt/luat-dinh-danh-va-xac-thuc-dien-tu-/260713150509319292/nav-home>
 
@@ -1632,10 +1632,10 @@ Thủ tướng Chính phủ. (2026c). *Quyết định số 1205/QĐ-TTg ngày 6
 đánh giá, chấm điểm về công tác xây dựng pháp luật* (thí điểm từ kỳ đánh giá quý III năm 2026 đến hết kỳ đánh giá
 quý III năm 2027). <https://vanban.chinhphu.vn/?docid=218785&pageid=27160>
 
-Thủ tướng Chính phủ. (2026d). *Quyết định số 1528/QĐ-TTg ngày 11/8/2026 phê duyệt Chương trình
-quốc gia phát triển nhân lực trí tuệ nhân tạo*.
+Thủ tướng Chính phủ. (2026d). *Quyết định số 1308/QĐ-TTg ngày 18/7/2026 phê duyệt Chiến lược dữ liệu quốc gia giai đoạn 2026-2030, tầm nhìn đến năm 2045*. <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/1308_qd-ttg_18072026_3-signed.signed.pdf>
 
-Thủ tướng Chính phủ. (2026e). *Quyết định số 1308/QĐ-TTg ngày 18/7/2026 phê duyệt Chiến lược dữ liệu quốc gia giai đoạn 2026-2030, tầm nhìn đến năm 2045*. <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/1308_qd-ttg_18072026_3-signed.signed.pdf>
+Thủ tướng Chính phủ. (2026e). *Quyết định số 1528/QĐ-TTg ngày 11/8/2026 phê duyệt Chương trình
+quốc gia phát triển nhân lực trí tuệ nhân tạo*.
 
 Văn phòng Quốc hội. (2026). *Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu
 trí tuệ* (Quốc hội thông qua luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ ngày
@@ -1645,7 +1645,7 @@ trí tuệ* (Quốc hội thông qua luật sửa đổi, bổ sung một số �
 ## E. Báo chí
 
 *Bài báo không ghi tên tác giả được xếp theo tên tờ báo hoặc trang tin, đặt ở vị trí tác giả;
-thân bài dẫn theo đúng lối ấy, ví dụ (Tuổi Trẻ, 2023b). APA 7 đưa tựa bài lên vị trí tác giả khi
+thân bài dẫn theo đúng lối ấy, ví dụ (Tuổi Trẻ, 2023c). APA 7 đưa tựa bài lên vị trí tác giả khi
 bài không ký tên; sách chọn tên tờ báo để người đọc nhận ra nguồn ngay trong lời dẫn. Bài có ký
 tên được xếp theo tác giả như ở nhóm A.*
 
@@ -1809,16 +1809,16 @@ Thu Giang. (2025, 22 tháng 12). Hoàn thiện hệ thống tiêu chuẩn, dẫn
 an ninh mạng. *Báo Điện tử Chính phủ*.
 <https://baochinhphu.vn/hoan-thien-he-thong-tieu-chuan-dan-dat-phat-trien-ai-va-bao-dam-an-ninh-mang-102251220184226554.htm>
 
-Tuổi Trẻ. (2023a, 11 tháng 8). Cục trưởng C06 Bộ Công an: Người dân hãy cung cấp khó khăn, vướng
+Tuổi Trẻ. (2023a, 16 tháng 3). Phạt tù 8 bị cáo trong vụ bán dữ liệu thông tin cá nhân. *Tuổi Trẻ
+Online*.
+<https://tuoitre.vn/plo/phat-tu-8-bi-cao-trong-vu-ban-du-lieu-thong-tin-ca-nhan-109724088.htm>
+
+Tuổi Trẻ. (2023b, 11 tháng 8). Cục trưởng C06 Bộ Công an: Người dân hãy cung cấp khó khăn, vướng
 mắc về VNeID cho chúng tôi. *Tuổi Trẻ Online*.
 <https://tuoitre.vn/cuc-truong-c06-bo-cong-an-nguoi-dan-hay-cung-cap-kho-khan-vuong-mac-ve-vneid-cho-chung-toi-20230811100445121.htm>
 
-Tuổi Trẻ. (2023b, 5 tháng 10). Công bố hàng loạt vi phạm của TikTok tại Việt Nam. *Tuổi Trẻ Online*.
+Tuổi Trẻ. (2023c, 5 tháng 10). Công bố hàng loạt vi phạm của TikTok tại Việt Nam. *Tuổi Trẻ Online*.
 <https://tuoitre.vn/cong-bo-hang-loat-vi-pham-cua-tiktok-tai-viet-nam-20231005165326883.htm>
-
-Tuổi Trẻ. (2023c, 16 tháng 3). Phạt tù 8 bị cáo trong vụ bán dữ liệu thông tin cá nhân. *Tuổi Trẻ
-Online*.
-<https://tuoitre.vn/plo/phat-tu-8-bi-cao-trong-vu-ban-du-lieu-thong-tin-ca-nhan-109724088.htm>
 
 Tuổi Trẻ. (2026a, 23 tháng 6). Tài xế công nghệ, shipper, bán hàng online chưa được bổ sung vào
 diện đóng bảo hiểm bắt buộc: Bộ Nội vụ nêu lý do. *Tuổi Trẻ Online*.

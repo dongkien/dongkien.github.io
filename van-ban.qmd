@@ -10,12 +10,13 @@ việc cụ thể, người đọc nên tra tình trạng hiện hành ở ngu�
 quốc gia về văn bản pháp luật).
 :::
 
-*Văn bản pháp luật và số liệu trong sách được chốt đến ngày 30 tháng 11 năm 2026; ở những chỗ thân
-bài ghi "tính đến tháng 9 năm 2026" hay "tính đến ngày 31 tháng 10 năm 2026", mốc ấy là thời điểm
+*Văn bản pháp luật và số liệu trong sách được chốt đến ngày 30 tháng 11 năm 2026. Biến động pháp
+lý của tháng 11 được tra tới ngày 21 tháng 11; việc công bố các luật tháng 11 và tình trạng hiệu
+lực của các văn bản được tra lại ngày 2 tháng 12. Ở những chỗ thân bài ghi "tính đến tháng 9 năm 2026" hay "tính đến ngày 31 tháng 10 năm 2026", mốc ấy là thời điểm
 dữ kiện được kiểm tra lần cuối (Cách đọc cuốn sách). Ba luật Quốc hội thông qua trong tháng 11 năm
 2026 mà sách phân tích (luật sửa đổi Luật Cạnh tranh và ba luật khác, Luật An ninh dữ liệu, Luật
 Định danh và xác thực điện tử) chưa có hiệu lực tại mốc chốt, chưa có số hiệu và chưa đăng Công
-báo tới ngày 21/11/2026. Sách ghi chúng theo thông cáo báo chí của Kỳ họp thứ Hai và theo dự thảo:
+báo tới ngày 30/11/2026. Sách ghi chúng theo thông cáo báo chí của Kỳ họp thứ Hai và theo dự thảo:
 hai luật thông qua ngày 20/11 theo toàn văn dự thảo trình Quốc hội thông qua, luật thông qua ngày
 13/11 theo dự thảo lấy ý kiến tháng 6 năm 2026. Những luật khác của Kỳ họp thứ Hai có sửa hay thay
 văn bản sách dẫn không có dòng riêng ở mục A mà chỉ được ghi ở dòng của văn bản bị sửa, theo tin
@@ -53,7 +54,7 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Luật An toàn thông tin mạng 86/2015/QH13 | 19/11/2015; 1/7/2016 | Hết hiệu lực từ 1/7/2026, thay bằng Luật 116/2025/QH15 (Điều 44, theo bản gốc) | 10 |
 | Bộ luật Dân sự 91/2015/QH13 | 24/11/2015; 1/1/2017 | Đang hiệu lực | 2, 4, 5, 11 |
 | Bộ luật Tố tụng dân sự 92/2015/QH13 | 25/11/2015; 1/7/2016 | Đang hiệu lực; sửa theo Luật 85/2025/QH15 từ 1/7/2025 (chưa đối chiếu Điều 106 mà sách dẫn) | 11 |
-| Bộ luật Hình sự 100/2015/QH13 | 27/11/2015; - | Đang hiệu lực; sửa theo Luật 12/2017/QH14, 59/2024/QH15 và 86/2025/QH15 (theo văn bản hợp nhất 137/VBHN-VPQH); Quốc hội đã thông qua Bộ luật Hình sự (sửa đổi) ngày 20/11/2026, hiệu lực từ 1/3/2027 (theo tin Kỳ họp thứ Hai, chưa đọc toàn văn) | 2 |
+| Bộ luật Hình sự 100/2015/QH13 | 27/11/2015; - | Đang hiệu lực; sửa theo Luật 12/2017/QH14, 59/2024/QH15 và 86/2025/QH15 (theo văn bản hợp nhất 137/VBHN-VPQH); Quốc hội đã thông qua Bộ luật Hình sự (sửa đổi; 3 phần, 25 chương, 417 điều) ngày 20/11/2026, hiệu lực từ 1/3/2027 (theo tin Kỳ họp thứ Hai; tới 30/11/2026 chưa có số hiệu, chưa đọc toàn văn) | 2 |
 | Luật Cạnh tranh 23/2018/QH14 | 12/6/2018; 1/7/2019 | Đang hiệu lực; được sửa bởi luật thông qua 13/11/2026 | 6, 10 |
 | Luật An ninh mạng 24/2018/QH14 | 12/6/2018; 1/1/2019 | Hết hiệu lực từ 1/7/2026, thay bằng Luật 116/2025/QH15 (Điều 44, theo bản gốc) | 10 |
 | Luật Tố cáo 25/2018/QH14 | 12/6/2018; 1/1/2019 | Đang hiệu lực; sửa theo Luật 136/2025/QH15 từ 1/7/2026 (Điều 9 sách dẫn không bị sửa) | 9 |
@@ -63,7 +64,7 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Luật Đầu tư 143/2025/QH15 | 11/12/2025; 1/3/2026 (khoản 3 Điều 50 từ 1/1/2026; Điều 7, Phụ lục IV từ 1/7/2026) | Đang hiệu lực; vẫn cấm kinh doanh dịch vụ đòi nợ (điểm h khoản 1 Điều 6); được sửa bởi Luật 24/2026/QH16 (thông qua 24/8/2026, hiệu lực 1/3/2027; điểm m mới về khí N2O từ 1/1/2027, không đụng điểm h) rồi bởi một luật thông qua 20/11/2026, cả hai chưa có hiệu lực | 2 |
 | Luật Giao dịch điện tử 20/2023/QH15 | 22/6/2023; 1/7/2024 | Đang hiệu lực; sửa theo Luật 60/2024/QH15, 116/2025/QH15 (khoản 8 Điều 43, từ 1/7/2026), 148/2025/QH15 và Luật 20/2026/QH16 (thông qua 24/8/2026; Điều 3 sửa khoản 4 Điều 28 và đổi tên bộ quản lý ở một số điều, hiệu lực 1/3/2027); danh sách theo phần căn cứ của Luật 20/2026/QH16 (theo bản gốc); Luật Định danh và xác thực điện tử sửa khoản 2 Điều 33 từ 1/7/2027 (khoản 1 Điều 43 dự thảo trình thông qua) | 10 |
 | Luật Đấu thầu 22/2023/QH15 | 23/6/2023; 1/1/2024 | Đang hiệu lực; sửa theo Luật 57/2024/QH15, 90/2025/QH15 và một số luật tháng 12/2025, trong đó có Luật 116/2025/QH15 (khoản 15 Điều 43, theo bản gốc); Luật Đấu thầu (sửa đổi), 8 chương, 59 điều, thông qua 21/11/2026, hiệu lực 1/3/2027 (theo báo chí; sách chưa đọc điều khoản thay thế) | PL3 |
-| Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15 | 20/6/2023; 1/7/2024 | Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16, 19 từ 1/7/2026 (khoản 2 Điều 43, theo bản gốc), không đụng Điều 3, 34, 35 sách dẫn; được sửa bởi luật thông qua 13/11/2026 | 2 |
+| Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15 | 20/6/2023; 1/7/2024 | Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16, 19 từ 1/7/2026 (khoản 2 Điều 43, theo bản gốc), không đụng Điều 3, 34, 35 sách dẫn; được sửa bởi luật thông qua 13/11/2026, theo báo Đại biểu Nhân dân có chỉnh lý khoản 2 Điều 17 (lựa chọn theo từng mục đích thu thập, sử dụng dữ liệu; tra 2/12/2026) | 2 |
 | Nghị quyết 107/2023/QH15 về thuế thu nhập doanh nghiệp bổ sung | 29/11/2023; 1/1/2024, áp dụng từ năm tài chính 2024 | Đang hiệu lực; hướng dẫn bằng Nghị định 236/2025/NĐ-CP | 9 |
 | Luật Căn cước 26/2023/QH15 | 27/11/2023; 1/7/2024 | Đang hiệu lực; sửa theo Luật 118/2025/QH15 từ 1/7/2026; Luật Định danh và xác thực điện tử bổ sung Điều 31, 34, bãi bỏ khoản 14, 15, 16 Điều 3 | 7, 10 |
 | Luật Dữ liệu 60/2024/QH15 | 30/11/2024; 1/7/2025 | Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 25, 33, 39, 43 từ 1/7/2026 (khoản 5 Điều 43, theo bản gốc); Luật An ninh dữ liệu sửa Điều 8, 22, 25, 27, bãi bỏ Điều 23 từ 1/7/2027 | DN, 3, 4, 9, 10, 12, KL |
@@ -100,11 +101,11 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Nghị định 236/2025/NĐ-CP hướng dẫn Nghị quyết 107/2023/QH15 | 29/8/2025; - | Đang hiệu lực | 9 |
 | Nghị quyết 05/2025/NQ-CP thí điểm thị trường tài sản mã hóa | 9/9/2025; 9/9/2025 (theo bản gốc) | Đang hiệu lực; thí điểm 5 năm | 2 |
 | Nghị định 273/2025/NĐ-CP về thanh tra Công an nhân dân | 16/10/2025; 20/10/2025 | Đang hiệu lực | 10 |
-| Nghị định 278/2025/NĐ-CP về chia sẻ dữ liệu bắt buộc | 22/10/2025; từ ngày ký (theo bản gốc) | Đang hiệu lực; hạn kết nối ở mục B | 10, KL |
+| Nghị định 278/2025/NĐ-CP về chia sẻ dữ liệu bắt buộc | 22/10/2025; từ ngày ký (theo bản gốc) | Đang hiệu lực; hạn kết nối ở mục B | 10 |
 | Nghị định 356/2025/NĐ-CP hướng dẫn Luật Bảo vệ dữ liệu cá nhân | 31/12/2025; 1/1/2026 | Đang hiệu lực | 10, 11, 12 |
-| Nghị quyết 22/2026/NQ-CP cắt giảm, phân cấp thủ tục hành chính thuộc phạm vi quản lý của Bộ Công an | Sách không ghi ngày ký; áp dụng từ 29/4/2026 đến hết 1/3/2027 | Đang hiệu lực (theo bản tóm tắt văn bản, sách chưa đọc toàn văn) | 12 |
+| Nghị quyết 22/2026/NQ-CP cắt giảm, phân cấp thủ tục hành chính thuộc phạm vi quản lý của Bộ Công an | Sách không ghi ngày ký; áp dụng từ 29/4/2026 đến hết 1/3/2027 | Đang hiệu lực (theo bản tóm tắt văn bản, sách chưa đọc toàn văn); Nghị quyết 64/2026/QH16 cho phép kéo dài một số nghị quyết của Chính phủ tới tối đa 31/12/2027, chưa rõ nghị quyết này có thuộc diện ấy (tra 2/12/2026) | 12 |
 | Nghị định 142/2026/NĐ-CP hướng dẫn Luật Trí tuệ nhân tạo | 30/4/2026; 1/5/2026 | Đang hiệu lực | 5, 8, 10, 11, 12, KL |
-| Nghị quyết 66.18/2026/NQ-CP phân quyền, cắt giảm thủ tục hành chính, điều kiện kinh doanh của 11 bộ, ngành | 18/5/2026; phần ngưỡng thông báo tập trung kinh tế từ 1/7/2026 đến 28/2/2027 | Đang hiệu lực (theo Bộ Công Thương, sách chưa đọc toàn văn) | 6 |
+| Nghị quyết 66.18/2026/NQ-CP phân quyền, cắt giảm thủ tục hành chính, điều kiện kinh doanh của 11 bộ, ngành | 18/5/2026; phần ngưỡng thông báo tập trung kinh tế từ 1/7/2026 đến 28/2/2027 | Đang hiệu lực (theo Bộ Công Thương, sách chưa đọc toàn văn); Nghị quyết 64/2026/QH16 cho phép kéo dài tới tối đa 31/12/2027 nếu nghị quyết này có trong danh mục Chính phủ ban hành trước 1/3/2027 (tra 2/12/2026) | 6 |
 | Nghị định 218/2026/NĐ-CP sửa Nghị định 158/2024/NĐ-CP | 19/6/2026; 10/8/2026 | Đang hiệu lực; nghĩa vụ chia sẻ dữ liệu từ 1/1/2028 | 1, 8 |
 | Nghị định 225/2026/NĐ-CP về chức năng Bộ Khoa học và Công nghệ | 24/6/2026; 1/7/2026 | Đang hiệu lực | 10, 11 |
 | Nghị định 252/2026/NĐ-CP hướng dẫn Luật Quản lý thuế | 30/6/2026; 1/7/2026 | Đang hiệu lực | 9 |
@@ -164,17 +165,17 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 |:-------------------|:--------------------------|:----------------------------------------|:---------------|
 | 2/12/2026 | Chỉ thị (EU) 2024/2831 về lao động nền tảng | Hạn chuyển hóa vào nội luật | 1 |
 | 2/12/2026 | Đạo luật AI của EU, sửa theo Quy định (EU) 2026/1744 (khoản 4 Điều 111) | Hệ thống AI tạo nội dung tổng hợp, kể cả AI đa dụng, đã ra thị trường trước 2/8/2026 phải đánh dấu nội dung (khoản 2 Điều 50) | 11 |
-| 9/12/2026 | Chỉ thị (EU) 2024/2853 về sản phẩm có khuyết tật | Áp dụng với sản phẩm đưa ra thị trường sau ngày này (mốc ghi ở danh mục tài liệu) | 2, 11 |
+| 9/12/2026 | Chỉ thị (EU) 2024/2853 về sản phẩm có khuyết tật | Áp dụng với sản phẩm đưa ra thị trường hay đưa vào sử dụng từ ngày này (khoản 1 Điều 2 theo đính chính ngày 7/5/2026) | 2, 11 |
 | 22/12/2026 | Nghị định 401/2026/NĐ-CP | Có hiệu lực; không lấy Luật Trí tuệ nhân tạo làm căn cứ | 11 |
 | Cuối năm 2026 (24/12/2026) | Quy định (EU) 2024/1183 (eIDAS 2) | Mỗi nước thành viên cung cấp Ví danh tính số châu Âu cho mọi cá nhân, pháp nhân | 7 (NCTH 7.5.2) |
 | 31/12/2026 | Nghị định 320/2026/NĐ-CP | Tài khoản giao dịch điện tử tạo lập trước 28/9/2026 thuộc 11 lĩnh vực ngoài ngân hàng (trong 12 lĩnh vực ở khoản 9 Điều 40 Nghị định 69/2024/NĐ-CP, do Nghị định 320 bổ sung) phải liên kết, xác thực với tài khoản định danh điện tử | 7 (NCTH 7.5.2) |
-| 31/12/2026 | Nghị định 278/2025/NĐ-CP | Chia sẻ dữ liệu bắt buộc phải qua Nền tảng chia sẻ, điều phối dữ liệu quốc gia, trừ kết nối trực tiếp hai cơ quan đã thống nhất với Bộ Công an | 10, KL |
+| 31/12/2026 | Nghị định 278/2025/NĐ-CP | Chia sẻ dữ liệu bắt buộc phải qua Nền tảng chia sẻ, điều phối dữ liệu quốc gia, trừ kết nối trực tiếp hai cơ quan đã thống nhất với Bộ Công an | 10 |
 | 1/1/2027 | Thông tư 53/2026/TT-NHNN (khoản 2 Điều 23) | Điều 14 có hiệu lực: khung quản lý rủi ro cho ứng dụng AI | 5 |
 | 1/1/2027 | Bang Colorado, Senate Bill 26-189 (ký và có hiệu lực 14/5/2026) | Bên phát triển cung cấp thông tin cho bên triển khai công nghệ ra quyết định tự động | 5 |
 | 5/1/2027 | Nghị định 415/2026/NĐ-CP | Có hiệu lực; không lấy Luật Trí tuệ nhân tạo làm căn cứ | 11 |
 | Một năm sau 22/1/2026 (sách không nêu ngày cụ thể) | Luật khung về phát triển AI của Hàn Quốc | Hết thời gian hoãn xử phạt (ít nhất một năm) do Bộ Khoa học và Công nghệ thông tin - truyền thông (MSIT) công bố; luật không quy định việc hoãn | 5 |
 | 28/2/2027 | Nghị quyết 66.18/2026/NQ-CP | Hết thời hạn áp dụng các ngưỡng tổng tài sản, doanh thu hoặc doanh số mua vào, giá trị giao dịch để thông báo tập trung kinh tế, được nâng gấp đôi so với Điều 13 Nghị định 35/2020/NĐ-CP (ngưỡng thị phần kết hợp giữ nguyên; mức nâng không áp dụng cho tổ chức tín dụng, doanh nghiệp bảo hiểm, công ty chứng khoán; theo Bộ Công Thương) | 6 |
-| 1/3/2027 | Luật 134/2025/QH15 (Điều 35); Quyết định 33/2026/QĐ-TTg (Điều 4) | Hạn tuân thủ, ngoài y tế, giáo dục, tài chính: hệ thống AI hoạt động trước 1/3/2026 (Luật 134) và hệ thống thuộc Danh mục hoạt động trước 15/8/2026 (điểm b khoản 1 Điều 4); mọi lĩnh vực: hệ thống thuộc Danh mục đưa vào hoạt động trong sáu tháng sau 15/8/2026 (khoản 3) | 5, 11, 12, KL |
+| 1/3/2027 | Luật 134/2025/QH15 (Điều 35); Quyết định 33/2026/QĐ-TTg (Điều 4) | Hạn tuân thủ, ngoài y tế, giáo dục, tài chính: hệ thống AI hoạt động trước 1/3/2026 (Luật 134) và hệ thống thuộc Danh mục hoạt động trước 15/8/2026 (điểm b khoản 1 Điều 4); mọi lĩnh vực: hệ thống thuộc Danh mục đưa vào hoạt động trong 6 tháng sau 15/8/2026 (khoản 3) | 5, 11, 12, KL |
 | 1/3/2027 | Thông tư 64/2024/TT-NHNN | Hạn tuân thủ của kết nối có từ trước | 4 |
 | 1/3/2027 | Thông tư 53/2026/TT-NHNN (Điều 24) | Hệ thống AI vận hành trước 15/11/2026 phải tuân thủ Chương II, III, IV | 5 |
 | 1/3/2027 | Bộ luật Hình sự (sửa đổi), thông qua 20/11/2026 | Có hiệu lực | 2 |
@@ -197,8 +198,8 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 | 1/7/2030 | Luật An ninh dữ liệu (điểm a khoản 2 Điều 27) | Hạn của doanh nghiệp nhỏ và vừa cho việc xác định cấp độ rủi ro, đánh giá tác động và tự khắc phục đối với hệ thống từ cấp 3 trở lên đã vận hành trước 1/7/2027 | 10 |
 | Năm 2030 | Đạo luật AI của EU | Hệ thống rủi ro cao cơ quan công quyền đang dùng | 5 |
 | Năm 2030 (5 năm kể từ 9/9/2025) | Nghị quyết 05/2025/NQ-CP; Nghị định 284/2026/NĐ-CP | Hết thí điểm; thị trường vận hành theo Nghị quyết đến khi có quy định sửa đổi, bổ sung hoặc thay thế (khoản 3 Điều 18), nên Nghị định 284 còn hiệu lực (Điều 21) | 2 |
-| Năm 2030 và 2045 | Nghị quyết 57-NQ/TW | Mốc mục tiêu, không phải mốc áp dụng: kinh tế số tối thiểu 30% GDP năm 2030, 50% năm 2045 | 5, 10 |
-| Chưa có mốc cố định | Nghị quyết 05/2025/NQ-CP (khoản 2 Điều 7); Nghị định 284/2026/NĐ-CP (khoản 1 Điều 9) | Chế tài với nhà đầu tư trong nước giao dịch ngoài tổ chức được cấp phép áp dụng sáu tháng sau khi tổ chức đầu tiên được cấp phép; tới giữa tháng 11/2026 chưa tổ chức nào được cấp phép | 2 |
+| Năm 2030 và 2045 | Nghị quyết 57-NQ/TW | Mốc mục tiêu, không phải mốc áp dụng: kinh tế số tối thiểu 30% GDP năm 2030, 50% năm 2045 | 10 |
+| Chưa có mốc cố định | Nghị quyết 05/2025/NQ-CP (khoản 2 Điều 7); Nghị định 284/2026/NĐ-CP (khoản 1 Điều 9) | Chế tài với nhà đầu tư trong nước giao dịch ngoài tổ chức được cấp phép áp dụng 6 tháng sau khi tổ chức đầu tiên được cấp phép; tới giữa tháng 11/2026 chưa tổ chức nào được cấp phép | 2 |
 | Chưa có mốc | Đạo luật Aadhaar sửa đổi 2019 (Ấn Độ) | Tính hợp hiến còn bị thách thức; tra ngày 31/10/2026 chưa thấy phán quyết | 7 (NCTH 7.5.1) |
 
 ## C. Văn bản quốc tế chính
@@ -219,7 +220,7 @@ C của danh mục tài liệu tham khảo.*
 | Đạo luật AI, Quy định (EU) 2024/1689 | 2024; hiệu lực 1/8/2024, lệnh cấm từ 2/2/2025 (hai lệnh cấm do Quy định (EU) 2026/1744 bổ sung áp dụng từ 2/12/2026), AI đa dụng từ 2/8/2025, áp dụng chung từ 2/8/2026 | Áp dụng theo lộ trình; sửa theo Quy định (EU) 2026/1744, nhóm rủi ro cao còn treo (mục B) | DN, 2, 3, 5, 11, PL3 |
 | Quy định (EU) 2026/1744 sửa Đạo luật AI (gói Digital Omnibus) | 8/7/2026; 27/7/2026 | Đang hiệu lực; lùi mốc rủi ro cao (mục B) | 5 |
 | Chỉ thị (EU) 2024/2831 về lao động nền tảng | 23/10/2024; hạn chuyển hóa 2/12/2026 | Chưa ràng buộc trực tiếp | 1, 8 |
-| Chỉ thị (EU) 2024/2853 về trách nhiệm đối với sản phẩm có khuyết tật | 23/10/2024; sản phẩm ra thị trường sau 9/12/2026 | Chưa áp dụng; dự thảo chỉ thị về trách nhiệm AI đã bị rút tháng 10/2025 | 2, 5, 11 |
+| Chỉ thị (EU) 2024/2853 về trách nhiệm đối với sản phẩm có khuyết tật | 23/10/2024; sản phẩm ra thị trường từ 9/12/2026 (đính chính 7/5/2026) | Chưa áp dụng; dự thảo chỉ thị về trách nhiệm AI đã bị rút tháng 10/2025 | 2, 5, 11 |
 | Quy định (EU) 2025/327, Không gian Dữ liệu Y tế châu Âu | 11/2/2025; lộ trình 2027-2031, một phần từ 2035 | Chưa áp dụng | 4 |
 | Công ước khung của Hội đồng châu Âu về AI (CETS No. 225) | Mở ký 5/9/2024; chưa có hiệu lực | Chưa có hiệu lực; Liên minh châu Âu phê chuẩn 15/5/2026, Bosnia và Herzegovina phê chuẩn 28/10/2026 | 5 |
 | CPTPP, Chương 14 Thương mại điện tử | Ký 8/3/2018; ân hạn Điều 14.18 cho Việt Nam hết từ 14/1/2021 | Đang ràng buộc Việt Nam | 10 |

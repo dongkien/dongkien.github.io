@@ -59,7 +59,7 @@ tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017
 **Chuẩn mực xã hội**: *social norms* (một trong bốn phương thức điều tiết của Lessig, phương thức
 duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mục 2.4)
 
-**Có thể tiên liệu**: *predictability*
+**Có thể tiên liệu**: *predictability* (mục 3.2)
 
 **Con người trong vòng lặp**: *human-in-the-loop*
 
@@ -108,7 +108,7 @@ cơ quan theo đuổi nhiều sứ mệnh; Dewatripont và cộng sự, 1999; m�
 
 **Đơn kết nối**: *single-homing*
 
-**Gánh việc khi chưa đủ sức**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt năng lực hiện có của nó; Pritchett và cộng sự, 2013; mục 12.4)
+**Gánh việc khi chưa đủ sức**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt năng lực hiện có; Pritchett và cộng sự, 2013; mục 12.4)
 
 **Hạ tầng số công**: *digital public infrastructure (DPI)*
 
@@ -210,7 +210,7 @@ thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Cal
 
 **Quản trị không cần chính quyền**: *governing without government*
 
-**Quản trị linh hoạt**: *agile governance* (tên gọi trong khung của METI và Diễn đàn Kinh tế Thế giới)
+**Quản trị linh hoạt**: *agile governance* (tên gọi trong các khung của METI, OECD và Diễn đàn Kinh tế Thế giới; mục 8.5)
 
 **Quản trị số**: *digital governance*
 
@@ -305,7 +305,7 @@ tuân thủ; Edelman, 1992, 2016; Dẫn nhập mục 4)
 
 **Tuân thủ trang điểm**: *cosmetic compliance* (bên bị điều tiết dựng cơ cấu tuân thủ nội bộ chủ
 yếu để làm đẹp hồ sơ và giảm trách nhiệm pháp lý, còn cơ quan điều tiết và tòa án chấp nhận cơ cấu
-ấy vì khó phân biệt nó với tuân thủ thực chất; Krawiec, 2003; Dẫn nhập mục 4)
+ấy vì khó phân biệt cơ cấu ấy với tuân thủ thực chất; Krawiec, 2003; Dẫn nhập mục 4)
 
 **Tuân thủ và giải trình**: *comply and explain* (cách gọi của METI 2020, mục 5.2.1 của báo cáo;
 xem mục 9.3; khác với *comply or explain*, tức tuân thủ hoặc giải trình, trong quản trị công ty)
@@ -320,7 +320,7 @@ xem mục 9.3; khác với *comply or explain*, tức tuân thủ hoặc giải 
 
 **Ví danh tính số**: *digital identity wallet*
 
-**Vị trí ở giữa mạng thông tin**: *nodality*
+**Vị trí ở giữa dòng thông tin**: *nodality* (mục 8.7)
 
 **Vùng hấp thụ trách nhiệm**: *moral crumple zone*
 

@@ -34,11 +34,11 @@ số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ s
 thử nghiệm kết thúc, nêu cả những gì không đạt. *Dấu hiệu năm*, có kịch bản thoát và cơ sở pháp lý
 rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi thời hạn hết: chuyển thành khung chính
 thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới
-(NCTH 8.10.2), thiếu lối ra định trước thì sandbox thất bại bất kể kéo dài bao lâu.
+(NCTH 8.10.2), thiếu lối ra định trước thì sandbox khó tạo ra thay đổi nào, dù kéo dài bao lâu.
 
 Chỉ số đặt trước ngăn việc chọn thước đo sau khi đã thấy kết quả, một điều kiện tối thiểu để tin
 vào kết luận đánh giá; tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng và tính hợp pháp
-(Ranchordás, 2021). Với kịch bản thoát, OECD (2025a) khuyến cáo rà soát cơ sở pháp lý ngay ở bước
+(Ranchordás, 2021). Với kịch bản thoát, OECD (2025b) khuyến cáo rà soát cơ sở pháp lý ngay ở bước
 thiết kế.
 
 Bản thân các dấu hiệu này không đo được cơ chế có thực chất hay không: một cơ chế đủ cả năm vẫn có
@@ -49,11 +49,12 @@ bài học của đợt thử có dẫn tới thay đổi quy định và ngư�
 ## Phép tách bốn trạng thái (mục 12.2)
 
 Khi xem xét một cơ chế qua dữ liệu công khai, hai dạng ấy dễ lẫn với hai trạng thái khác. Có bốn
-trạng thái cần phân biệt: *thiết kế thiếu* (văn bản chưa có mắt xích cần thiết); *chưa đủ thông tin*
-(cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá); *thực hiện không đạt*
-(dạng thứ nhất); *thực hiện đủ mà công cụ không hiệu quả* (dạng thứ hai). Phép tách này giúp tránh
-hai kết luận vội: không tìm thấy kết quả công khai mới cho thấy giới hạn về minh bạch, chưa chứng
-minh hành vi không đổi; một chỉ số xấu đi chưa chứng minh thực thi kém nếu rủi ro nền đang tăng.
+trạng thái cần phân biệt: *thiết kế thiếu* (văn bản chưa có mắt xích cần thiết); *chưa đủ thông
+tin* (cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá); *thực hiện không
+đạt* (dạng thứ nhất); *thực hiện đủ mà công cụ không hiệu quả* (dạng thứ hai). Phép tách này giúp
+tránh hai kết luận vội: không tìm thấy kết quả công khai chỉ cho thấy giới hạn về minh bạch, chưa
+chứng minh hành vi không đổi; một chỉ số xấu đi chưa chứng minh thực thi kém nếu rủi ro nền đang
+tăng.
 
 
 ## Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)
@@ -127,7 +128,7 @@ biết văn bản sai. Những câu rút từ Bảng 12.2 dựa trên giả thuy
 ### B. Soạn thảo điều khoản
 
 1. Điều khoản đang viết đã định sẵn mức phải đạt, hay để cơ quan áp dụng định dần? Nếu là vế sau,
-   văn bản có tính tới việc công bố các lần áp dụng không? (mục 8.2)
+   văn bản có tính tới việc công bố các lần áp dụng không? (mục 8.2; mục 8.4)
 2. Với mỗi điều khoản về hệ thống, điều khoản ấy phục vụ nguyên tắc thiết kế nào và trả giá ở
    nguyên tắc nào; đánh đổi ấy có được nêu công khai không? (mục 7.4)
 3. Một lệnh cấm có thật sự là quy tắc không chuyển nhượng không, tức các ngoại lệ của lệnh ấy có trả

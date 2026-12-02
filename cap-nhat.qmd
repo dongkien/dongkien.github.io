@@ -14,17 +14,56 @@ tra cuối chưa có số hiệu và chưa đăng Công báo:
 
 | Luật | Ngày thông qua | Sách phân tích theo | Các mục của sách cần đối chiếu | Tình trạng |
 |---|---|---|---|---|
-| Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng | 13/11/2026 | Dự thảo lấy ý kiến tháng 6/2026 | Chương 2; Chương 6 (NCTH 6.5.4, mục 6.6); Chương 10 | Chờ Công báo |
-| Luật An ninh dữ liệu | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 10, 11; Kết luận | Chờ Công báo |
-| Luật Định danh và xác thực điện tử | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 7, 10, 11 | Chờ Công báo |
+| Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng | 13/11/2026 | Dự thảo lấy ý kiến tháng 6/2026 | Chương 2; Chương 6 (NCTH 6.5.4, mục 6.6); Chương 10 | Chờ Công báo (tra 2/12/2026); theo báo Đại biểu Nhân dân, bản thông qua chỉnh lý khoản 2 Điều 17 Luật Bảo vệ quyền lợi người tiêu dùng |
+| Luật An ninh dữ liệu | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 10, 11; Kết luận | Chờ Công báo (tra 2/12/2026); kiểm lại dẫn chiếu khoản 8, khoản 9 Điều 22 tại điểm b khoản 2 Điều 27 |
+| Luật Định danh và xác thực điện tử | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 7, 10, 11 | Chờ Công báo (tra 2/12/2026) |
 
 Các luật khác của kỳ họp có sửa hay thay văn bản sách dẫn (Bộ luật Hình sự sửa đổi, Luật Văn bản
 quy phạm pháp luật, Luật Đấu thầu sửa đổi, luật sửa Luật Đầu tư, luật sửa Luật Sở hữu trí tuệ,
 luật sửa Bộ luật Lao động, luật sửa Luật Bảo hiểm xã hội) sẽ được ghi tại đây khi có toàn văn.
+Kỳ họp còn thông qua ba luật sách chưa phân tích nhưng có liên quan, cũng chờ toàn văn:
+
+- luật sửa Luật Chứng khoán (13/11/2026, hiệu lực 1/3/2027), bổ sung Điều 6a về cơ chế thử nghiệm
+  có kiểm soát (mục 10.3, Chương 8);
+- Luật Xử lý vi phạm hành chính (sửa đổi) (20/11/2026), luật khung cho các nghị định xử phạt (mục
+  11.7, Chương 12);
+- luật sửa Luật An toàn, vệ sinh lao động (21/11/2026; NCTH 1.5.1), sẽ được đối chiếu cùng Nghị
+  định 418/2026/NĐ-CP sửa nghị định về bảo hiểm tai nạn lao động tự nguyện (Công báo ngày 2/12/2026).
+
+Các mốc và văn bản khác đang theo dõi (tra 2/12/2026):
+
+| Văn bản, mốc | Tình trạng | Các mục của sách |
+|---|---|---|
+| Nghị quyết 66.18/2026/NQ-CP (ngưỡng thông báo tập trung kinh tế, hết áp dụng 28/2/2027) và Nghị quyết 22/2026/NQ-CP (áp dụng đến hết 1/3/2027) | Nghị quyết 64/2026/QH16 (thông qua 21/11/2026) cho phép kéo dài một số nghị định, nghị quyết quy phạm của Chính phủ từ 1/3/2027 tới tối đa 31/12/2027; Chính phủ phải ban hành danh mục trước 1/3/2027. Chưa rõ hai nghị quyết này có trong danh mục | Chương 6; Chương 12; Phụ lục 1 |
+| Đề xuất Digital Omnibus về dữ liệu, COM(2025) 837 | Chưa thông qua; Hội đồng EU chốt lập trường đàm phán ngày 21/10/2026, Nghị viện châu Âu chưa có lập trường | Chương 4, 6 |
+| Chỉ thị (EU) 2024/2831 về lao động nền tảng | Hạn chuyển hóa vào nội luật đã tới (2/12/2026); danh sách nước đã thông báo đạo luật chuyển hóa sẽ được kiểm lại trên EUR-Lex | NCTH 1.5.1 |
+| Chỉ định AWS, Azure theo DMA | Mới có quan điểm sơ bộ ngày 25/6/2026, chưa có quyết định chỉ định | Chương 6 |
+| Trần 30% giao dịch cho mỗi ứng dụng UPI (Ấn Độ) | Hạn gần nhất sách ghi là 31/12/2026; sẽ ghi khi NPCI hoãn tiếp hay áp dụng | NCTH 7.5.4 |
 
 ## Nhật ký cập nhật
 
-*Chưa có cập nhật sau mốc chốt.*
+- **2/12/2026.** Tra Cơ sở dữ liệu văn bản Chính phủ và Công báo (số 593 ngày 2/12/2026): Luật An
+  ninh dữ liệu, Luật Định danh và xác thực điện tử (thông qua 20/11/2026) và luật sửa Luật Thương
+  mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng (thông qua
+  13/11/2026) vẫn chưa có số hiệu, chưa đăng Công báo. Các luật khác của Kỳ họp thứ Hai mà sách
+  nhắc cũng vậy; ngày thông qua sách ghi khớp thông cáo báo chí số 26 (20/11) và số 27 (21/11). Bộ
+  luật Hình sự (sửa đổi) gồm 3 phần, 25 chương, 417 điều, hiệu lực 1/3/2027.
+- **2/12/2026.** Nghị quyết 64/2026/QH16 (thông qua 21/11/2026) cho phép kéo dài thời gian áp dụng
+  một số nghị định, nghị quyết quy phạm của Chính phủ từ 1/3/2027 tới chậm nhất 31/12/2027, theo
+  danh mục Chính phủ ban hành trước 1/3/2027. Ngưỡng thông báo tập trung kinh tế theo Nghị quyết
+  66.18/2026/NQ-CP (Chương 6) và phân cấp theo Nghị quyết 22/2026/NQ-CP (Chương 12) vì thế có thể
+  còn áp dụng sau mốc sách ghi; chúng tôi sẽ cập nhật khi có danh mục.
+- **2/12/2026.** Nghị định 430/2026/NĐ-CP ngày 30/11/2026 về Cơ sở dữ liệu quốc gia về an sinh xã
+  hội (hiệu lực 20/1/2027) yêu cầu cơ chế định danh thay thế và không làm gián đoạn quyền hưởng khi
+  dữ liệu định danh còn thiếu hay sai lệch (điểm c khoản 2 Điều 13). Nghị định chưa nói tới lần xác
+  thực không thành công, nên nhận xét ở NCTH 7.5.2 và 10.4.1 vẫn đúng.
+- **2/12/2026.** Tra lại tới 2/12/2026: chưa thấy nghị định hay thông tư mới hướng dẫn Luật Trí tuệ
+  nhân tạo trên Cơ sở dữ liệu văn bản Chính phủ.
+- **2/12/2026.** Đạo luật AI của EU, sửa theo Quy định (EU) 2026/1744: hai lệnh cấm mới bắt đầu áp dụng;
+  hệ thống AI tạo nội dung đã ra thị trường trước 2/8/2026 cũng phải đánh dấu nội dung từ ngày này
+  (Chương 5, 11; Phụ lục 1).
+- **2/12/2026.** Hết hạn chuyển hóa Chỉ thị (EU) 2024/2831 về lao động nền tảng vào nội luật (NCTH
+  1.5.1).
 
 ## Đính chính
 
