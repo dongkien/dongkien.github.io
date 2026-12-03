@@ -33,8 +33,8 @@ số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ s
 được đặt ra từ đầu, trước khi biết kết quả. *Dấu hiệu bốn*, có báo cáo đánh giá công khai khi đợt
 thử nghiệm kết thúc, nêu cả những gì không đạt. *Dấu hiệu năm*, có kịch bản thoát và cơ sở pháp lý
 rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi thời hạn hết: chuyển thành khung chính
-thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới
-(NCTH 8.10.2), thiếu lối ra định trước thì sandbox khó tạo ra thay đổi nào, dù kéo dài bao lâu.
+thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới,
+thiếu lối ra định trước thì sandbox khó tạo ra thay đổi nào, dù kéo dài bao lâu.
 
 Chỉ số đặt trước ngăn việc chọn thước đo sau khi đã thấy kết quả, một điều kiện tối thiểu để tin
 vào kết luận đánh giá; tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng và tính hợp pháp
@@ -202,6 +202,8 @@ của Hiến pháp 2013 về hạn chế quyền con người, quyền công dâ
    không, chứ không chỉ là tiêu chí có đủ chặt hay không? (mục 12.3)
 
 ### E. Ban hành và theo dõi thi hành
+
+Với E1 và E4 đến E8, trả lời "có" mới là chỗ cần xem lại.
 
 1. Có nghĩa vụ mới nào được ban hành mà chưa kèm kế hoạch kiểm chứng không? (mục 12.4; Bảng 12.2)
 2. Việc theo dõi có đo kết quả thực tế, như hành vi có đổi không và quyền có được bảo vệ thật

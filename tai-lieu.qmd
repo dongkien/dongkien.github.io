@@ -22,8 +22,6 @@ markets. *American Economic Journal: Microeconomics, 14*(4), 218-256. <https://d
 
 Acquisti, A., Taylor, C., & Wagman, L. (2016). The economics of privacy. *Journal of Economic Literature, 54*(2), 442-492. <https://doi.org/10.1257/jel.54.2.442>
 
-Agarwal, N., Moehring, A., Rajpurkar, P., & Salz, T. (2023). *Combining human expertise with artificial intelligence: Experimental evidence from radiology* (NBER Working Paper No. 31422). National Bureau of Economic Research. <https://doi.org/10.3386/w31422>
-
 Agrawal, A., Gans, J. S., & Goldfarb, A. (2019). Exploring the impact of artificial intelligence: Prediction versus judgment. *Information Economics and Policy, 47*, 1-6. <https://doi.org/10.1016/j.infoecopol.2019.05.001>
 
 Almada, M., & Petit, N. (2025). The EU AI Act: Between the rock of product safety and the hard
@@ -368,8 +366,6 @@ and technology*. Edward Elgar. <https://doi.org/10.4337/9781849808774>
 Hồ Tú Bảo, & Nguyễn Nhật Quang. (2022). *Chuyển đổi số thế nào?* Nhà xuất bản Thông tin và
 Truyền thông.
 
-Hoffman, M., Kahn, L. B., & Li, D. (2018). Discretion in hiring. *The Quarterly Journal of Economics, 133*(2), 765-800. <https://doi.org/10.1093/qje/qjx042>
-
 Holmstrom, B., & Milgrom, P. (1991). Multitask principal-agent analyses: Incentive contracts, asset ownership,
 and job design. *Journal of Law, Economics, & Organization, 7*(Special issue), 24-52.
 <https://doi.org/10.1093/jleo/7.special_issue.24>
@@ -566,7 +562,7 @@ Ohashi, H., & Habuka, H. (2020). *Digital governance: How to redesign technology
 market* [Đề cương khóa học, cập nhật ngày 24/11/2020]. Graduate School of Public Policy,
 University of Tokyo.
 
-O’Reilly, T. (2011). Government as a platform. *Innovations: Technology, Governance,
+O'Reilly, T. (2011). Government as a platform. *Innovations: Technology, Governance,
 Globalization, 6*(1), 13-40. <https://doi.org/10.1162/INOV_a_00056>
 
 Ostrom, E. (1990). *Governing the commons: The evolution of institutions for collective

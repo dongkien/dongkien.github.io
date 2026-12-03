@@ -41,9 +41,8 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | **Văn kiện của Đảng** | | | |
 | Nghị quyết 57-NQ/TW về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số | 22/12/2024; - (văn kiện chỉ đạo) | Đang hiệu lực; mục tiêu đến 2030, tầm nhìn 2045 | DN, 5, 8, 10, 11, 12, KL |
 | Nghị quyết 68-NQ/TW về kinh tế tư nhân | 4/5/2025; - (văn kiện chỉ đạo) | Đang hiệu lực | 10 |
-| Quyết định 229-QĐ/TW thành lập Ban Chỉ đạo Trung ương | 10/1/2025; - (văn kiện chỉ đạo) | Đang hiệu lực; Ban Chỉ đạo được kiện toàn nhân sự theo Quyết định 208-QĐ/TW | 10 |
+| Quyết định 229-QĐ/TW thành lập Ban Chỉ đạo Trung ương | 10/1/2025; - (văn kiện chỉ đạo) | Đang hiệu lực | 10 |
 | Quy định 230-QĐ/TW về chức năng, nhiệm vụ Ban Chỉ đạo | 10/1/2025; - (văn kiện chỉ đạo) | Đang hiệu lực; sửa theo Quy định 215-QĐ/TW | 10 |
-| Quyết định 208-QĐ/TW kiện toàn nhân sự Ban Chỉ đạo | 30/7/2026; - (văn kiện chỉ đạo) | Đang hiệu lực; sách chỉ thấy văn bản này được nêu trong phần căn cứ của Quy định 215-QĐ/TW (mục 10.3) | 10 |
 | Quy định 215-QĐ/TW sửa Quy định 230-QĐ/TW | 18/8/2026; từ ngày ký (Điều 3, theo bản gốc) | Đang hiệu lực; Bộ Công an là Cơ quan Thường trực Ban Chỉ đạo (khoản 7 Điều 1, tức Điều 9 sửa đổi) | 10, 12, KL |
 | **Hiến pháp, bộ luật, luật và nghị quyết của Quốc hội** | | | |
 | Hiến pháp năm 2013 | 2013; - | Đang hiệu lực; sửa theo Nghị quyết 203/2025/QH15 (thông qua và có hiệu lực 16/6/2025; Điều 9, 10, khoản 1 Điều 84, Điều 110, 111) | 3, 10 |
@@ -54,7 +53,8 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Luật An toàn thông tin mạng 86/2015/QH13 | 19/11/2015; 1/7/2016 | Hết hiệu lực từ 1/7/2026, thay bằng Luật 116/2025/QH15 (Điều 44, theo bản gốc) | 10 |
 | Bộ luật Dân sự 91/2015/QH13 | 24/11/2015; 1/1/2017 | Đang hiệu lực | 2, 4, 5, 11 |
 | Bộ luật Tố tụng dân sự 92/2015/QH13 | 25/11/2015; 1/7/2016 | Đang hiệu lực; sửa theo Luật 85/2025/QH15 từ 1/7/2025 (chưa đối chiếu Điều 106 mà sách dẫn) | 11 |
-| Bộ luật Hình sự 100/2015/QH13 | 27/11/2015; - | Đang hiệu lực; sửa theo Luật 12/2017/QH14, 59/2024/QH15 và 86/2025/QH15 (theo văn bản hợp nhất 137/VBHN-VPQH); Quốc hội đã thông qua Bộ luật Hình sự (sửa đổi; 3 phần, 25 chương, 417 điều) ngày 20/11/2026, hiệu lực từ 1/3/2027 (theo tin Kỳ họp thứ Hai; tới 30/11/2026 chưa có số hiệu, chưa đọc toàn văn) | 2 |
+| Luật Tố tụng hành chính 93/2015/QH13 | 25/11/2015; 1/7/2016 | Đang hiệu lực; sửa theo Luật 55/2019/QH14, 34/2024/QH15 và 85/2025/QH15 (theo văn bản hợp nhất 109/VBHN-VPQH ngày 27/8/2025) | 9 |
+| Bộ luật Hình sự 100/2015/QH13 | 27/11/2015; - | Đang hiệu lực; sửa theo Luật 12/2017/QH14, 59/2024/QH15 và 86/2025/QH15 (theo văn bản hợp nhất 137/VBHN-VPQH); Quốc hội đã thông qua Bộ luật Hình sự (sửa đổi; 3 phần, 25 chương, 417 điều) ngày 20/11/2026, hiệu lực từ 1/3/2027 (theo tin Kỳ họp thứ Hai; tới 30/11/2026 chưa có số hiệu, chưa đọc toàn văn) | 2, 8 |
 | Luật Cạnh tranh 23/2018/QH14 | 12/6/2018; 1/7/2019 | Đang hiệu lực; được sửa bởi luật thông qua 13/11/2026 | 6, 10 |
 | Luật An ninh mạng 24/2018/QH14 | 12/6/2018; 1/1/2019 | Hết hiệu lực từ 1/7/2026, thay bằng Luật 116/2025/QH15 (Điều 44, theo bản gốc) | 10 |
 | Luật Tố cáo 25/2018/QH14 | 12/6/2018; 1/1/2019 | Đang hiệu lực; sửa theo Luật 136/2025/QH15 từ 1/7/2026 (Điều 9 sách dẫn không bị sửa) | 9 |
@@ -171,7 +171,7 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 | 31/12/2026 | Nghị định 320/2026/NĐ-CP | Tài khoản giao dịch điện tử tạo lập trước 28/9/2026 thuộc 11 lĩnh vực ngoài ngân hàng (trong 12 lĩnh vực ở khoản 9 Điều 40 Nghị định 69/2024/NĐ-CP, do Nghị định 320 bổ sung) phải liên kết, xác thực với tài khoản định danh điện tử | 7 (NCTH 7.5.2) |
 | 31/12/2026 | Nghị định 278/2025/NĐ-CP | Chia sẻ dữ liệu bắt buộc phải qua Nền tảng chia sẻ, điều phối dữ liệu quốc gia, trừ kết nối trực tiếp hai cơ quan đã thống nhất với Bộ Công an | 10 |
 | 1/1/2027 | Thông tư 53/2026/TT-NHNN (khoản 2 Điều 23) | Điều 14 có hiệu lực: khung quản lý rủi ro cho ứng dụng AI | 5 |
-| 1/1/2027 | Bang Colorado, Senate Bill 26-189 (ký và có hiệu lực 14/5/2026) | Bên phát triển cung cấp thông tin cho bên triển khai công nghệ ra quyết định tự động | 5 |
+| 1/1/2027 | Bang Colorado, Senate Bill 26-189 (luật có hiệu lực 14/5/2026; nghĩa vụ áp dụng từ 1/1/2027) | Bên phát triển cung cấp thông tin cho bên triển khai công nghệ ra quyết định tự động | 5 |
 | 5/1/2027 | Nghị định 415/2026/NĐ-CP | Có hiệu lực; không lấy Luật Trí tuệ nhân tạo làm căn cứ | 11 |
 | Một năm sau 22/1/2026 (sách không nêu ngày cụ thể) | Luật khung về phát triển AI của Hàn Quốc | Hết thời gian hoãn xử phạt (ít nhất một năm) do Bộ Khoa học và Công nghệ thông tin - truyền thông (MSIT) công bố; luật không quy định việc hoãn | 5 |
 | 28/2/2027 | Nghị quyết 66.18/2026/NQ-CP | Hết thời hạn áp dụng các ngưỡng tổng tài sản, doanh thu hoặc doanh số mua vào, giá trị giao dịch để thông báo tập trung kinh tế, được nâng gấp đôi so với Điều 13 Nghị định 35/2020/NĐ-CP (ngưỡng thị phần kết hợp giữ nguyên; mức nâng không áp dụng cho các doanh nghiệp thuộc khoản 2 Điều 13 Nghị định 35/2020/NĐ-CP; Phụ lục I.2 Nghị quyết) | 6 |
@@ -198,7 +198,6 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 | 1/7/2030 | Luật An ninh dữ liệu (điểm a khoản 2 Điều 27) | Hạn của doanh nghiệp nhỏ và vừa cho việc xác định cấp độ rủi ro, đánh giá tác động và tự khắc phục đối với hệ thống từ cấp 3 trở lên đã vận hành trước 1/7/2027 | 10 |
 | Năm 2030 | Đạo luật AI của EU | Hệ thống rủi ro cao cơ quan công quyền đang dùng | 5 |
 | Năm 2030 (5 năm kể từ 9/9/2025) | Nghị quyết 05/2025/NQ-CP; Nghị định 284/2026/NĐ-CP | Hết thí điểm; thị trường vận hành theo Nghị quyết đến khi có quy định sửa đổi, bổ sung hoặc thay thế (khoản 3 Điều 18), nên Nghị định 284 còn hiệu lực (Điều 21) | 2 |
-| Năm 2030 và 2045 | Nghị quyết 57-NQ/TW | Mốc mục tiêu, không phải mốc áp dụng: kinh tế số tối thiểu 30% GDP năm 2030, 50% năm 2045 | 10 |
 | Chưa có mốc cố định | Nghị quyết 05/2025/NQ-CP (khoản 2 Điều 7); Nghị định 284/2026/NĐ-CP (khoản 1 Điều 9) | Chế tài với nhà đầu tư trong nước giao dịch ngoài tổ chức được cấp phép áp dụng 6 tháng sau khi tổ chức đầu tiên được cấp phép; tới 12/11/2026 chưa tổ chức nào được cấp phép | 2 |
 | Chưa có mốc | Đạo luật Aadhaar sửa đổi 2019 (Ấn Độ) | Tính hợp hiến còn bị thách thức; tra ngày 31/10/2026 chưa thấy phán quyết | 7 (NCTH 7.5.1) |
 

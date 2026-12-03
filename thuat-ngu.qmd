@@ -2,7 +2,7 @@
 title: "Thuật ngữ Việt - Anh"
 ---
 
-*Danh mục các thuật ngữ chính dùng trong sách, sắp theo trật tự tiếng Việt. Thuật ngữ tiếng Anh
+*Danh mục các thuật ngữ chính dùng trong sách, sắp theo thứ tự chữ cái. Thuật ngữ tiếng Anh
 in nghiêng là dạng gốc trong tài liệu nghiên cứu quốc tế.*
 
 **AI đáng tin cậy**: *trustworthy AI*
