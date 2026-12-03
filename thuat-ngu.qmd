@@ -291,7 +291,8 @@ ngành, cùng quy mô, đồng thời không đổi khi bộ tiêu chí đổi; 
 
 **Trách nhiệm giải trình**: *accountability*
 
-**Trách nhiệm không cần lỗi**: *strict liability, no-fault liability*
+**Trách nhiệm không cần lỗi**: *strict liability, no-fault liability* (với hệ thống rủi ro cao theo
+khoản 2 Điều 29 Luật 134, người bị thiệt hại không phải chỉ ra hành vi xâm phạm; mục 11.5)
 
 **Trung gian dữ liệu**: *data intermediation*
 

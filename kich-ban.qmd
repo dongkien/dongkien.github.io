@@ -96,3 +96,28 @@ sự phù hợp dễ thành một bước làm hồ sơ, tức dạng khoảng c
 
 : Nghị định 142/2026, khoản 4 Điều 13.
 
+Gần với kịch bản B là phương án thí điểm nguyên tắc hai ở mục 12.4 (đơn vị kiểm toán dùng chung)
+trên hệ thống chấm điểm tín dụng bằng AI (Bảng PL3.1), không gồm sandbox Nghị định 94/2025 vì tới
+đợt tổng kết tháng 6 năm 2026 sandbox ấy chưa có thử nghiệm nào để đo (mục 8.1). Hai mốc trong bảng
+bám hai cách hiểu hạn tuân thủ mà Quyết định 33/2026 đặt cho hệ thống thuộc Danh mục đã hoạt động
+từ trước (NCTH 5.5.1): đo trạng thái ban đầu trước mốc sớm, lập thiết chế trước mốc muộn.
+
+| Hạng mục | Phương án |
+|--------------------|------------------------------------------------------------|
+| Lĩnh vực và phạm vi | Hệ thống chấm điểm tín dụng bằng AI ở tổ chức tín dụng, kể cả hệ thống ra ngoài nhóm rủi ro cao nhờ phê duyệt độc lập hoặc ngưỡng 50 triệu đồng (NCTH 5.5.1); mẫu ngẫu nhiên gồm hệ thống tự nguyện và được chỉ định, đánh giá tách riêng nhóm tự nguyện |
+| Chủ thể | Ngân hàng Nhà nước chủ trì, cùng Bộ Khoa học và Công nghệ và cơ quan chuyên trách bảo vệ dữ liệu cá nhân; đơn vị kiểm toán dùng chung lo phần kỹ thuật |
+| Chuẩn bị | Đo trạng thái ban đầu (tỷ lệ cán bộ đổi quyết định của máy, số khiếu nại) bằng quyền thanh tra sẵn có, xong trước 1/3/2027; lập thiết chế kiểm chứng (văn bản, phương pháp, quy chế tài trợ và xung đột lợi ích, tiếp cận dữ liệu), xong trước 1/9/2027 |
+| Vận hành | Đối chiếu hồ sơ vay chọn ngẫu nhiên, cả duyệt lẫn từ chối, với nhật ký hệ thống; kiểm thử thiên lệch; kiểm tra phê duyệt "độc lập" qua tỷ lệ đổi quyết định và thời gian xem xét; ít nhất một chu kỳ báo cáo |
+| Đánh giá | Báo cáo công khai, nêu cả phần không đạt (dấu hiệu bốn, mục 8.11); quyết định mở rộng, sửa hay dừng, kèm lý do |
+| Nhân sự theo chức năng | Phân tích dữ liệu, kiểm toán mô hình; pháp lý; nghiệp vụ tín dụng; đại diện người vay; thư ký, quản lý dữ liệu |
+| Kinh phí | Ngân sách cố định, quỹ chung không gắn với từng vụ hoặc tài trợ hợp tác |
+| Dữ liệu | Nhận trong cuộc thanh tra, kiểm tra của cơ quan có thẩm quyền hoặc theo văn bản giao nhiệm vụ (điều kiện ở nguyên tắc hai), cùng nghĩa vụ bảo mật; dữ liệu người vay khử nhận dạng ở mức đủ cho kiểm toán |
+| Xử lý bất đồng | Doanh nghiệp phản đối qua cơ quan yêu cầu kiểm toán; bất đồng giữa các cơ quan đưa lên diễn đàn của nguyên tắc bốn |
+| Chỉ báo ba cấp | Như hàng hai của Bảng 12.3; với người vay: quyết định từ chối bị đảo khi xem xét lại, khiếu nại được giải quyết |
+| Mở rộng | Khi phương pháp đã được dùng thử, công bố và có cơ quan ngoài Ngân hàng Nhà nước gửi yêu cầu; tới y tế, giáo dục |
+| Kết thúc hoặc thiết kế lại | Phải sống bằng phí theo từng vụ; không cơ quan nào gửi yêu cầu; báo cáo không được công bố |
+
+: Bảng PL3.1. Phương án thí điểm kiểm chứng độc lập hệ thống chấm điểm tín dụng bằng AI. Các ô là giả
+thuyết thiết kế. Nguồn: tác giả lập từ mục 8.1, mục 12.4, Bảng 12.2, Bảng 12.3; mốc tuân thủ theo
+Quyết định 33/2026, khoản 1 Điều 4.
+

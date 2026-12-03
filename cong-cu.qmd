@@ -69,7 +69,7 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 | Thủ tục bảo vệ quyền thành mẫu | Lý do gỡ nội dung trong cơ sở dữ liệu DSA điền gần như bằng một câu mẫu | NCTH 3.5.3 | Người ngoài được hỏi và được trả lời |
 | Đồng ý thay cho quyền | Chuyển giao dữ liệu cá nhân, kể cả có thu phí, không bị coi là mua bán khi luật cho phép; cửa rộng nhất là sự đồng ý | 4.1, 4.3 | Giới hạn mục đích, đánh giá tác động, đại diện cho nhóm |
 | Chữ ký thay giám sát | Phê duyệt "độc lập" đưa hệ thống tín dụng ra khỏi Danh mục rủi ro cao mà văn bản không nói ai kiểm tra tính độc lập | 5.1, NCTH 5.5.1, 5.5.4 | Tiêu chí đo được cho giám sát của con người; trách nhiệm theo khả năng kiểm soát rủi ro |
-| Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi có phải mua lại không, vụ Meta ở câu hỏi còn độc quyền không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu thông báo, tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
+| Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi pháp nhân, vụ Meta ở câu hỏi còn độc quyền không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu thông báo, tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
 | Kiến trúc đi trước luật | Aadhaar: luật đến sau kiến trúc; đếm lần xác thực, không đếm người bị bỏ lại | NCTH 7.5.1 | Đặt yêu cầu cho kiến trúc từ bản vẽ |
 | Thử nghiệm không công bố kết quả | Sandbox ngân hàng công bố số hồ sơ, chưa phải công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
 | Quyền gỡ không kèm nghĩa vụ khôi phục | Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm | NCTH 9.5.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
@@ -176,7 +176,7 @@ biết cơ chế có kiểm tra được từ bên ngoài hay không, chưa đo 
 3. Khi đặt chuẩn, các bên yếu thế như người dùng có một ghế thực chất không và ghế ấy có nguy cơ
    bỏ trống không? (mục 12.4; Bảng 12.2)
 
-### D. Thẩm định
+### D. Thẩm định, thẩm tra
 
 Câu đầu là phép thử tương xứng áp cho mọi điều khoản hạn chế quyền; thứ tự các bước theo câu chữ
 của Hiến pháp 2013 về hạn chế quyền con người, quyền công dân (mục 3.1).
