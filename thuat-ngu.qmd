@@ -21,6 +21,9 @@ Sabel và Zeitlin, 2010; mục 12.6)
 đứng yên hoặc sa sút suốt nhiều năm dù cải cách vẫn diễn ra; bắt chước đồng dạng là một cơ chế dẫn
 tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017; Dẫn nhập mục 4, mục 12.2)
 
+**Bỏ lọt vi phạm / xử lý nhầm**: *false negative / false positive* (âm tính giả / dương tính giả;
+không xử lý một hành vi có hại / trừng phạt một hành vi thực ra là cạnh tranh lành mạnh; mục 6.3)
+
 **Bốn tầng của tập hợp văn bản**: *four tiers of the legal corpus* (Chương 10)
 
 **Bốn thất bại của cơ chế cũ**: *four failures of the classical regulatory mechanism* (mục 2.3)
@@ -60,6 +63,9 @@ tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017
 **Chuẩn mực xã hội**: *social norms* (một trong bốn phương thức điều tiết của Lessig, phương thức
 duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mục 2.4)
 
+**Con đường lai**: *hybrid path* (cách Việt Nam kết hợp yếu tố của cả ba mô hình điều tiết công nghệ
+mà Bradford (2023) phân biệt: do thị trường, do quyền, do nhà nước dẫn dắt; NCTH 10.4.3)
+
 **Con người trong vòng lặp**: *human-in-the-loop*
 
 **Công nghệ pháp quy**: *regtech*
@@ -67,6 +73,10 @@ duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mụ
 **Công nghệ vì cộng đồng**: *civic tech*
 
 **Cơ chế đặt chuẩn đa bên**: *multistakeholder standard setting* (cơ chế để nhiều bên cùng soạn chuẩn, thuộc bình diện thiết chế; khác với *social norms*, phương thức chuẩn mực xã hội của Lessig)
+
+**Danh mục đóng**: *closed list* (danh mục kể hết các trường hợp thuộc diện: hệ thống không có tên
+trong danh mục thì không thuộc diện, như Danh mục hệ thống AI rủi ro cao theo Nghị định 142/2026;
+mục 11.4)
 
 **Dịch chuyển dữ liệu**: *data portability*
 
@@ -77,8 +87,6 @@ duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mụ
 **Dựa trên mục tiêu / dựa trên kết quả**: *goal-based / outcome-based*
 
 **Dựa trên quy tắc**: *rule-based*
-
-**Dương tính giả / âm tính giả**: *false positive / false negative*
 
 **Đa kết nối**: *multi-homing*
 

@@ -73,7 +73,7 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 | Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi pháp nhân, vụ Meta ở câu hỏi Meta còn giữ vị thế độc quyền hay không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu thông báo, tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
 | Kiến trúc đi trước luật | Aadhaar: luật đến sau kiến trúc; đếm lần xác thực, không đếm người bị bỏ lại | NCTH 7.5.1 | Đặt yêu cầu cho kiến trúc từ bản vẽ |
 | Thử nghiệm không công bố kết quả | Sandbox ngân hàng mới công bố số hồ sơ, chưa công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
-| Quyền gỡ không kèm nghĩa vụ khôi phục | Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm | NCTH 9.5.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
+| Quyền gỡ không kèm nghĩa vụ khôi phục | Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm | NCTH 9.4.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
 | Khoảng giữa các luật | Hai phép phân loại rủi ro (từ 1/7/2027 có thể là ba) cho cùng một hệ thống AI; văn bản gộp hồ sơ, chưa nối kết quả | 10.3, NCTH 10.4.4 | Tầng điều phối kỹ thuật thường trực, trung lập |
 | Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ, tự báo cáo sự cố | 11.1, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng |
 | Thước đo đếm đầu ra | Chỉ số cải cách hành chính chấm kế hoạch văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến | 12.3 | Đo kết quả đã kiểm chứng |
@@ -85,16 +85,17 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 | Nguyên tắc | Chủ thể và căn cứ hiện có | Phần cần sửa văn bản và nguồn lực tối thiểu | Dấu hiệu phải dừng hoặc điều chỉnh |
 |--------------|------------------------|------------------------|--------------------|
 | Một. Năng lực thực thi trong lập pháp | Cơ quan chủ trì soạn thảo; hồ sơ đánh giá tác động chính sách | Mục bắt buộc về cách kiểm chứng nghĩa vụ mới; nhân lực phân tích dữ liệu | Nghĩa vụ mới ban hành mà không có kế hoạch kiểm chứng |
-| Hai. Hai trụ yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Quyết định giao nhiệm vụ cho một đơn vị sẵn có hoặc điều khoản trong nghị định hướng dẫn Luật 134, kèm căn cứ tiếp cận hồ sơ, quy chế tài trợ và xung đột lợi ích, cách chi cho ghế bên yếu thế; nhóm nhỏ chuyên gia dùng chung cho bốn nơi giám sát, kinh phí từ nhiệm vụ chi sẵn có (tài trợ hợp tác chỉ bù giai đoạn đầu) | Thiết chế sống bằng phí theo từng vụ hoặc ghế bên yếu thế bỏ trống |
+| Hai. Hai trụ yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Quyết định giao nhiệm vụ cho một đơn vị sẵn có hoặc điều khoản trong nghị định hướng dẫn Luật 134 (căn cứ tiếp cận hồ sơ, quy chế tài trợ, xung đột lợi ích, ghế bên yếu thế); nhóm chuyên gia nhỏ dùng chung cho bốn nơi giám sát, kinh phí từ nhiệm vụ chi sẵn có | Thiết chế sống bằng phí theo từng vụ hoặc ghế bên yếu thế bỏ trống |
 | Ba. Trình tự ở tầng thực thi | Thủ tướng (Danh mục); Bộ Khoa học và Công nghệ (Nghị định 142/2026) | Không cần sửa luật: điều chỉnh Danh mục hệ thống phải chứng nhận và hướng dẫn đánh giá; đủ tổ chức đánh giá | Danh mục mở nhanh hơn năng lực đánh giá hoặc giữ hẹp khi sự cố ngoài danh mục tăng |
-| Bốn. Điều phối thường trực | Chính phủ, Thủ tướng (Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025 | Quy chế phối hợp liên bộ ở cấp kỹ thuật (chẳng hạn bằng quyết định của Thủ tướng), ra hướng dẫn chung mà các bộ cam kết áp dụng; ràng buộc doanh nghiệp thì qua nghị định, thông tư; thư ký giao cho đơn vị sẵn có không vận hành hệ thống dữ liệu, cán bộ kiêm nhiệm | Họp mà không ra hướng dẫn hoặc thành thêm một tầng xin ý kiến |
+| Bốn. Điều phối thường trực | Chính phủ, Thủ tướng (Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025 | Quy chế phối hợp liên bộ ở cấp kỹ thuật (chẳng hạn quyết định của Thủ tướng) ra hướng dẫn chung; ràng buộc doanh nghiệp qua nghị định, thông tư; thư ký là đơn vị sẵn có không vận hành hệ thống dữ liệu, cán bộ kiêm nhiệm | Họp mà không ra hướng dẫn hoặc thành thêm một tầng xin ý kiến |
 | Năm. Đổi thước đo đánh giá cơ quan | Bộ Nội vụ (Quyết định 1187/QĐ-BNV); Bộ Công an với các đơn vị của mình; Thủ tướng (Công điện 36, Quyết định 1205) | Không cần sửa luật: vài chỉ báo kết quả trung gian, trọng số vừa phải, một phần đánh giá bằng phán đoán | Điểm chỉ báo mới tăng nhanh mà vi phạm sâu trong hệ thống vẫn không bị phát hiện |
 
 : Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là
 giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4
 và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4; hàng một dựa vào khoản 2
-Điều 29 Luật Ban hành văn bản quy phạm pháp luật 2025 (Quốc hội, 2025a; luật thay thế có hiệu lực
-từ ngày 1 tháng 3 năm 2027), hàng ba còn dựa vào khoản 4 Điều 13 Nghị định 142/2026.
+Điều 29 Luật Ban hành văn bản quy phạm pháp luật 2025, điểm b đã sửa theo Luật số 87/2025/QH15
+(Quốc hội, 2025a; luật thay thế có hiệu lực từ ngày 1 tháng 3 năm 2027), hàng ba còn dựa vào
+khoản 4 Điều 13 Nghị định 142/2026.
 
 ## Phiếu rà dự thảo (Phụ lục 5 của sách)
 
@@ -138,12 +139,11 @@ biết văn bản sai. Những câu rút từ Bảng 12.2 dựa trên giả thuy
    quyết định về tay hai bên giao dịch hay không? (mục 4.3)
 4. Bên mà văn bản dựa vào hiểu biết về rủi ro trước sự việc có phải cũng là bên chịu hậu quả sau
    sự việc hay không? (mục 5.3)
-5. Một chữ định tính như "đáng kể" chọn loại sai sót nào: chấp nhận bỏ lọt nhiều hơn để phạt oan
-   ít hơn, hay ngược lại? (mục 6.3)
+5. Một chữ định tính như "đáng kể" chọn loại sai sót nào: chấp nhận bỏ lọt vi phạm nhiều hơn để xử lý nhầm ít hơn, hay ngược lại? (mục 6.3)
 6. Với văn bản giao việc cho doanh nghiệp, như khấu trừ, xác thực hay gỡ bỏ, bên giao có tự đối chiếu
-   được kết quả không và nếu không thì bên chịu thiệt đưa sai sót tới đâu? (mục 9.6)
+   được kết quả không và nếu không thì bên chịu thiệt đưa sai sót tới đâu? (mục 9.5)
 7. Quyền gỡ nội dung có đi kèm nghĩa vụ khôi phục nội dung gỡ nhầm và một thời hạn giải quyết
-   khiếu nại không? (Bảng 12.1; NCTH 9.5.3)
+   khiếu nại không? (Bảng 12.1; NCTH 9.4.3)
 8. Mỗi quy tắc tự động, như quy tắc khóa tài khoản, có kèm một đường để người bị ảnh hưởng
    yêu cầu xem xét lại không? (NCTH 10.4.1)
 9. Khi văn bản dựa vào giám sát của con người hay một phê duyệt "độc lập", có tiêu chí đo được và
@@ -173,7 +173,7 @@ biết cơ chế có kiểm tra được từ bên ngoài hay không, chưa đo 
 ### C. Lấy ý kiến
 
 1. Bên ngoài có quyền nhận dữ liệu đầu ra của hệ thống không và có nơi nào buộc phải trả lời kết
-   quả kiểm tra của họ không? (mục 9.4)
+   quả kiểm tra của họ không? (mục 9.3)
 2. Với một thủ tục bảo vệ quyền, người ngoài có được đặt câu hỏi và được nghe trả lời không?
    (Bảng 12.1; NCTH 3.5.3)
 3. Khi đặt chuẩn, các bên yếu thế như người dùng có một ghế thực chất không và ghế ấy có nguy cơ
@@ -181,12 +181,11 @@ biết cơ chế có kiểm tra được từ bên ngoài hay không, chưa đo 
 
 ### D. Thẩm định, thẩm tra
 
-Câu đầu là phép thử tương xứng áp cho mọi điều khoản hạn chế quyền; thứ tự các bước theo câu chữ
-của Hiến pháp 2013 về hạn chế quyền con người, quyền công dân (mục 3.1).
+Câu đầu là phép thử tương xứng, áp dụng cho mọi điều khoản hạn chế quyền.
 
 1. Với một điều khoản hạn chế quyền: hạn chế có căn cứ luật không, có cần thiết cho một mục tiêu
-   chính đáng không, có tương xứng với lợi ích thu được không và có phương án nào ít hạn chế quyền
-   hơn mà đạt cùng mục tiêu không? (mục 3.1; Bảng 3.1)
+   chính đáng không, có phương án nào ít hạn chế quyền hơn mà đạt cùng mục tiêu không và có tương
+   xứng với lợi ích thu được không? (mục 3.1; Bảng 3.1)
 2. Với một nghĩa vụ tự khai báo, văn bản đã có chế tài riêng cho hành vi khai sai và một tần suất
    kiểm tra được nêu trước chưa, sao cho mức xử lý nhân với xác suất bị phát hiện vượt phần chi phí
    tiết kiệm được nhờ khai sai? (mục 11.7)
@@ -208,7 +207,7 @@ của Hiến pháp 2013 về hạn chế quyền con người, quyền công dâ
 10. Khi viết ngoại lệ cho một lệnh cấm, người soạn đã chọn có chủ ý giữa chữ "luật" và chữ "pháp
     luật" chưa, biết rằng chữ sau có thể cho cả văn bản dưới luật mở ngoại lệ? (mục 7.6)
 11. Văn bản được dẫn chiếu tới có còn hiệu lực vào ngày dự thảo dự kiến có hiệu lực không?
-    (NCTH 9.5.3)
+    (NCTH 9.4.3)
 
 ### E. Ban hành và theo dõi thi hành
 

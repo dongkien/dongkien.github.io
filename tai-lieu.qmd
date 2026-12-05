@@ -767,10 +767,6 @@ Bộ Nội vụ. (2026b). *Báo cáo Chỉ số cải cách hành chính năm 20
 
 Cabinet Office, Government of Japan. (2016). *The 5th Science and Technology Basic Plan*.
 
-Catena-X Automotive Network. (không ghi năm). *CX-0018 Dataspace Connectivity* (v4.2, CX-Titan)
-[truy cập ngày 17/11/2026].
-<https://catenax-ev.github.io/docs/standards/CX-0018-DataspaceConnectivity>
-
 Catena-X Automotive Network. (2026, 22 tháng 7). *Catena-X launches world's first cross-border
 automotive industry data ecosystem between China and Europe*.
 <https://catena-x.net/news/catena-x-launches-worlds-first-cross-border-automotive-industry-data-ecosystem-between-china-and-europe/>
@@ -1253,6 +1249,9 @@ Tòa án Tối cao Hoa Kỳ. (2018). *Ohio v. American Express Co.*, 585 U.S. 52
 United Kingdom. (2024). *Digital Markets, Competition and Consumers Act 2024* (2024 c. 13; phê
 chuẩn 24/5/2024; Phần 1 về thị trường số có hiệu lực từ 1/1/2025).
 
+United Nations. (1966). *International Covenant on Civil and Political Rights* (Đại hội đồng Liên
+Hợp Quốc thông qua ngày 16/12/1966; có hiệu lực ngày 23/3/1976).
+
 United States, President. (2025a). *The Organization for Economic Co-operation and Development (OECD)
 global tax deal (global tax deal)* [Memorandum, 20/1/2025]. *Federal Register, 90*(19), 8483-8484.
 <https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02043.htm>
@@ -1266,11 +1265,18 @@ artificial intelligence* (Executive Order 14365, 11/12/2025). *Federal Register,
 Bộ Chính trị. (2024). *Nghị quyết số 57-NQ/TW ngày 22/12/2024 về đột phá phát triển khoa học,
 công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia*.
 
-Bộ Chính trị. (2025). *Nghị quyết số 68-NQ/TW ngày 4/5/2025 về phát triển kinh tế tư nhân*.
+Bộ Chính trị. (2025a). *Quyết định số 229-QĐ/TW ngày 10/1/2025 thành lập Ban Chỉ đạo Trung ương về
+phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số*.
 
-Bộ Chính trị. (2026). *Quy định số 215-QĐ/TW ngày 18/8/2026 sửa đổi, bổ sung Quy định số
-230-QĐ/TW ngày 10/1/2025 về chức năng, nhiệm vụ, quyền hạn của Ban Chỉ đạo Trung ương về phát
-triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số*.
+Bộ Chính trị. (2025b). *Quy định số 230-QĐ/TW ngày 10/1/2025 về chức năng, nhiệm vụ, quyền hạn, chế độ
+làm việc, quan hệ công tác của Ban Chỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng
+tạo và chuyển đổi số*.
+
+Bộ Chính trị. (2025c). *Nghị quyết số 68-NQ/TW ngày 4/5/2025 về phát triển kinh tế tư nhân*.
+
+Bộ Chính trị. (2026). *Quy định số 215-QĐ/TW ngày 18/8/2026 sửa đổi, bổ sung một số điều của Quy định
+số 230-QĐ/TW ngày 10/1/2025 về chức năng, nhiệm vụ, quyền hạn, chế độ làm việc, quan hệ công tác của
+Ban Chỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số*.
 
 Bộ Công Thương. (2026). *Dự thảo Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật
 Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng* (hồ sơ lấy ý
@@ -1460,6 +1466,10 @@ Hội đồng Cạnh tranh. (2019). *Quyết định số 26/QĐ-HĐXL ngày 17/
 cạnh tranh trong vụ việc Grab nhận chuyển nhượng hoạt động của Uber tại Việt Nam* [chưa tìm được
 toàn văn; nội dung dẫn qua Tạp chí Công Thương (2019) và Vietnam+ (2019)].
 
+Hội đồng Thẩm phán Tòa án nhân dân tối cao. (2006). *Nghị quyết số 03/2006/NQ-HĐTP ngày 8/7/2006
+hướng dẫn áp dụng một số quy định của Bộ luật Dân sự năm 2005 về bồi thường thiệt hại ngoài hợp
+đồng* (hết hiệu lực từ 1/1/2023).
+
 Hội đồng Thẩm phán Tòa án nhân dân tối cao. (2022). *Nghị quyết số 02/2022/NQ-HĐTP ngày 6/9/2022
 hướng dẫn áp dụng một số quy định của Bộ luật Dân sự về trách nhiệm bồi thường thiệt hại ngoài hợp
 đồng* (hiệu lực 1/1/2023).
@@ -1607,13 +1617,13 @@ Quốc hội. (2026a). *Luật Tiếp cận thông tin (Luật số 01/2026/QH16
 lực 1/9/2026; thay thế Luật Tiếp cận thông tin số 104/2016/QH13).
 
 Quốc hội. (2026b). *Luật An ninh dữ liệu*, thông qua 20/11/2026 (6 chương, 28 điều; hiệu lực
-1/7/2027; số hiệu chưa công bố tới 30/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông
+1/7/2027; số hiệu chưa công bố tới 2/12/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông
 qua, lần dự thảo 4).
 <https://duthaoonline.quochoi.vn/dt/luat-an-ninh-du-lieu/260720143159628016/nav-home>
 
 Quốc hội. (2026c). *Luật Định danh và xác thực điện tử*, thông qua 20/11/2026 (7 chương, 45 điều;
 hiệu lực 1/7/2027, riêng việc cấp chứng thư chữ ký số công cộng qua cơ quan quản lý định danh quốc
-gia từ 1/3/2027; số hiệu chưa công bố tới 30/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc
+gia từ 1/3/2027; số hiệu chưa công bố tới 2/12/2026; sách dẫn theo toàn văn dự thảo trình Quốc
 hội thông qua, lần dự thảo 4).
 <https://duthaoonline.quochoi.vn/dt/luat-dinh-danh-va-xac-thuc-dien-tu-/260713150509319292/nav-home>
 
@@ -1668,16 +1678,16 @@ Báo Đấu thầu. (2026, 7 tháng 10). Nới điều kiện, đơn giản hồ
 Fintech. *Báo Đấu thầu*.
 <https://baodauthau.vn/noi-dieu-kien-don-gian-ho-so-tham-gia-co-che-thu-nghiem-fintech-post209312.html>
 
-Báo Lào Cai. (2025, 14 tháng 8). Bán hơn 53 triệu dữ liệu cá nhân cho môi giới bất động sản, dịch vụ
-tài chính, thu gần tỉ đồng. *Báo Lào Cai*.
-<https://baolaocai.vn/ban-hon-53-trieu-du-lieu-ca-nhan-cho-moi-gioi-bat-dong-san-dich-vu-tai-chinh-thu-gan-ti-dong-post879494.html>
-
 Báo Xây dựng. (2026, 21 tháng 11). Chưa mở rộng đối tượng tham gia bảo hiểm xã hội và bảo hiểm hưu
 trí bổ sung. *Báo Xây dựng*.
 <https://baoxaydung.vn/chua-mo-rong-doi-tuong-tham-gia-bao-hiem-xa-hoi-va-bao-hiem-huu-tri-bo-sung-192261121134504994.htm>
 
 beck-aktuell. (2025, 22 tháng 12). Betroffene haben Anspruch auf umfassende Auskunft. *beck-aktuell*.
 <https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-wiesbaden-6k7820wi-schufascore-auskunft-transparenz-datenschutzbeauftragter-dsgvo-2025-12-22>
+
+Bộ Công an. (2025, 31 tháng 12). Bảo vệ dữ liệu cá nhân: Quyền và trách nhiệm trong kỷ nguyên số.
+*Cổng thông tin điện tử Bộ Công an*.
+<https://bocongan.gov.vn/bai-viet/bao-ve-du-lieu-ca-nhan-quyen-va-trach-nhiem-trong-ky-nguyen-so-1767197198>
 
 Business Today. (2024, 31 tháng 12). NPCI extends 30% UPI market share cap deadline on 3rd party
 apps to December 2026. *Business Today*.
@@ -1687,6 +1697,9 @@ Chính sách và Cuộc sống. (2026, 13 tháng 11). Thông qua Luật sửa đ
 Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng.
 *Chính sách và Cuộc sống (Thông tấn xã Việt Nam)*.
 <https://chinhsachcuocsong.vnanet.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly-ngoai-thuong-luat-bao-ve-quyen-loi-nguoi-tieu-dung/101592.html>
+
+Công an nhân dân. (2025, 20 tháng 8). Khi dữ liệu cá nhân thành hàng hóa. *Báo Công an nhân dân
+điện tử*. <https://cand.com.vn/Ho-so-Interpol/khi-du-lieu-ca-nhan-thanh-hang-hoa-i778679/>
 
 Đại biểu Nhân dân. (2023, 16 tháng 3). Nhóm đối tượng thu tiền tỷ từ bán thông tin cá nhân của khách hàng lĩnh án. *Báo Đại biểu Nhân dân*. <https://daibieunhandan.vn/tin-phap-luat/pho-truong-trung-tam-an-ninh-mang-thuoc-vnpt-cung-nhom-dong-pham-thu-tien-ty-tu-ban-thong-tin-ca-nhan-cua-khach-hang-i318971/>
 
@@ -1735,10 +1748,6 @@ Việt Nam điện tử*.
 MediaNama. (2026, 24 tháng 10). PhonePe & Google Pay's combined UPI app share fell to 77.8% in
 Sept 2026. *MediaNama*.
 <https://www.medianama.com/2026/10/223-phonepe-google-pay-upi-share-sept-2026/>
-
-Mekong ASEAN. (2025, 8 tháng 7). Đã xử lý 56 vụ việc liên quan đến mua bán trái phép dữ liệu cá
-nhân. *Mekong ASEAN*.
-<https://mekongasean.vn/da-xu-ly-56-vu-viec-lien-quan-den-mua-ban-trai-phep-du-lieu-ca-nhan-43501.html>
 
 Nhân Dân. (2023, 5 tháng 10). Bộ Thông tin và Truyền thông công bố kết luận kiểm tra TikTok Việt
 Nam. *Nhân Dân điện tử*.
