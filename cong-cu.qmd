@@ -144,7 +144,7 @@ biết văn bản sai. Những câu rút từ Bảng 12.2 dựa trên giả thuy
 8. Mỗi quy tắc tự động, như quy tắc khóa tài khoản, có kèm một đường để người bị ảnh hưởng
    yêu cầu xem xét lại không? (NCTH 10.4.1)
 9. Khi văn bản dựa vào giám sát của con người hay một phê duyệt "độc lập", có tiêu chí đo được và
-   có nói ai kiểm tra tính độc lập ấy không? (Bảng 12.1; mục 5.1; NCTH 5.5.1)
+   có nói ai kiểm tra tính độc lập ấy không? (Bảng 12.1; mục 5.1, 11.4; NCTH 5.5.1)
 10. Với một hệ thống hạ tầng, yêu cầu về quyền đã được đặt từ bản thiết kế chưa và có cách đếm cả
     những người không dùng được hệ thống không? (Bảng 12.1; NCTH 7.5.1)
 11. Mỗi nghĩa vụ mới có kênh phát hiện vi phạm không, gồm nghĩa vụ báo cáo và một cơ quan được giao

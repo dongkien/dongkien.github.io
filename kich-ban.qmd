@@ -109,7 +109,7 @@ từ trước (mục 11.2): đo trạng thái ban đầu trước mốc sớm, l
 | Vận hành | Đối chiếu hồ sơ vay chọn ngẫu nhiên, cả duyệt lẫn từ chối, với nhật ký hệ thống; kiểm thử thiên lệch; kiểm tra phê duyệt "độc lập" qua tỷ lệ đổi quyết định và thời gian xem xét; ít nhất một chu kỳ báo cáo |
 | Đánh giá | Báo cáo công khai, nêu cả phần không đạt (dấu hiệu bốn, mục 8.11); quyết định mở rộng, sửa hay dừng, kèm lý do |
 | Nhân sự theo chức năng | Phân tích dữ liệu, kiểm toán mô hình; pháp lý; nghiệp vụ tín dụng; đại diện người vay; thư ký, quản lý dữ liệu |
-| Kinh phí | Ngân sách cố định, quỹ chung không gắn với từng vụ hoặc tài trợ hợp tác |
+| Kinh phí | Ngân sách cố định từ nhiệm vụ chi sẵn có, không thu phí theo vụ; tài trợ hợp tác, nếu có, chỉ bù giai đoạn đầu |
 | Dữ liệu | Nhận trong cuộc thanh tra, kiểm tra của cơ quan có thẩm quyền hoặc theo văn bản giao nhiệm vụ (điều kiện ở nguyên tắc hai), cùng nghĩa vụ bảo mật; dữ liệu người vay khử nhận dạng ở mức đủ cho kiểm toán |
 | Xử lý bất đồng | Doanh nghiệp phản đối qua cơ quan yêu cầu kiểm toán; bất đồng giữa các cơ quan đưa lên diễn đàn của nguyên tắc bốn |
 | Chỉ báo ba cấp | Như hàng hai của Bảng 12.3; với người vay: quyết định từ chối bị đảo khi xem xét lại, khiếu nại được giải quyết |
