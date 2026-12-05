@@ -191,6 +191,8 @@ tiết hoặc cả hai chấp nhận các thủ tục, phương tiện điều t
 **Ngoại ứng**: *externality* (chi phí hay lợi ích mà một hoạt động sản xuất, tiêu dùng hay giao
 dịch gây ra cho người ngoài cuộc và không được phản ánh trong giá; mục 1.4, 3.3, 4.2, 4.3)
 
+**Nguồn nguy hiểm cao độ**: *source of extreme danger* (Điều 601 Bộ luật Dân sự 2015; mục 11.5)
+
 **Người gác cổng**: *gatekeeper*
 
 **Người tránh chi phí rẻ nhất**: *cheapest cost avoider* (bên có thể tránh tổn thất với chi phí
@@ -213,6 +215,8 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 **Quản trị**: *governance*
 
 **Quản trị bằng thiết kế**: *governance by design*
+
+**Quản trị dữ liệu quan hệ**: *relational data governance* (Viljoen, 2021; mục 4.5, Kết luận mục 5)
 
 **Quản trị đa bên**: *multistakeholder governance*
 
@@ -285,6 +289,8 @@ dụng được xây dựng trên đó; NCTH 7.5.4, mục 7.6)
 **Thiên lệch tự động hóa**: *automation bias*
 
 **Thiết kế cấu trúc quản trị**: *governance design* (gần với *institutional design* trong các nghiên cứu đã có)
+
+**Thông báo và đồng ý**: *notice and consent* (mục 12.6)
 
 **Thử nghiệm có kiểm soát**: *regulatory sandbox*
 

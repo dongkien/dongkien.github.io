@@ -88,6 +88,10 @@ disclosure*. Princeton University Press. <https://doi.org/10.1515/9781400850389>
 Benkler, Y. (2006). *The wealth of networks: How social production transforms markets and
 freedom*. Yale University Press.
 
+Berg, T., Burg, V., Gombović, A., & Puri, M. (2020). On the rise of FinTechs: Credit scoring using
+digital footprints. *The Review of Financial Studies, 33*(7), 2845-2897.
+<https://doi.org/10.1093/rfs/hhz099>
+
 Bergemann, D., Bonatti, A., & Gan, T. (2022). The economics of social data. *The RAND Journal
 of Economics, 53*(2), 263-296. <https://doi.org/10.1111/1756-2171.12407>
 
@@ -583,6 +587,9 @@ information*. Harvard University Press. <https://doi.org/10.4159/harvard.9780674
 Peukert, C., Bechtold, S., Batikas, M., & Kretschmer, T. (2022). Regulatory spillovers and data
 governance: Evidence from the GDPR. *Marketing Science, 41*(4), 746-768.
 <https://doi.org/10.1287/mksc.2021.1339>
+
+Phelps, E. S. (1972). The statistical theory of racism and sexism. *American Economic Review,
+62*(4), 659-661.
 
 Pohle, J., & Thiel, T. (2020). Digital sovereignty. *Internet Policy Review, 9*(4).
 <https://doi.org/10.14763/2020.4.1532>
@@ -1202,6 +1209,9 @@ Costeja González*, vụ C-131/12, phán quyết ngày 13/5/2014.
 Tòa án Công lý Liên minh châu Âu. (2015). *Maximillian Schrems kiện Data Protection Commissioner*,
 vụ C-362/14, phán quyết ngày 6/10/2015, ECLI:EU:C:2015:650.
 
+Tòa án Công lý Liên minh châu Âu. (2016). *Eturas UAB và cộng sự kiện Lietuvos Respublikos
+konkurencijos taryba*, vụ C-74/14, phán quyết ngày 21/1/2016, ECLI:EU:C:2016:42.
+
 Tòa án Công lý Liên minh châu Âu. (2019). *Google LLC kiện CNIL*, vụ C-507/17, phán quyết ngày
 24/9/2019.
 
@@ -1476,6 +1486,8 @@ Ngân hàng Nhà nước Việt Nam. (không ghi năm). *Cơ chế thử nghiệ
 hàng* [trang công khai theo Nghị định số 94/2025/NĐ-CP, Điều 24; truy cập 17/11/2026].
 <https://sbv.gov.vn/vi/cơ-chế-thử-nghiệm-có-kiểm-soát-trong-lĩnh-vực-ngân-hàng>
 
+Ngân hàng Nhà nước Việt Nam. (2018). *Thông tư số 13/2018/TT-NHNN ngày 18/5/2018 quy định về hệ thống kiểm soát nội bộ của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài* (hiệu lực 1/1/2019; được sửa đổi, bổ sung bởi Thông tư số 40/2018/TT-NHNN và Thông tư số 09/2024/TT-NHNN; bị bãi bỏ từ 1/7/2026 bởi Thông tư số 83/2025/TT-NHNN) [đối chiếu trên bản đăng ở trang tra cứu caselaw.vn; chưa đối chiếu Công báo].
+
 Ngân hàng Nhà nước Việt Nam. (2023a). *Thông tư số 15/2023/TT-NHNN ngày 5/12/2023 quy định về hoạt
 động thông tin tín dụng của Ngân hàng Nhà nước Việt Nam* (hiệu lực 1/1/2025; sửa đổi, bổ sung bởi
 Thông tư số 46/2026/TT-NHNN ngày 9/9/2026, hiệu lực 1/11/2026).
@@ -1613,8 +1625,7 @@ Luật số 24/2026/QH16 ngày 24/8/2026, hiệu lực 1/3/2027, rồi bởi m�
 20/11/2026).
 
 Quốc hội. (2025k). *Luật Chuyển đổi số (Luật số 148/2025/QH15)*, thông qua 11/12/2025 (hiệu
-lực 1/7/2026; thay thế Luật Công nghệ thông tin số 67/2006/QH11) [đối chiếu trên bản đăng ở Cổng
-thông tin điện tử Sở Tư pháp Thành phố Hồ Chí Minh; chưa đối chiếu Công báo].
+lực 1/7/2026; thay thế Luật Công nghệ thông tin số 67/2006/QH11) [đối chiếu trên bản sao có chữ ký số đăng trên Cổng thông tin điện tử Chính phủ; chưa đối chiếu Công báo].
 
 Quốc hội. (2026a). *Luật Tiếp cận thông tin (Luật số 01/2026/QH16)*, thông qua 23/4/2026 (hiệu
 lực 1/9/2026; thay thế Luật Tiếp cận thông tin số 104/2016/QH13).
