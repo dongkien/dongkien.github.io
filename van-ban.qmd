@@ -12,18 +12,20 @@ quốc gia về văn bản pháp luật).
 
 *Văn bản pháp luật và số liệu trong sách được chốt đến ngày 30 tháng 11 năm 2026. Biến động pháp
 lý của tháng 11 được tra tới ngày 21 tháng 11; việc công bố các luật tháng 11 và tình trạng hiệu
-lực của các văn bản được tra lại ngày 2 tháng 12. Ở những chỗ thân bài ghi "tính đến tháng 9 năm 2026" hay "tính đến ngày 31 tháng 10 năm 2026", mốc ấy là thời điểm
-dữ kiện được kiểm tra lần cuối (Cách đọc cuốn sách). Ba luật Quốc hội thông qua trong tháng 11 năm
-2026 mà sách phân tích (luật sửa đổi Luật Cạnh tranh và ba luật khác, Luật An ninh dữ liệu, Luật
-Định danh và xác thực điện tử) chưa có hiệu lực tại mốc chốt, chưa có số hiệu và chưa đăng Công
-báo tới ngày 2/12/2026. Sách ghi chúng theo thông cáo báo chí của Kỳ họp thứ Hai và theo dự thảo:
-hai luật thông qua ngày 20/11 theo toàn văn dự thảo trình Quốc hội thông qua, luật thông qua ngày
-13/11 theo dự thảo lấy ý kiến tháng 6 năm 2026. Những luật khác của Kỳ họp thứ Hai có sửa hay thay
-văn bản sách dẫn không có dòng riêng ở mục A mà chỉ được ghi ở dòng của văn bản bị sửa, theo tin
-báo chí; luật nào đã biết mốc hiệu lực thì có thêm một dòng ở mục B. Phụ lục gom về một chỗ số
-hiệu, ngày ban hành, ngày có hiệu lực và tình trạng của những văn bản sách dẫn. Nhiều văn bản sẽ
-còn được sửa đổi, thay thế hoặc hướng dẫn thêm sau mốc chốt; trước khi dùng một phân tích của sách
-cho việc cụ thể, người đọc nên tra tình trạng hiện hành ở nguồn chính thức.*
+lực của các văn bản được tra lại ngày 2 tháng 12. Ở những chỗ thân bài ghi "tính đến tháng 9 năm
+2026" hay "tính đến ngày 31 tháng 10 năm 2026", mốc ấy là thời điểm dữ kiện được kiểm tra lần cuối
+(Cách đọc cuốn sách). Ba luật Quốc hội thông qua trong tháng 11 năm 2026 mà sách phân tích gồm:
+Luật An ninh dữ liệu; Luật Định danh và xác thực điện tử; một luật sửa đổi, bổ sung một số điều
+của bốn luật (Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi
+người tiêu dùng). Cả ba chưa có hiệu lực tại mốc chốt, chưa có số hiệu và chưa đăng Công báo tới
+ngày 2/12/2026. Sách ghi chúng theo thông cáo báo chí của Kỳ họp thứ Hai và theo dự thảo: hai luật
+thông qua ngày 20/11 theo toàn văn dự thảo trình Quốc hội thông qua, luật thông qua ngày 13/11
+theo dự thảo lấy ý kiến tháng 6 năm 2026. Những luật khác của Kỳ họp thứ Hai có sửa hay thay văn
+bản sách dẫn không có dòng riêng ở mục A mà chỉ được ghi ở dòng của văn bản bị sửa, theo tin báo
+chí; luật nào đã biết mốc hiệu lực thì có thêm một dòng ở mục B. Phụ lục gom về một chỗ số hiệu,
+ngày ban hành, ngày có hiệu lực và tình trạng của những văn bản sách dẫn. Nhiều văn bản sẽ còn
+được sửa đổi, thay thế hoặc hướng dẫn thêm sau mốc chốt; trước khi dùng một phân tích của sách cho
+việc cụ thể, người đọc nên tra tình trạng hiện hành ở nguồn chính thức.*
 
 *Quy ước. "Đang hiệu lực" nghĩa là đến mốc chốt sách không ghi nhận văn bản thay thế hay bãi bỏ,
 chứ không xác nhận rằng văn bản chưa từng được sửa. Dấu "-" ở cột ngày nghĩa là sách không nêu
@@ -238,9 +240,9 @@ C của danh mục tài liệu tham khảo.*
 
 ## D. Dữ kiện chưa đối chiếu với bản chính thức
 
-*Ngoài những dữ kiện ghi ở Phụ lục 2, mục E của sách (hai bản án trong nước chưa tìm được toàn văn, ba
-luật thông qua tháng 11 năm 2026), những văn bản và tài liệu sau cũng chưa được đối chiếu với bản chính thức, nên
-được viết theo mức chắc chắn của nguồn tốt nhất hiện có.*
+*Ngoài những dữ kiện ghi ở Phụ lục 2, mục E của sách (hai bản án trong nước chưa tìm được toàn
+văn, ba luật thông qua tháng 11 năm 2026), những văn bản và tài liệu sau cũng chưa được đối chiếu
+với bản chính thức, nên được viết theo mức chắc chắn của nguồn tốt nhất hiện có.*
 
 - Quy định của Tổng thống Indonesia số 27 năm 2026 (Peraturan Presiden 27/2026; riêng mức trần phí
   cho xe máy áp dụng từ ngày 1 tháng 7 năm 2026 thì dẫn theo thông cáo của Bộ Thư ký Nhà nước) và

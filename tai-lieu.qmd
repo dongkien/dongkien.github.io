@@ -948,13 +948,9 @@ Innovation Ver. 3; Study Group on New Governance Models in Society 5.0; công b�
 Ministry of Health Singapore. (2023, 9 tháng 2). *Singapore to exit acute phase of pandemic*
 [Thông cáo báo chí]. <https://www.moh.gov.sg/newsroom/singapore-to-exit-acute-phase-of-pandemic>
 
-
-
 Ministry of Home Affairs Singapore. (2021, 2 tháng 2). *COVID-19 (Temporary Measures) (Amendment)
 Bill: Wrap-up speech by Mr Desmond Tan, Minister of State* [Bài phát biểu tại Quốc hội].
 <https://www.mha.gov.sg/media\-room/newsroom/covid\-19\-\-temporary\-measures\-\-\-amendment\-\-bill\-\-\-wrap\-up\-speech\-by\-mr\-desmond\-tan\-minister\-of\-state\-ministry\-of\-home\-affairs\-and\-ministry\-of\-sustainability\-and\-the\-environment/>
-
-
 
 Ministry of Internal Affairs and Communications [MIC]. (2019). *AI utilization guidelines: Practical reference for AI utilization* (bản dịch tạm, 9/8/2019). <https://www.soumu.go.jp/main_content/000658284.pdf>
 
@@ -1041,8 +1037,6 @@ TraceTogether application* [Tờ thông tin].
 Smart Nation and Digital Government Office. (2021, 5 tháng 1). *Clarification on the usage of
 TraceTogether data (speech by Minister Vivian Balakrishnan)* [Bài phát biểu tại Quốc hội
 Singapore]. <https://www.mddi.gov.sg/newsroom/20210105/>
-
-
 
 Stigler Committee on Digital Platforms. (2019). *Final report*. Stigler Center, University of
 Chicago Booth School of Business.
@@ -1551,6 +1545,10 @@ Quốc hội. (2019). *Bộ luật Lao động (Luật số 45/2019/QH14)*, thô
 1/1/2021; sửa đổi, bổ sung một số lần; Quốc hội thông qua luật sửa đổi, bổ sung một số điều của Bộ
 luật này cùng bốn luật khác ngày 21/11/2026).
 
+Quốc hội. (2022). *Luật Kinh doanh bảo hiểm (Luật số 08/2022/QH15)*, thông qua 16/6/2022 (hiệu
+lực 1/1/2023; sửa đổi, bổ sung bởi Luật số 139/2025/QH15, hiệu lực 1/1/2026; đối chiếu trên văn
+bản hợp nhất số 31/VBHN-VPQH ngày 13/3/2026).
+
 Quốc hội. (2023a). *Luật Bảo vệ quyền lợi người tiêu dùng (Luật số 19/2023/QH15)*, thông qua
 20/6/2023 (hiệu lực 1/7/2024; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16,
 19 từ 1/7/2026; được sửa đổi, bổ sung bởi luật thông qua ngày 13/11/2026, chưa có hiệu lực).
@@ -1615,7 +1613,9 @@ Quốc hội. (2025j). *Luật Đầu tư (Luật số 143/2025/QH15)*, thông q
 Luật số 24/2026/QH16 ngày 24/8/2026, hiệu lực 1/3/2027, rồi bởi một luật thông qua ngày
 20/11/2026).
 
-Quốc hội. (2025k). *Luật Chuyển đổi số (Luật số 148/2025/QH15)*, thông qua 11/12/2025.
+Quốc hội. (2025k). *Luật Chuyển đổi số (Luật số 148/2025/QH15)*, thông qua 11/12/2025 (hiệu
+lực 1/7/2026; thay thế Luật Công nghệ thông tin số 67/2006/QH11) [đối chiếu trên bản đăng ở Cổng
+thông tin điện tử Sở Tư pháp Thành phố Hồ Chí Minh; chưa đối chiếu Công báo].
 
 Quốc hội. (2026a). *Luật Tiếp cận thông tin (Luật số 01/2026/QH16)*, thông qua 23/4/2026 (hiệu
 lực 1/9/2026; thay thế Luật Tiếp cận thông tin số 104/2016/QH13).
