@@ -218,6 +218,11 @@ platform power. *Comparative Political Studies, 53*(2), 288-318.
 Cunningham, C., Ederer, F., & Ma, S. (2021). Killer acquisitions. *Journal of Political
 Economy, 129*(3), 649-702. <https://doi.org/10.1086/712506>
 
+Degeling, M., Utz, C., Lentzsch, C., Hosseini, H., Schaub, F., & Holz, T. (2019). We value your
+privacy ... now take some cookies: Measuring the GDPR's impact on web privacy. Trong *Proceedings
+2019 Network and Distributed System Security Symposium*. Internet Society.
+<https://doi.org/10.14722/ndss.2019.23378>
+
 De Gregorio, G. (2022). *Digital constitutionalism in Europe: Reframing rights and powers in
 the algorithmic society*. Cambridge University Press. <https://doi.org/10.1017/9781009071215>
 
@@ -963,10 +968,6 @@ Ministry of Internal Affairs and Communications [MIC]. (2019). *AI utilization g
 
 National Association of Regulatory Utility Commissioners [NARUC]. (2021). *State approaches to intervenor compensation* [FTI Consulting soạn cho NARUC]. <https://www.eli.org/sites/default/files/files-general/Intervenor%20Compensation%20-%20NARUC%20State%20Approaches%20to%20Intervenor%20Compensation.pdf>
 
-National Institute of Standards and Technology [NIST]. (2019). *U.S. leadership in AI: A plan
-for federal engagement in developing technical standards and related tools*. U.S. Department of
-Commerce.
-
 National Institute of Standards and Technology [NIST]. (2023). *Artificial intelligence risk
 management framework (AI RMF 1.0)* (NIST AI 100-1). U.S. Department of Commerce.
 <https://doi.org/10.6028/NIST.AI.100-1>
@@ -1528,8 +1529,8 @@ thống đã vận hành trước đó phải tuân thủ từ 1/3/2027).
 Ngân hàng Nhà nước Việt Nam. (2026d). *Văn bản hợp nhất số 119/2026/VBHN-NĐ-NHNN ngày 12/11/2026 Nghị định quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng* [hợp nhất Nghị định số 94/2025/NĐ-CP và Nghị định số 382/2026/NĐ-CP]. <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/119-vbhn-nhnn.signed.pdf>
 
 Quốc hội. (2012). *Luật Xử lý vi phạm hành chính (Luật số 15/2012/QH13)*, thông qua 20/6/2012
-(hiệu lực 1/7/2013; sửa đổi, bổ sung nhiều lần, gần nhất năm 2025, theo văn bản hợp nhất số
-171/2026/VBHN-LQ-VPQH).
+(hiệu lực 1/7/2013; sửa đổi, bổ sung nhiều lần, gần nhất bằng Luật số 11/2026/QH16, theo văn bản
+hợp nhất số 171/2026/VBHN-LQ-VPQH).
 
 Quốc hội. (2013). *Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013* (sửa đổi, bổ sung
 theo Nghị quyết số 203/2025/QH15 ngày 16/6/2025).
@@ -1694,6 +1695,10 @@ dùng: Những điểm mới đáng chú ý. *Báo Công Thương điện tử*.
 Báo Đầu tư. (2022, 21 tháng 4). Chặn núp bóng P2P Lending. *Báo Đầu tư điện tử*.
 <https://baodautu.vn/chan-nup-bong-p2p-lending-d164277.html>
 
+Báo Đầu tư. (2026, 15 tháng 6). Vinaphone và Viettel khóa SIM 1 chiều với 8 triệu thuê bao chưa
+xác thực. *Báo Đầu tư điện tử*.
+<https://baodautu.vn/vinaphone-va-viettel-khoa-sim-1-chieu-voi-8-trieu-thue-bao-chua-xac-thuc-d620556.html>
+
 Báo Đấu thầu. (2026, 7 tháng 10). Nới điều kiện, đơn giản hồ sơ tham gia cơ chế thử nghiệm
 Fintech. *Báo Đấu thầu*.
 <https://baodauthau.vn/noi-dieu-kien-don-gian-ho-so-tham-gia-co-che-thu-nghiem-fintech-post209312.html>
@@ -1756,6 +1761,10 @@ Larson, J., Mattu, S., Kirchner, L., & Angwin, J. (2016, 23 tháng 5). How we an
 recidivism algorithm. *ProPublica*.
 <https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm>
 
+Johari, A. (2017, 16 tháng 10). Denied food because she did not have Aadhaar-linked ration card,
+Jharkhand girl dies of starvation. *Scroll.in*.
+<https://scroll.in/article/854225/denied-food-because-she-did-not-have-aadhaar-linked-ration-card-jharkhand-girl-dies-of-starvation>
+
 Luật sư Việt Nam. (2026a, 13 tháng 10). Lãnh đạo GSM: Gần 100% "bác tài Xanh" được bảo hiểm tích
 lũy để bảo vệ... *Tạp chí Luật sư Việt Nam điện tử*.
 <https://lsvn.vn/lanh-dao-gsm-gan-100-bac-tai-xanh-duoc-bao-hiem-tich-luy-de-bao-ve-a180841.html>
@@ -1795,10 +1804,6 @@ Sài Gòn Giải Phóng. (2026, 24 tháng 6). Gỡ bỏ hơn 94% nội dung xấ
 giới. *Sài Gòn Giải Phóng Online*.
 <https://www.sggp.org.vn/go-bo-hon-94-noi-dung-xau-doc-tren-nen-tang-xuyen-bien-gioi-post858921.html>
 
-Scroll.in. (2017, 16 tháng 10). Denied food because she did not have Aadhaar-linked ration card,
-Jharkhand girl dies of starvation. *Scroll.in*.
-<https://scroll.in/article/854225/denied-food-because-she-did-not-have-aadhaar-linked-ration-card-jharkhand-girl-dies-of-starvation>
-
 Tạp chí Công Thương. (2019, 19 tháng 6). Hội đồng Cạnh tranh: Vụ Grab mua lại Uber không vi phạm
 Luật Cạnh tranh. *Tạp chí Công Thương*.
 <https://tapchicongthuong.vn/hoi-dong-canh-tranh-\-vu-grab-mua-lai-uber-khong-vi-pham-luat-canh-tranh-63332.htm>
@@ -1819,6 +1824,9 @@ Thị trường Tài chính Tiền tệ. (2025, 4 tháng 10). 128,9 triệu hồ
 Thu Giang. (2025, 22 tháng 12). Hoàn thiện hệ thống tiêu chuẩn, dẫn dắt phát triển AI và bảo đảm
 an ninh mạng. *Báo Điện tử Chính phủ*.
 <https://baochinhphu.vn/hoan-thien-he-thong-tieu-chuan-dan-dat-phat-trien-ai-va-bao-dam-an-ninh-mang-102251220184226554.htm>
+
+Tiền Phong. (2026, 15 tháng 6). Hơn 5 triệu thuê bao Viettel đã bị chặn một chiều. *Báo Tiền
+Phong*. <https://tienphong.vn/hon-5-trieu-thue-bao-viettel-da-bi-chan-mot-chieu-post1851417.tpo>
 
 Tuổi Trẻ. (2023a, 16 tháng 3). Phạt tù 8 bị cáo trong vụ bán dữ liệu thông tin cá nhân. *Tuổi Trẻ
 Online*.
