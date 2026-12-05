@@ -33,18 +33,19 @@ số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ s
 được đặt ra từ đầu, trước khi biết kết quả. *Dấu hiệu bốn*, có báo cáo đánh giá công khai khi đợt
 thử nghiệm kết thúc, nêu cả những gì không đạt. *Dấu hiệu năm*, có kịch bản thoát và cơ sở pháp lý
 rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi thời hạn hết: chuyển thành khung chính
-thức, gia hạn theo điều kiện nào, hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới,
+thức, gia hạn theo điều kiện nào hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới,
 thiếu lối ra định trước thì sandbox khó tạo ra thay đổi nào, dù kéo dài bao lâu.
 
-Chỉ số đặt trước ngăn việc chọn thước đo sau khi đã thấy kết quả, một điều kiện tối thiểu để tin
-vào kết luận đánh giá; tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng và tính hợp pháp
-(Ranchordás, 2021). Với kịch bản thoát, OECD (2025b) khuyến cáo rà soát cơ sở pháp lý ngay ở bước
-thiết kế.
+Chỉ số đặt trước ngăn việc chọn thước đo sau khi đã thấy kết quả, tức là bảo đảm điều kiện tối
+thiểu để tin vào kết luận đánh giá. Còn tiêu chí công bố trước là đòi hỏi của nguyên tắc bình đẳng
+và tính hợp pháp (Ranchordás, 2021). Với kịch bản thoát, OECD (2025b) khuyến cáo rà soát cơ sở
+pháp lý ngay ở bước thiết kế.
 
-Bản thân các dấu hiệu này không đo được cơ chế có thực chất hay không: một cơ chế đủ cả năm vẫn có
-thể công bố số liệu đúng hạn mà không dùng chúng để sửa quy định. Muốn phân biệt thực chất với hình
-thức thì cần thêm một bước đánh giá kết quả độc lập: đối chiếu số liệu công bố với dữ liệu gốc, xem
-bài học của đợt thử có dẫn tới thay đổi quy định và người dùng có được bảo vệ hay không.
+Bản thân các dấu hiệu này không đo được cơ chế có thực chất hay không: một cơ chế đủ cả năm dấu
+hiệu vẫn có thể công bố số liệu đúng hạn mà không dùng số liệu ấy để sửa quy định. Muốn phân biệt
+thực chất với hình thức thì cần thêm một bước đánh giá kết quả độc lập: đối chiếu số liệu công bố
+với dữ liệu gốc, xem bài học của đợt thử có dẫn tới thay đổi quy định và người dùng có được bảo vệ
+hay không.
 
 ## Phép tách bốn trạng thái (mục 12.2)
 
@@ -66,16 +67,16 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 | Cơ chế | Hình thức hiện ra ở đâu | Mục | Hướng chữa |
 |----------------------|------------------------------------------|------------|----------------------------|
 | Thiếu kênh phát hiện | Cho vay ngang hàng trước Nghị định 94/2025: có quy tắc, không có nghĩa vụ báo cáo dư nợ hay cơ quan được giao theo dõi | 2.1, NCTH 2.5.1 | Nghĩa vụ báo cáo, cơ quan theo dõi |
-| Thủ tục bảo vệ quyền thành mẫu | Lý do gỡ nội dung trong cơ sở dữ liệu DSA điền gần như bằng một câu mẫu | NCTH 3.5.3 | Người ngoài được hỏi và được trả lời |
+| Thủ tục bảo vệ quyền thành mẫu | Lý do gỡ nội dung trong cơ sở dữ liệu DSA gần như chỉ được điền bằng một câu mẫu | NCTH 3.5.3 | Người ngoài được hỏi và được trả lời |
 | Đồng ý thay cho quyền | Chuyển giao dữ liệu cá nhân, kể cả có thu phí, không bị coi là mua bán khi luật cho phép; cửa rộng nhất là sự đồng ý | 4.1, 4.3 | Giới hạn mục đích, đánh giá tác động, đại diện cho nhóm |
 | Chữ ký thay giám sát | Phê duyệt "độc lập" đưa hệ thống tín dụng ra khỏi Danh mục rủi ro cao mà văn bản không nói ai kiểm tra tính độc lập | 5.1, NCTH 5.5.1, 5.5.4 | Tiêu chí đo được cho giám sát của con người; trách nhiệm theo khả năng kiểm soát rủi ro |
-| Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi pháp nhân, vụ Meta ở câu hỏi còn độc quyền không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu thông báo, tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
+| Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi pháp nhân, vụ Meta ở câu hỏi Meta còn giữ vị thế độc quyền hay không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu thông báo, tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
 | Kiến trúc đi trước luật | Aadhaar: luật đến sau kiến trúc; đếm lần xác thực, không đếm người bị bỏ lại | NCTH 7.5.1 | Đặt yêu cầu cho kiến trúc từ bản vẽ |
-| Thử nghiệm không công bố kết quả | Sandbox ngân hàng công bố số hồ sơ, chưa phải công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
+| Thử nghiệm không công bố kết quả | Sandbox ngân hàng mới công bố số hồ sơ, chưa công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
 | Quyền gỡ không kèm nghĩa vụ khôi phục | Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm | NCTH 9.5.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
 | Khoảng giữa các luật | Hai phép phân loại rủi ro (từ 1/7/2027 có thể là ba) cho cùng một hệ thống AI; văn bản gộp hồ sơ, chưa nối kết quả | 10.3, NCTH 10.4.4 | Tầng điều phối kỹ thuật thường trực, trung lập |
 | Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ, tự báo cáo sự cố | 11.1, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng |
-| Thước đo đếm đầu ra | Chỉ số cải cách hành chính chấm kế hoạch văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến | 12.2, 12.3 | Đo kết quả đã kiểm chứng |
+| Thước đo đếm đầu ra | Chỉ số cải cách hành chính chấm kế hoạch văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến | 12.3 | Đo kết quả đã kiểm chứng |
 
 : Bảng 12.1. Các cơ chế sinh cấu trúc quản trị hình thức. Nguồn: tác giả tổng hợp từ các chương.
 
@@ -84,15 +85,16 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 | Nguyên tắc | Chủ thể và căn cứ hiện có | Phần cần sửa văn bản và nguồn lực tối thiểu | Dấu hiệu phải dừng hoặc điều chỉnh |
 |--------------|------------------------|------------------------|--------------------|
 | Một. Năng lực thực thi trong lập pháp | Cơ quan chủ trì soạn thảo; hồ sơ đánh giá tác động chính sách | Mục bắt buộc về cách kiểm chứng nghĩa vụ mới; nhân lực phân tích dữ liệu | Nghĩa vụ mới ban hành mà không có kế hoạch kiểm chứng |
-| Hai. Hai trụ yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Quyết định giao nhiệm vụ cho một đơn vị sẵn có hoặc điều khoản trong nghị định hướng dẫn Luật 134, kèm căn cứ tiếp cận hồ sơ, quy chế tài trợ và xung đột lợi ích; nhóm nhỏ chuyên gia dùng chung | Thiết chế sống bằng phí theo từng vụ hoặc ghế bên yếu thế bỏ trống |
+| Hai. Hai trụ yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Quyết định giao nhiệm vụ cho một đơn vị sẵn có hoặc điều khoản trong nghị định hướng dẫn Luật 134, kèm căn cứ tiếp cận hồ sơ, quy chế tài trợ và xung đột lợi ích, cách chi cho ghế bên yếu thế; nhóm nhỏ chuyên gia dùng chung cho bốn nơi giám sát, kinh phí từ nhiệm vụ chi sẵn có (tài trợ hợp tác chỉ bù giai đoạn đầu) | Thiết chế sống bằng phí theo từng vụ hoặc ghế bên yếu thế bỏ trống |
 | Ba. Trình tự ở tầng thực thi | Thủ tướng (Danh mục); Bộ Khoa học và Công nghệ (Nghị định 142/2026) | Không cần sửa luật: điều chỉnh Danh mục hệ thống phải chứng nhận và hướng dẫn đánh giá; đủ tổ chức đánh giá | Danh mục mở nhanh hơn năng lực đánh giá hoặc giữ hẹp khi sự cố ngoài danh mục tăng |
 | Bốn. Điều phối thường trực | Chính phủ, Thủ tướng (Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025 | Quy chế phối hợp liên bộ ở cấp kỹ thuật (chẳng hạn bằng quyết định của Thủ tướng), ra hướng dẫn chung mà các bộ cam kết áp dụng; ràng buộc doanh nghiệp thì qua nghị định, thông tư; thư ký giao cho đơn vị sẵn có không vận hành hệ thống dữ liệu, cán bộ kiêm nhiệm | Họp mà không ra hướng dẫn hoặc thành thêm một tầng xin ý kiến |
 | Năm. Đổi thước đo đánh giá cơ quan | Bộ Nội vụ (Quyết định 1187/QĐ-BNV); Bộ Công an với các đơn vị của mình; Thủ tướng (Công điện 36, Quyết định 1205) | Không cần sửa luật: vài chỉ báo kết quả trung gian, trọng số vừa phải, một phần đánh giá bằng phán đoán | Điểm chỉ báo mới tăng nhanh mà vi phạm sâu trong hệ thống vẫn không bị phát hiện |
 
 : Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là
 giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4
-và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4, riêng hàng ba còn dựa vào
-khoản 4 Điều 13 Nghị định 142/2026.
+và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4; hàng một dựa vào khoản 2
+Điều 29 Luật Ban hành văn bản quy phạm pháp luật 2025 (Quốc hội, 2025a; luật thay thế có hiệu lực
+từ ngày 1 tháng 3 năm 2027), hàng ba còn dựa vào khoản 4 Điều 13 Nghị định 142/2026.
 
 ## Phiếu rà dự thảo (Phụ lục 5 của sách)
 
@@ -107,7 +109,8 @@ biết văn bản sai. Những câu rút từ Bảng 12.2 dựa trên giả thuy
 ### A. Xác định vấn đề và đánh giá tác động chính sách
 
 1. Ai sẽ kiểm chứng thông tin tự khai báo của bên bị điều tiết, ai điều phối khi văn bản này va
-   chạm với văn bản khác và cơ quan quản lý đang được đo bằng thước đo nào? (Lời nói đầu)
+   chạm với văn bản khác và cơ quan quản lý đang được đo bằng thước đo nào? (Dẫn nhập, mục 1;
+   mục 11.7; mục 12.3)
 2. Trước khi hỏi cần sửa văn bản nào, đã xác định ai đang thật sự đặt ra quy tắc mà người bị điều
    chỉnh phải theo chưa? (mục 1.2)
 3. Với cơ chế hiện hành, vấn đề đang ở trạng thái nào trong bốn trạng thái: thiết kế thiếu, chưa đủ
@@ -200,21 +203,22 @@ của Hiến pháp 2013 về hạn chế quyền con người, quyền công dâ
    quan, nhất là việc kiểm chứng tuân thủ, không được chỉ báo ấy đo? (mục 12.3)
 8. Một bộ tiêu chí đánh giá cơ quan có làm cho kết quả thực tế quan sát được với chi phí thấp hơn
    không, chứ không chỉ là tiêu chí có đủ chặt hay không? (mục 12.3)
+9. Mỗi điều khoản xử phạt đã có một nghĩa vụ gốc tương ứng ở luật hay ở văn bản được luật giao
+   quy định chưa? (mục 3.4)
+10. Khi viết ngoại lệ cho một lệnh cấm, người soạn đã chọn có chủ ý giữa chữ "luật" và chữ "pháp
+    luật" chưa, biết rằng chữ sau có thể cho cả văn bản dưới luật mở ngoại lệ? (mục 7.6)
+11. Văn bản được dẫn chiếu tới có còn hiệu lực vào ngày dự thảo dự kiến có hiệu lực không?
+    (NCTH 9.5.3)
 
 ### E. Ban hành và theo dõi thi hành
 
-Với E1 và E4 đến E8, trả lời "có" mới là chỗ cần xem lại.
-
-1. Có nghĩa vụ mới nào được ban hành mà chưa kèm kế hoạch kiểm chứng không? (mục 12.4; Bảng 12.2)
+1. Mọi nghĩa vụ mới được ban hành đều đã kèm kế hoạch kiểm chứng chưa? (mục 12.4; Bảng 12.2)
 2. Việc theo dõi có đo kết quả thực tế, như hành vi có đổi không và quyền có được bảo vệ thật
    không, hay chỉ đếm số văn bản, số hồ sơ? (mục 12.2; Bảng 12.1)
-3. Số liệu công bố có được đối chiếu với dữ liệu gốc không và bài học của đợt thử có dẫn tới thay
-   đổi quy định không? (mục 8.11)
-4. Ngoại lệ thử nghiệm có được gia hạn mà không có đánh giá công khai không? (mục 12.4)
-5. Thiết chế kiểm toán hay đánh giá có sống bằng phí theo từng vụ việc không? (mục 12.4; Bảng 12.2)
-6. Danh mục hệ thống phải chứng nhận có mở nhanh hơn năng lực đánh giá hay bị giữ hẹp trong khi sự
-   cố ngoài danh mục tăng không? (mục 12.4; Bảng 12.2)
-7. Cơ chế phối hợp có họp mà không ra hướng dẫn hay trở thành thêm một tầng xin ý kiến không?
-   (mục 12.4; Bảng 12.2)
-8. Điểm chỉ báo mới có tăng nhanh trong khi vi phạm sâu trong hệ thống vẫn không bị phát hiện
+3. Số liệu công bố có được đối chiếu với dữ liệu gốc không và bài học của đợt thử nghiệm có dẫn
+   tới thay đổi quy định không? (mục 8.11)
+4. Mỗi lần gia hạn ngoại lệ thử nghiệm có dựa trên một đánh giá công khai không? (mục 12.4)
+5. Thiết chế kiểm toán hay đánh giá có nguồn kinh phí đứng độc lập với phí thu theo từng vụ việc
    không? (mục 12.4; Bảng 12.2)
+6. Danh mục hệ thống phải chứng nhận có được mở rộng vừa với năng lực đánh giá và có được điều
+   chỉnh khi sự cố ngoài danh mục tăng không? (mục 12.4; Bảng 12.2)

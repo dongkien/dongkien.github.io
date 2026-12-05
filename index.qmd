@@ -11,7 +11,7 @@ của Việt Nam còn được sửa đổi, thay thế và hướng dẫn thêm
 
 - [Tình trạng văn bản](van-ban.qmd): số hiệu, ngày hiệu lực và tình trạng của các văn bản sách dẫn.
 - [Cập nhật và đính chính](cap-nhat.qmd): thay đổi pháp lý sau mốc chốt và ảnh hưởng tới từng mục của sách.
-- [Công cụ rà dự thảo](cong-cu.qmd): phiếu rà dự thảo 46 câu hỏi (Phụ lục 5), năm dấu hiệu kiểm tra từ bên ngoài, phép tách bốn trạng thái, các cơ chế sinh cấu trúc quản trị hình thức.
+- [Công cụ rà dự thảo](cong-cu.qmd): phiếu rà dự thảo 47 câu hỏi (Phụ lục 5), năm dấu hiệu kiểm tra từ bên ngoài, phép tách bốn trạng thái, các cơ chế sinh cấu trúc quản trị hình thức.
 - [Hai kịch bản phân tích bổ sung](kich-ban.qmd): bản đầy đủ của Phụ lục 3, mục A và B.
 - [Thuật ngữ Việt - Anh](thuat-ngu.qmd) và [Tài liệu tham khảo](tai-lieu.qmd).
 
@@ -21,7 +21,7 @@ của Việt Nam còn được sửa đổi, thay thế và hướng dẫn thêm
 
 Sách viết cho chuyên viên soạn thảo chính sách ở các bộ, ngành. Sách cũng dành cho các nhà nghiên cứu chính sách công, luật và kinh tế số muốn dùng lại khung phân tích hoặc thử bác bỏ các mệnh đề của sách. Học viên cao học, nghiên cứu sinh cần một lập luận đi một mạch từ lý thuyết điều tiết tới trường hợp Việt Nam cũng có thể dùng sách.
 
-Nếu trước một đạo luật số mới, người đọc hỏi ngay ai kiểm chứng thông tin tự khai báo của bên bị điều tiết, ai điều phối khi luật này va chạm với luật khác và cơ quan quản lý đang được đo bằng thước đo nào, thì cuốn sách đã làm tròn việc của mình.
+Nếu trước một đạo luật số mới, người đọc hỏi ngay ai kiểm chứng thông tin tự khai báo của bên bị điều tiết, ai điều phối khi luật này va chạm với luật khác, cơ quan quản lý đang được đo bằng thước đo nào, thì cuốn sách đã làm tròn việc của mình.
 
 ## Mục lục
 

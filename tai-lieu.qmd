@@ -1507,6 +1507,10 @@ thống đã vận hành trước đó phải tuân thủ từ 1/3/2027).
 
 Ngân hàng Nhà nước Việt Nam. (2026d). *Văn bản hợp nhất số 119/2026/VBHN-NĐ-NHNN ngày 12/11/2026 Nghị định quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng* [hợp nhất Nghị định số 94/2025/NĐ-CP và Nghị định số 382/2026/NĐ-CP]. <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/119-vbhn-nhnn.signed.pdf>
 
+Quốc hội. (2012). *Luật Xử lý vi phạm hành chính (Luật số 15/2012/QH13)*, thông qua 20/6/2012
+(hiệu lực 1/7/2013; sửa đổi, bổ sung nhiều lần, gần nhất năm 2025, theo văn bản hợp nhất số
+171/2026/VBHN-LQ-VPQH).
+
 Quốc hội. (2013). *Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013* (sửa đổi, bổ sung
 theo Nghị quyết số 203/2025/QH15 ngày 16/6/2025).
 
@@ -1515,6 +1519,10 @@ Quốc hội. (2015a). *Bộ luật Dân sự (Luật số 91/2015/QH13)*, thôn
 
 Quốc hội. (2015b). *Bộ luật Tố tụng dân sự (Luật số 92/2015/QH13)*, thông qua 25/11/2015 (hiệu lực
 1/7/2016; sửa đổi, bổ sung bởi Luật số 85/2025/QH15, hiệu lực 1/7/2025).
+
+Quốc hội. (2015c). *Luật Tố tụng hành chính (Luật số 93/2015/QH13)*, thông qua 25/11/2015 (hiệu
+lực 1/7/2016; sửa đổi, bổ sung bởi Luật số 55/2019/QH14, Luật số 34/2024/QH15 và Luật số
+85/2025/QH15).
 
 Quốc hội. (2018a). *Luật Cạnh tranh (Luật số 23/2018/QH14)*, thông qua 12/6/2018 (hiệu lực
 1/7/2019; được sửa đổi, bổ sung bởi luật Quốc hội thông qua ngày 13/11/2026, hiệu lực 1/7/2027).
@@ -1546,10 +1554,13 @@ Quốc hội. (2023e). *Nghị quyết số 107/2023/QH15 ngày 29/11/2023 về 
 doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu* (hiệu lực 1/1/2024; áp dụng
 từ năm tài chính 2024).
 
-Quốc hội. (2024a). *Luật Bảo hiểm xã hội (Luật số 41/2024/QH15)*, thông qua 29/6/2024 (hiệu lực
+Quốc hội. (2024a). *Luật Các tổ chức tín dụng (Luật số 32/2024/QH15)*, thông qua 18/1/2024 (hiệu
+lực 1/7/2024; sửa đổi, bổ sung bởi Luật số 43/2024/QH15 và Luật số 96/2025/QH15).
+
+Quốc hội. (2024b). *Luật Bảo hiểm xã hội (Luật số 41/2024/QH15)*, thông qua 29/6/2024 (hiệu lực
 1/7/2025; được sửa đổi, bổ sung bởi luật thông qua ngày 21/11/2026).
 
-Quốc hội. (2024b). *Luật Dữ liệu (Luật số 60/2024/QH15)*, thông qua 30/11/2024 (hiệu lực 1/7/2025;
+Quốc hội. (2024c). *Luật Dữ liệu (Luật số 60/2024/QH15)*, thông qua 30/11/2024 (hiệu lực 1/7/2025;
 Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 25, 33, 39, 43 từ 1/7/2026; Luật An
 ninh dữ liệu thông qua ngày 20/11/2026 sửa một số điều từ 1/7/2027).
 
@@ -1592,12 +1603,15 @@ Luật số 24/2026/QH16 ngày 24/8/2026, hiệu lực 1/3/2027, rồi bởi m�
 
 Quốc hội. (2025k). *Luật Chuyển đổi số (Luật số 148/2025/QH15)*, thông qua 11/12/2025.
 
-Quốc hội. (2026a). *Luật An ninh dữ liệu*, thông qua 20/11/2026 (6 chương, 28 điều; hiệu lực
+Quốc hội. (2026a). *Luật Tiếp cận thông tin (Luật số 01/2026/QH16)*, thông qua 23/4/2026 (hiệu
+lực 1/9/2026; thay thế Luật Tiếp cận thông tin số 104/2016/QH13).
+
+Quốc hội. (2026b). *Luật An ninh dữ liệu*, thông qua 20/11/2026 (6 chương, 28 điều; hiệu lực
 1/7/2027; số hiệu chưa công bố tới 30/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông
 qua, lần dự thảo 4).
 <https://duthaoonline.quochoi.vn/dt/luat-an-ninh-du-lieu/260720143159628016/nav-home>
 
-Quốc hội. (2026b). *Luật Định danh và xác thực điện tử*, thông qua 20/11/2026 (7 chương, 45 điều;
+Quốc hội. (2026c). *Luật Định danh và xác thực điện tử*, thông qua 20/11/2026 (7 chương, 45 điều;
 hiệu lực 1/7/2027, riêng việc cấp chứng thư chữ ký số công cộng qua cơ quan quản lý định danh quốc
 gia từ 1/3/2027; số hiệu chưa công bố tới 30/11/2026; sách dẫn theo toàn văn dự thảo trình Quốc
 hội thông qua, lần dự thảo 4).

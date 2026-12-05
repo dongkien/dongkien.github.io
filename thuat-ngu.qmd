@@ -14,7 +14,8 @@ công cụ mà nhà nước có thể dùng để chủ động đặt yêu cầ
 
 **Bắt chước đồng dạng**: *isomorphic mimicry* (bộ máy mang hình thức của một nhà nước có năng lực mà không làm được chức năng tương ứng; Pritchett và cộng sự, 2013; Dẫn nhập mục 4)
 
-**Bất định chiến lược**: *strategic uncertainty* (khi không ai biết trước lời giải đúng; Sabel và Zeitlin, 2010; mục 12.6)
+**Bất định chiến lược**: *strategic uncertainty* (tình trạng không ai biết trước lời giải đúng;
+Sabel và Zeitlin, 2010; mục 12.6)
 
 **Bẫy năng lực**: *capability trap* (trạng thái tự duy trì trong đó năng lực thực thi của bộ máy
 đứng yên hoặc sa sút suốt nhiều năm dù cải cách vẫn diễn ra; bắt chước đồng dạng là một cơ chế dẫn
@@ -59,8 +60,6 @@ tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017
 **Chuẩn mực xã hội**: *social norms* (một trong bốn phương thức điều tiết của Lessig, phương thức
 duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mục 2.4)
 
-**Có thể tiên liệu**: *predictability* (mục 3.2)
-
 **Con người trong vòng lặp**: *human-in-the-loop*
 
 **Công nghệ pháp quy**: *regtech*
@@ -83,7 +82,8 @@ duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mụ
 
 **Đa kết nối**: *multi-homing*
 
-**Đa nhiệm vụ**: *multitask* (mô hình trong đó thưởng mạnh cho phần việc đo được sẽ kéo sự chú ý khỏi phần không đo được; Holmstrom và Milgrom, 1991; mục 12.3)
+**Đa nhiệm vụ**: *multitask* (mô hình trong đó thưởng mạnh cho phần việc đo được sẽ khiến người
+làm lơ là phần không đo được; Holmstrom và Milgrom, 1991; mục 12.3)
 
 **Điểm nghẽn**: *bottleneck* (mục 12.3)
 
@@ -176,9 +176,9 @@ tăng theo số người dùng, ở cùng phía hay ở phía bên kia của n�
 
 **Năng lực nhà nước**: *state capacity*
 
-**Nghi thức hóa điều tiết**: *regulatory ritualism* (cơ quan điều tiết hay bên bị điều tiết, có
-khi cả hai, chấp nhận các thủ tục, phương tiện điều tiết đã được thể chế hóa mà không còn chú ý
-tới mục tiêu chúng phục vụ; Braithwaite và cộng sự, 2007; Dẫn nhập mục 4)
+**Nghi thức hóa điều tiết**: *regulatory ritualism* (tình trạng cơ quan điều tiết, bên bị điều
+tiết hoặc cả hai chấp nhận các thủ tục, phương tiện điều tiết đã được thể chế hóa mà không còn chú
+ý tới mục tiêu chúng phục vụ; Braithwaite và cộng sự, 2007; Dẫn nhập mục 4)
 
 **Ngoại ứng**: *externality* (chi phí hay lợi ích mà một hoạt động sản xuất, tiêu dùng hay giao
 dịch gây ra cho người ngoài cuộc và không được phản ánh trong giá; mục 1.4, 3.3, 4.2, 4.3)
@@ -190,7 +190,9 @@ thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Cal
 
 **Nhà quản trị mới**: *the new governors*
 
-**Nút cổ chai cạnh tranh**: *competitive bottleneck* (cấu hình thị trường hai mặt trong đó một phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, nên mỗi nền tảng giữ độc quyền cục bộ đối với quyền tiếp cận phía thứ nhất; Armstrong, 2006; NCTH 6.5.4)
+**Nút cổ chai cạnh tranh**: *competitive bottleneck* (cấu hình thị trường hai phía trong đó một
+phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, nên mỗi nền tảng giữ độc quyền cục bộ
+đối với quyền tiếp cận phía thứ nhất; Armstrong, 2006; NCTH 6.5.4)
 
 **Phình mục đích**: *function creep*
 
@@ -228,7 +230,8 @@ thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Cal
 
 **Quyền được lãng quên**: *right to be forgotten*
 
-**Quyền lực phân tán**: *polyarchic distribution of power* (khi không chủ thể nào đủ sức áp đặt lời giải của mình lên các bên còn lại; Sabel và Zeitlin, 2010; mục 12.6)
+**Quyền lực phân tán**: *polyarchic distribution of power* (tình trạng không chủ thể nào đủ sức áp
+đặt lời giải của mình lên các bên còn lại; Sabel và Zeitlin, 2010; mục 12.6)
 
 **Riêng tư sai biệt**: *differential privacy*
 
@@ -257,7 +260,7 @@ thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Cal
 **Tài sản mã hóa**: *crypto-assets*
 
 **Tầng nền**: *rails* (lớp hạ tầng dùng chung, như giao diện thanh toán hợp nhất UPI, mà các ứng
-dụng xây lên trên; NCTH 7.5.4, mục 7.6)
+dụng được xây dựng trên đó; NCTH 7.5.4, mục 7.6)
 
 **Thái độ thiết kế**: *design attitude*
 
@@ -278,10 +281,12 @@ dụng xây lên trên; NCTH 7.5.4, mục 7.6)
 **Thử nghiệm có kiểm soát**: *regulatory sandbox*
 
 **Thực thi có chọn lọc**: *selective enforcement* (cách giải thích cạnh tranh với giả thuyết thước
-đo; cách giải thích này dự báo cường độ kiểm tra chênh nhau nhiều giữa các doanh nghiệp cùng
-ngành, cùng quy mô, đồng thời không đổi khi bộ tiêu chí đổi; mục 12.3)
+đo; theo cách giải thích này, cường độ kiểm tra chênh nhau nhiều giữa các doanh nghiệp cùng ngành
+và cùng quy mô nhưng không đổi khi bộ tiêu chí đổi; mục 12.3)
 
 **Tính bất định**: *uncertainty*
+
+**Tính có thể tiên liệu**: *predictability* (mục 3.2)
 
 **Tính giải thích được**: *explainability*
 

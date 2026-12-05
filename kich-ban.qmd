@@ -11,12 +11,11 @@ không gắn với doanh nghiệp hay cơ quan nào. Trích dẫn tác giả-nă
 
 Đòn bẩy *thị trường* là đòn bẩy ít được dùng nhất để khuyến khích tuân thủ trong các văn bản
 Chương 10 phân tích. Kịch bản này bàn cách biến tuân thủ từ chi phí thành lợi thế cạnh tranh. Ít
-nhất ở thị trường Mỹ, Kelly D. Martin,
-Abhishek Borah và Robert W. Palmatier (2017) cho thấy cảm giác dễ tổn thương về dữ liệu của khách
-hàng làm giảm kết quả kinh doanh, nhất là khi có sự cố, còn minh bạch và quyền kiểm soát trao cho
-khách hàng thì làm dịu tác động ấy. Luật đặt mức sàn; thị trường kéo hành vi lên trên sàn ở những
-phân khúc mà người mua so sánh được chất lượng bảo vệ dữ liệu, như khách hàng doanh nghiệp và khu
-vực công.
+nhất ở thị trường Mỹ, Kelly D. Martin, Abhishek Borah và Robert W. Palmatier (2017) cho thấy cảm
+giác dễ tổn thương về dữ liệu của khách hàng làm giảm kết quả kinh doanh, nhất là khi có sự cố,
+còn minh bạch và quyền kiểm soát trao cho khách hàng thì làm dịu tác động ấy. Luật đặt mức sàn;
+thị trường kéo hành vi lên trên sàn ở những phân khúc mà người mua có động cơ và đủ sức đòi bằng
+chứng về chất lượng bảo vệ dữ liệu, như khách hàng doanh nghiệp và khu vực công.
 
 Tổng quan của David Dranove và Ginger Zhe Jin (2010) xuất phát từ kết quả công bố dây chuyền
 (unraveling): nếu chất lượng công bố được mà không tốn kém và kiểm chứng được, người bán tốt nhất
@@ -104,7 +103,7 @@ từ trước (NCTH 5.5.1): đo trạng thái ban đầu trước mốc sớm, l
 
 | Hạng mục | Phương án |
 |--------------------|------------------------------------------------------------|
-| Lĩnh vực và phạm vi | Hệ thống chấm điểm tín dụng bằng AI ở tổ chức tín dụng, kể cả hệ thống ra ngoài nhóm rủi ro cao nhờ phê duyệt độc lập hoặc ngưỡng 50 triệu đồng (NCTH 5.5.1); mẫu ngẫu nhiên gồm hệ thống tự nguyện và được chỉ định, đánh giá tách riêng nhóm tự nguyện |
+| Lĩnh vực và phạm vi | Hệ thống chấm điểm tín dụng bằng AI ở tổ chức tín dụng, kể cả hệ thống ra ngoài nhóm rủi ro cao nhờ phê duyệt độc lập hoặc ngưỡng 50 triệu đồng (NCTH 5.5.1); mẫu gồm hệ thống tự nguyện và hệ thống được chỉ định ngẫu nhiên (nhóm sau cần văn bản giao nhiệm vụ, mục 12.4), đánh giá tách riêng nhóm tự nguyện |
 | Chủ thể | Ngân hàng Nhà nước chủ trì, cùng Bộ Khoa học và Công nghệ và cơ quan chuyên trách bảo vệ dữ liệu cá nhân; đơn vị kiểm toán dùng chung lo phần kỹ thuật |
 | Chuẩn bị | Đo trạng thái ban đầu (tỷ lệ cán bộ đổi quyết định của máy, số khiếu nại) bằng quyền thanh tra sẵn có, xong trước 1/3/2027; lập thiết chế kiểm chứng (văn bản, phương pháp, quy chế tài trợ và xung đột lợi ích, tiếp cận dữ liệu), xong trước 1/9/2027 |
 | Vận hành | Đối chiếu hồ sơ vay chọn ngẫu nhiên, cả duyệt lẫn từ chối, với nhật ký hệ thống; kiểm thử thiên lệch; kiểm tra phê duyệt "độc lập" qua tỷ lệ đổi quyết định và thời gian xem xét; ít nhất một chu kỳ báo cáo |
