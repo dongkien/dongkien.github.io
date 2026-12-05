@@ -1217,18 +1217,22 @@ phán quyết ngày 7/12/2023.
 Tòa án Công lý Liên minh châu Âu. (2024). *Google LLC và Alphabet Inc. kiện Ủy ban châu Âu (Google
 Shopping)*, vụ C-48/22 P, phán quyết ngày 10/9/2024, ECLI:EU:C:2024:726.
 
-Tòa án liên bang khu vực District of Columbia, Hoa Kỳ. (2024). *United States v. Google LLC*,
-Civil Action No. 20-cv-3010 (APM), bản ý kiến về trách nhiệm ngày 5/8/2024.
+Tòa án liên bang khu vực phía Đông bang Virginia, Hoa Kỳ [U.S. District Court for the Eastern
+District of Virginia]. (2026). *United States v. Google LLC*, Civil Action No. 1:23-cv-108
+(LMB/JFA), bản ý kiến về biện pháp khắc phục (ECF No. 1858) và lệnh kèm theo (ECF No. 1857) ngày
+2/9/2026; gỡ niêm phong theo lệnh ngày 16/9/2026 (ECF No. 1860).
 
-Tòa án liên bang khu vực District of Columbia, Hoa Kỳ. (2025a). *United States v. Google LLC*,
-Civil Action No. 20-cv-3010 (APM), bản ý kiến về biện pháp khắc phục ngày 2/9/2025.
+Tòa án liên bang quận Columbia, Hoa Kỳ [U.S. District Court for the District of Columbia]. (2024).
+*United States v. Google LLC*, Civil Action No. 20-cv-3010 (APM), bản ý kiến về trách nhiệm ngày
+5/8/2024.
 
-Tòa án liên bang khu vực District of Columbia, Hoa Kỳ. (2025b). *Federal Trade Commission v.
-Meta Platforms, Inc.*, Civil Action No. 20-3590, bản ý kiến ngày 18/11/2025.
+Tòa án liên bang quận Columbia, Hoa Kỳ [U.S. District Court for the District of Columbia]. (2025a).
+*United States v. Google LLC*, Civil Action No. 20-cv-3010 (APM), bản ý kiến về biện pháp khắc phục
+ngày 2/9/2025.
 
-Tòa án liên bang khu vực Eastern District of Virginia, Hoa Kỳ. (2026). *United States v. Google
-LLC*, Civil Action No. 1:23-cv-108 (LMB/JFA), bản ý kiến về biện pháp khắc phục (ECF No. 1858)
-và lệnh kèm theo (ECF No. 1857) ngày 2/9/2026; gỡ niêm phong theo lệnh ngày 16/9/2026 (ECF No. 1860).
+Tòa án liên bang quận Columbia, Hoa Kỳ [U.S. District Court for the District of Columbia]. (2025b).
+*Federal Trade Commission v. Meta Platforms, Inc.*, Civil Action No. 20-3590, bản ý kiến ngày
+18/11/2025.
 
 Tòa án quận La Haye. (2020). *NJCM và cộng sự kiện Nhà nước Hà Lan (vụ SyRI)*,
 ECLI:NL:RBDHA:2020:865, phán quyết ngày 5/2/2020.
@@ -1652,6 +1656,12 @@ Thủ tướng Chính phủ. (2026d). *Quyết định số 1308/QĐ-TTg ngày 1
 Thủ tướng Chính phủ. (2026e). *Quyết định số 1528/QĐ-TTg ngày 11/8/2026 phê duyệt Chương trình
 quốc gia phát triển nhân lực trí tuệ nhân tạo*.
 
+Tòa án nhân dân cấp cao tại Thành phố Hồ Chí Minh. (2020). *Bản án số 05/2020/KDTM-PT ngày 10/3/2020
+về tranh chấp bồi thường thiệt hại ngoài hợp đồng* [vụ Công ty cổ phần Ánh Dương Việt Nam (Vinasun)
+kiện Công ty TNHH Grab; giữ nguyên Bản án sơ thẩm số 1910/2018/KDTM-ST ngày 28/12/2018 của Tòa án
+nhân dân Thành phố Hồ Chí Minh, chưa tìm được toàn văn bản án sơ thẩm].
+<https://congbobanan.toaan.gov.vn/2ta486497t1cvn/chi-tiet-ban-an>
+
 Văn phòng Quốc hội. (2026). *Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu
 trí tuệ* (Quốc hội thông qua luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ ngày
 21/11/2026, sau ngày hợp nhất).
@@ -1759,10 +1769,6 @@ Nhân Dân. (2026, 7 tháng 6). Mở rộng hệ sinh thái tiện ích số tr�
 Niyonzima, O. (2018, 23 tháng 1). Rwanda adopts drone performance instrument. *KT Press*.
 <https://www.ktpress.rw/2018/01/rwanda-adopts-drone-performance-instrument/>
 
-Pháp Luật TP. Hồ Chí Minh. (2018, 28 tháng 12). Tòa tuyên Grab bồi thường hơn 4,8 tỉ cho Vinasun.
-*Pháp Luật TP. Hồ Chí Minh*.
-<https://tuoitre.vn/plo/toa-tuyen-grab-boi-thuong-hon-48-ti-cho-vinasun-post509353.html>
-
 Pháp Luật TP. Hồ Chí Minh. (2023, 7 tháng 12). TikTok đã thực hiện 4 trong 9 nội dung mà Bộ TT&TT
 yêu cầu. *Pháp Luật TP. Hồ Chí Minh*.
 <https://tuoitre.vn/plo/tiktok-da-thuc-hien-4-trong-9-noi-dung-ma-bo-tttt-yeu-cau-post765607.html>
@@ -1826,10 +1832,6 @@ trường xây dựng đóng bảo hiểm bắt buộc. *Tuổi Trẻ Online*.
 Vietnam+. (2019, 2 tháng 7). Cục Cạnh tranh khiếu nại quyết định xử lý vụ việc Grab mua lại Uber.
 *Vietnam+ (Thông tấn xã Việt Nam)*.
 <https://www.vietnamplus.vn/cuc-canh-tranh-khieu-nai-quyet-dinh-xu-ly-vu-viec-grab-mua-lai-uber-post579988.vnp>
-
-VietnamFinance. (2020, 10 tháng 3). Bác kháng cáo, buộc Grab bồi thường gần 5 tỷ cho Vinasun.
-*VietnamFinance*.
-<https://vietnamfinance.vn/bac-khang-cao-buoc-grab-boi-thuong-gan-5-ty-cho-vinasun-d47505.html>
 
 VietnamFinance. (2026, 12 tháng 11). Sàn tài sản số chưa đáp ứng đủ điều kiện, nhà đầu tư bao giờ
 được giao dịch hợp pháp? *VietnamFinance*.

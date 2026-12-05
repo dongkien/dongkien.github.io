@@ -24,10 +24,10 @@ Câu 1-5 là năm dấu hiệu ở mục 8.11; câu 6-8 là ba câu hỏi ở L�
 ## Năm dấu hiệu kiểm tra từ bên ngoài
 
 Trước khi hỏi một cơ chế làm thật hay làm cho có, cần biết thông tin công khai có đủ để đánh giá
-hay không. Năm dấu hiệu dưới đây là năm *chỉ báo khả năng kiểm tra từ bên ngoài*, kiểm chứng được
+hay không. Năm dấu hiệu dưới đây là năm chỉ báo khả năng kiểm tra từ bên ngoài, kiểm chứng được
 chỉ bằng thông tin công khai.
 
-*Dấu hiệu một*, điều kiện tham gia được công bố *trước*, đủ cụ thể để doanh nghiệp tự biết mình có
+*Dấu hiệu một*, điều kiện tham gia được công bố trước, đủ cụ thể để doanh nghiệp tự biết mình có
 đủ điều kiện hay không. *Dấu hiệu hai*, kết quả áp dụng được công bố định kỳ; với sandbox, đó là
 số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ số đánh giá thành công của đợt thử nghiệm
 được đặt ra từ đầu, trước khi biết kết quả. *Dấu hiệu bốn*, có báo cáo đánh giá công khai khi đợt
@@ -92,10 +92,7 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 
 : Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là
 giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4
-và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4; hàng một dựa vào khoản 2
-Điều 29 Luật Ban hành văn bản quy phạm pháp luật 2025, điểm b đã sửa theo Luật số 87/2025/QH15
-(Quốc hội, 2025a; luật thay thế có hiệu lực từ ngày 1 tháng 3 năm 2027), hàng ba còn dựa vào
-khoản 4 Điều 13 Nghị định 142/2026.
+và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4.
 
 ## Phiếu rà dự thảo (Phụ lục 5 của sách)
 
