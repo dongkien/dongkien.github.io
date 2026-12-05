@@ -1287,11 +1287,6 @@ Bộ Chính trị. (2026). *Quy định số 215-QĐ/TW ngày 18/8/2026 sửa đ
 số 230-QĐ/TW ngày 10/1/2025 về chức năng, nhiệm vụ, quyền hạn, chế độ làm việc, quan hệ công tác của
 Ban Chỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số*.
 
-Bộ Công Thương. (2026). *Dự thảo Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật
-Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng* (hồ sơ lấy ý
-kiến, 1/6/2026).
-<https://luatvietnam.vn/thuong-mai/du-thao-luat-sua-doi-bo-sung-luat-thuong-mai-canh-tranh-quan-ly-ngoai-thuong-bao-ve-quyen-loi-tieu-dung-436441-d10.html>
-
 Bộ Khoa học và Công nghệ. (2024). *Quyết định số 1290/QĐ-BKHCN ngày 11/6/2024 về việc hướng dẫn một
 số nguyên tắc về nghiên cứu, phát triển các hệ thống trí tuệ nhân tạo có trách nhiệm*.
 
@@ -1546,7 +1541,8 @@ lực 1/7/2016; sửa đổi, bổ sung bởi Luật số 55/2019/QH14, Luật s
 85/2025/QH15).
 
 Quốc hội. (2018a). *Luật Cạnh tranh (Luật số 23/2018/QH14)*, thông qua 12/6/2018 (hiệu lực
-1/7/2019; được sửa đổi, bổ sung bởi luật Quốc hội thông qua ngày 13/11/2026, hiệu lực 1/7/2027).
+1/7/2019; được sửa đổi, bổ sung bởi Luật số 27/2026/QH16, hiệu
+lực 1/7/2027).
 
 Quốc hội. (2018b). *Luật An ninh mạng (Luật số 24/2018/QH14)*, thông qua 12/6/2018 (hiệu lực
 1/1/2019; được thay thế bởi Luật số 116/2025/QH15).
@@ -1563,7 +1559,8 @@ lực 1/1/2023; sửa đổi, bổ sung bởi Luật số 139/2025/QH15, hiệu 
 
 Quốc hội. (2023a). *Luật Bảo vệ quyền lợi người tiêu dùng (Luật số 19/2023/QH15)*, thông qua
 20/6/2023 (hiệu lực 1/7/2024; Luật số 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16,
-19 từ 1/7/2026; được sửa đổi, bổ sung bởi luật thông qua ngày 13/11/2026, chưa có hiệu lực).
+19 từ 1/7/2026; được sửa đổi, bổ sung bởi Luật số
+27/2026/QH16, hiệu lực 1/7/2027).
 
 Quốc hội. (2023b). *Luật Giao dịch điện tử (Luật số 20/2023/QH15)*, thông qua 22/6/2023.
 
@@ -1631,14 +1628,21 @@ lực 1/7/2026; thay thế Luật Công nghệ thông tin số 67/2006/QH11) [đ
 Quốc hội. (2026a). *Luật Tiếp cận thông tin (Luật số 01/2026/QH16)*, thông qua 23/4/2026 (hiệu
 lực 1/9/2026; thay thế Luật Tiếp cận thông tin số 104/2016/QH13).
 
-Quốc hội. (2026b). *Luật An ninh dữ liệu*, thông qua 20/11/2026 (6 chương, 28 điều; hiệu lực
-1/7/2027; số hiệu chưa công bố tới 2/12/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông
+Quốc hội. (2026b). *Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật
+Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng (Luật số 27/2026/QH16)*, thông qua
+13/11/2026 (hiệu lực 1/7/2027; riêng phần bãi bỏ Điều 24, Điều 74, Mục 2 Chương II, Mục 2 Chương III
+và Chương VII của Luật Thương mại từ 1/1/2028) [đối chiếu trên bản đăng ở trang tra cứu luatvietnam.vn;
+chưa đối chiếu Công báo].
+<https://luatvietnam.vn/thuong-mai-quang-cao/luat-27-2026-qh16-quoc-hoi-459083-d1.html>
+
+Quốc hội. (2026c). *Luật An ninh dữ liệu*, thông qua 20/11/2026 (6 chương, 28 điều; hiệu lực
+1/7/2027; số hiệu chưa công bố tới 5/12/2026; sách dẫn theo toàn văn dự thảo trình Quốc hội thông
 qua, lần dự thảo 4).
 <https://duthaoonline.quochoi.vn/dt/luat-an-ninh-du-lieu/260720143159628016/nav-home>
 
-Quốc hội. (2026c). *Luật Định danh và xác thực điện tử*, thông qua 20/11/2026 (7 chương, 45 điều;
+Quốc hội. (2026d). *Luật Định danh và xác thực điện tử*, thông qua 20/11/2026 (7 chương, 45 điều;
 hiệu lực 1/7/2027, riêng việc cấp chứng thư chữ ký số công cộng qua cơ quan quản lý định danh quốc
-gia từ 1/3/2027; số hiệu chưa công bố tới 2/12/2026; sách dẫn theo toàn văn dự thảo trình Quốc
+gia từ 1/3/2027; số hiệu chưa công bố tới 5/12/2026; sách dẫn theo toàn văn dự thảo trình Quốc
 hội thông qua, lần dự thảo 4).
 <https://duthaoonline.quochoi.vn/dt/luat-dinh-danh-va-xac-thuc-dien-tu-/260713150509319292/nav-home>
 
@@ -1688,10 +1692,6 @@ tên được xếp theo tác giả như ở nhóm A.*
 Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016, 23 tháng 5). Machine bias. *ProPublica*.
 <https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing>
 
-Báo Công Thương. (2026, 13 tháng 11). Sửa đổi Luật Cạnh tranh và Luật Bảo vệ quyền lợi người tiêu
-dùng: Những điểm mới đáng chú ý. *Báo Công Thương điện tử*.
-<https://congthuong.vn/sua-doi-luat-canh-tranh-va-luat-bao-ve-quyen-loi-nguoi-tieu-dung-nhung-diem-moi-dang-chu-y-481088.html>
-
 Báo Đầu tư. (2022, 21 tháng 4). Chặn núp bóng P2P Lending. *Báo Đầu tư điện tử*.
 <https://baodautu.vn/chan-nup-bong-p2p-lending-d164277.html>
 
@@ -1717,11 +1717,6 @@ Bộ Công an. (2025, 31 tháng 12). Bảo vệ dữ liệu cá nhân: Quyền v
 Business Today. (2024, 31 tháng 12). NPCI extends 30% UPI market share cap deadline on 3rd party
 apps to December 2026. *Business Today*.
 <https://www.businesstoday.in/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31>
-
-Chính sách và Cuộc sống. (2026, 13 tháng 11). Thông qua Luật sửa đổi, bổ sung một số điều của Luật
-Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng.
-*Chính sách và Cuộc sống (Thông tấn xã Việt Nam)*.
-<https://chinhsachcuocsong.vnanet.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly-ngoai-thuong-luat-bao-ve-quyen-loi-nguoi-tieu-dung/101592.html>
 
 Công an nhân dân. (2025, 20 tháng 8). Khi dữ liệu cá nhân thành hàng hóa. *Báo Công an nhân dân
 điện tử*. <https://cand.com.vn/Ho-so-Interpol/khi-du-lieu-ca-nhan-thanh-hang-hoa-i778679/>

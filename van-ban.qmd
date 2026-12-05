@@ -12,20 +12,21 @@ quốc gia về văn bản pháp luật).
 
 *Văn bản pháp luật và số liệu trong sách được chốt đến ngày 30 tháng 11 năm 2026. Biến động pháp
 lý của tháng 11 được tra tới ngày 21 tháng 11; việc công bố các luật tháng 11 và tình trạng hiệu
-lực của các văn bản được tra lại ngày 2 tháng 12. Ở những chỗ thân bài ghi "tính đến tháng 9 năm
-2026" hay "tính đến ngày 31 tháng 10 năm 2026", mốc ấy là thời điểm dữ kiện được kiểm tra lần cuối
-(Cách đọc cuốn sách). Ba luật Quốc hội thông qua trong tháng 11 năm 2026 mà sách phân tích gồm:
-Luật An ninh dữ liệu; Luật Định danh và xác thực điện tử; một luật sửa đổi, bổ sung một số điều
-của bốn luật (Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi
-người tiêu dùng). Cả ba luật chưa có hiệu lực tại mốc chốt, chưa có số hiệu và chưa đăng Công báo tới
-ngày 2/12/2026. Sách ghi chúng theo thông cáo báo chí của Kỳ họp thứ Hai và theo dự thảo: hai luật
-thông qua ngày 20/11 theo toàn văn dự thảo trình Quốc hội thông qua, luật thông qua ngày 13/11
-theo dự thảo lấy ý kiến tháng 6 năm 2026. Những luật khác của Kỳ họp thứ Hai có sửa hay thay văn
-bản sách dẫn không có dòng riêng ở mục A mà chỉ được ghi ở dòng của văn bản bị sửa, theo tin báo
-chí; luật nào đã biết mốc hiệu lực thì có thêm một dòng ở mục B. Phụ lục gom về một chỗ số hiệu,
-ngày ban hành, ngày có hiệu lực và tình trạng của những văn bản sách dẫn. Nhiều văn bản sẽ còn
-được sửa đổi, thay thế hoặc hướng dẫn thêm sau mốc chốt; trước khi dùng một phân tích của sách cho
-việc cụ thể, người đọc nên tra tình trạng hiện hành ở nguồn chính thức.*
+lực của các văn bản được tra lại ngày 2 và ngày 5 tháng 12. Ở những chỗ thân bài ghi "tính đến
+tháng 9 năm 2026" hay "tính đến ngày 31 tháng 10 năm 2026", mốc ấy là thời điểm dữ kiện được kiểm
+tra lần cuối (Cách đọc cuốn sách). Ba luật Quốc hội thông qua trong tháng 11 năm 2026 mà sách phân
+tích gồm: Luật An ninh dữ liệu; Luật Định danh và xác thực điện tử; một luật sửa đổi, bổ sung một
+số điều của bốn luật (Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ
+quyền lợi người tiêu dùng). Cả ba luật chưa có hiệu lực tại mốc chốt và chưa đăng Công báo tới
+ngày 5/12/2026. Luật thông qua ngày 13/11 đã có số 27/2026/QH16 và toàn văn trên trang tra cứu
+pháp luật LuatVietnam (đăng 4/12/2026); sách đọc luật này theo toàn văn ấy. Hai luật thông qua
+ngày 20/11 chưa có số hiệu; sách ghi chúng theo thông cáo báo chí của Kỳ họp thứ Hai và theo toàn
+văn dự thảo trình Quốc hội thông qua. Những luật khác của Kỳ họp thứ Hai có sửa hay thay văn bản
+sách dẫn không có dòng riêng ở mục A mà chỉ được ghi ở dòng của văn bản bị sửa, theo tin báo chí;
+luật nào đã biết mốc hiệu lực thì có thêm một dòng ở mục B. Phụ lục gom về một chỗ số hiệu, ngày
+ban hành, ngày có hiệu lực và tình trạng của những văn bản sách dẫn. Nhiều văn bản sẽ còn được sửa
+đổi, thay thế hoặc hướng dẫn thêm sau mốc chốt; trước khi dùng một phân tích của sách cho việc cụ
+thể, người đọc nên tra tình trạng hiện hành ở nguồn chính thức.*
 
 *Quy ước. "Đang hiệu lực" nghĩa là đến mốc chốt sách không ghi nhận văn bản thay thế hay bãi bỏ,
 chứ không xác nhận rằng văn bản chưa từng được sửa. Dấu "-" ở cột ngày nghĩa là sách không nêu
@@ -57,7 +58,7 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Bộ luật Tố tụng dân sự 92/2015/QH13 | 25/11/2015; 1/7/2016 | Đang hiệu lực; sửa theo Luật 85/2025/QH15 từ 1/7/2025 (chưa đối chiếu Điều 106 mà sách dẫn) | 11 |
 | Luật Tố tụng hành chính 93/2015/QH13 | 25/11/2015; 1/7/2016 | Đang hiệu lực; sửa theo Luật 55/2019/QH14, 34/2024/QH15 và 85/2025/QH15 (theo văn bản hợp nhất 109/VBHN-VPQH ngày 27/8/2025) | 9 |
 | Bộ luật Hình sự 100/2015/QH13 | 27/11/2015; - | Đang hiệu lực; sửa theo Luật 12/2017/QH14, 59/2024/QH15 và 86/2025/QH15 (theo văn bản hợp nhất 137/VBHN-VPQH); Quốc hội đã thông qua Bộ luật Hình sự (sửa đổi; 3 phần, 25 chương, 417 điều) ngày 20/11/2026, hiệu lực từ 1/3/2027 (theo tin Kỳ họp thứ Hai; tới 30/11/2026 chưa có số hiệu, chưa đọc toàn văn) | 2, 8 |
-| Luật Cạnh tranh 23/2018/QH14 | 12/6/2018; 1/7/2019 | Đang hiệu lực; được sửa bởi luật thông qua 13/11/2026 | 6, 10 |
+| Luật Cạnh tranh 23/2018/QH14 | 12/6/2018; 1/7/2019 | Đang hiệu lực; được sửa bởi Luật số 27/2026/QH16 (thông qua 13/11/2026, hiệu lực 1/7/2027; sửa khoản 1 Điều 9, Điều 10, khoản 1 Điều 24, 26, 27, Điều 33 và một số điều khác, bãi bỏ Điều 15, 16, 18, 21, 34, 35, 38 và một số khoản) | 6, 10 |
 | Luật An ninh mạng 24/2018/QH14 | 12/6/2018; 1/1/2019 | Hết hiệu lực từ 1/7/2026, thay bằng Luật 116/2025/QH15 (Điều 44, theo bản gốc) | 10 |
 | Luật Tố cáo 25/2018/QH14 | 12/6/2018; 1/1/2019 | Đang hiệu lực; sửa theo Luật 136/2025/QH15 từ 1/7/2026 (Điều 9 sách dẫn không bị sửa) | 9 |
 | Bộ luật Lao động 45/2019/QH14 | 20/11/2019; 1/1/2021 | Đang hiệu lực; được sửa bởi luật thông qua 21/11/2026 (sửa Bộ luật này cùng Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ, Luật Việc làm), sách chưa đối chiếu toàn văn | 1, 9 |
@@ -66,7 +67,7 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Luật Đầu tư 143/2025/QH15 | 11/12/2025; 1/3/2026 (khoản 3 Điều 50 từ 1/1/2026; Điều 7, Phụ lục IV từ 1/7/2026) | Đang hiệu lực; vẫn cấm kinh doanh dịch vụ đòi nợ (điểm h khoản 1 Điều 6); được sửa bởi Luật 24/2026/QH16 (thông qua 24/8/2026, hiệu lực 1/3/2027; điểm m mới về khí N2O từ 1/1/2027, không đụng điểm h) rồi bởi một luật thông qua 20/11/2026, cả hai chưa có hiệu lực | 2 |
 | Luật Giao dịch điện tử 20/2023/QH15 | 22/6/2023; 1/7/2024 | Đang hiệu lực; sửa theo Luật 60/2024/QH15, 116/2025/QH15 (khoản 8 Điều 43, từ 1/7/2026), 148/2025/QH15 và Luật 20/2026/QH16 (thông qua 24/8/2026; Điều 3 sửa khoản 4 Điều 28 và đổi tên bộ quản lý ở một số điều, hiệu lực 1/3/2027); danh sách theo phần căn cứ của Luật 20/2026/QH16 (theo bản gốc); Luật Định danh và xác thực điện tử sửa khoản 2 Điều 33 từ 1/7/2027 (khoản 1 Điều 43 dự thảo trình thông qua) | 10 |
 | Luật Đấu thầu 22/2023/QH15 | 23/6/2023; 1/1/2024 | Đang hiệu lực; sửa theo Luật 57/2024/QH15, 90/2025/QH15 và một số luật tháng 12/2025, trong đó có Luật 116/2025/QH15 (khoản 15 Điều 43, theo bản gốc); Luật Đấu thầu (sửa đổi), 8 chương, 59 điều, thông qua 21/11/2026, hiệu lực 1/3/2027 (theo báo chí; sách chưa đọc điều khoản thay thế) | PL3 |
-| Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15 | 20/6/2023; 1/7/2024 | Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16, 19 từ 1/7/2026 (khoản 2 Điều 43, theo bản gốc), không đụng Điều 3, 34, 35 sách dẫn; được sửa bởi luật thông qua 13/11/2026, theo báo Đại biểu Nhân dân có chỉnh lý khoản 2 Điều 17 (lựa chọn theo từng mục đích thu thập, sử dụng dữ liệu; tra 2/12/2026) | 2 |
+| Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15 | 20/6/2023; 1/7/2024 | Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 15, 16, 19 từ 1/7/2026 (khoản 2 Điều 43, theo bản gốc), không đụng Điều 3, 34, 35 sách dẫn; được sửa bởi Luật số 27/2026/QH16 (thông qua 13/11/2026, hiệu lực 1/7/2027): khoản 2 Điều 17 mới buộc cho người tiêu dùng lựa chọn từng mục đích, phạm vi thu thập, sử dụng thông tin, cũng không đụng Điều 3, 34, 35 | 2 |
 | Nghị quyết 107/2023/QH15 về thuế thu nhập doanh nghiệp bổ sung | 29/11/2023; 1/1/2024, áp dụng từ năm tài chính 2024 | Đang hiệu lực; hướng dẫn bằng Nghị định 236/2025/NĐ-CP | 9 |
 | Luật Căn cước 26/2023/QH15 | 27/11/2023; 1/7/2024 | Đang hiệu lực; sửa theo Luật 118/2025/QH15 từ 1/7/2026; Luật Định danh và xác thực điện tử bổ sung Điều 31, 34, bãi bỏ khoản 14, 15, 16 Điều 3 | 7, 10 |
 | Luật Dữ liệu 60/2024/QH15 | 30/11/2024; 1/7/2025 | Đang hiệu lực; Luật 116/2025/QH15 thay thế, bãi bỏ một số cụm từ ở Điều 25, 33, 39, 43 từ 1/7/2026 (khoản 5 Điều 43, theo bản gốc); Luật An ninh dữ liệu sửa Điều 8, 22, 25, 27, bãi bỏ Điều 23 từ 1/7/2027 | DN, 3, 4, 9, 10, 12, KL |
@@ -79,8 +80,8 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Luật 118/2025/QH15 sửa 10 luật về an ninh, trật tự | 10/12/2025; 1/7/2026 (điểm a khoản 20 Điều 7 từ 1/1/2026, theo bản gốc) | Đang hiệu lực | 7, 10 |
 | Luật Thương mại điện tử 122/2025/QH15 | 10/12/2025; 1/7/2026 | Đang hiệu lực; Luật Định danh và xác thực điện tử sửa quy định xác thực người bán | 10 |
 | Luật Trí tuệ nhân tạo 134/2025/QH15 | 10/12/2025; 1/3/2026, trừ nội dung chuyển tiếp (Điều 35) | Đang hiệu lực; hệ thống AI hiện hữu còn chuyển tiếp (mục B) | DN, 5, 8, 10, 11, 12, KL |
-| Luật Chuyển đổi số 148/2025/QH15 | 11/12/2025; 1/7/2026 | Đang hiệu lực; Luật Định danh và xác thực điện tử sửa Điều 22 | 10 |
-| Luật sửa Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng | Thông qua 13/11/2026; 1/7/2027 (theo thông cáo báo chí) | Chưa có hiệu lực; toàn văn chưa công bố | 6, 10 |
+| Luật Chuyển đổi số 148/2025/QH15 | 11/12/2025; 1/7/2026 | Đang hiệu lực; Luật Định danh và xác thực điện tử (theo dự thảo, khoản 4 Điều 43) sửa điểm a khoản 2 Điều 22 từ 1/7/2027 | 10 |
+| Luật số 27/2026/QH16 sửa Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng | Thông qua 13/11/2026; 1/7/2027, riêng phần bãi bỏ Điều 24, Điều 74, Mục 2 Chương II, Mục 2 Chương III và Chương VII Luật Thương mại từ 1/1/2028 (khoản 2 Điều 5) | Chưa có hiệu lực; toàn văn trên LuatVietnam từ 4/12/2026, chưa đăng Công báo (tra 5/12/2026); trùng số với Nghị quyết 27/2026/QH16 | 2, 6, 10, 12 |
 | Luật An ninh dữ liệu | Thông qua 20/11/2026; 1/7/2027 (Điều 27), chuyển tiếp ở mục B | Chưa có hiệu lực | 4, 10, 11, 12 |
 | Luật Định danh và xác thực điện tử | Thông qua 20/11/2026; 1/7/2027, riêng cấp chứng thư chữ ký số công cộng qua cơ quan quản lý định danh quốc gia từ 1/3/2027 (Điều 44) | Chưa có hiệu lực | 7, 10, 11 |
 | **Nghị quyết và nghị định của Chính phủ** | | | |
@@ -156,7 +157,6 @@ hơn, ghi cả văn bản đã hết hiệu lực mà sách còn nhắc tới.*
 | Báo cáo tóm tắt 1246/BC-CP về dự thảo Luật Trí tuệ nhân tạo | 10/12/2025; không áp dụng | Hồ sơ lập pháp Luật 134/2025/QH15 | 11 |
 | Báo cáo 268/BC-NHNN tổng kết Nghị định 94/2025/NĐ-CP | 5/6/2026; không áp dụng | Hồ sơ thẩm định, đăng 12/6/2026 | DN, 8 |
 | Báo cáo Chỉ số cải cách hành chính 2025 của Bộ Nội vụ | Công bố 11/5/2026; không áp dụng | Dữ liệu dùng cho phép ghép thử với PCI (Phụ lục 2, mục F) | PL2 |
-| Dự thảo luật sửa đổi bốn luật nêu trên | Lấy ý kiến 1/6/2026-20/6/2026; trình Quốc hội 20/10/2026 | Thông qua 13/11/2026; sách dẫn dự thảo vì toàn văn luật chưa công bố | 6, 10 |
 
 ## B. Các mốc áp dụng còn treo sau ngày 30 tháng 11 năm 2026
 
@@ -185,7 +185,7 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 | 1/3/2027 | Luật Đấu thầu (sửa đổi), thông qua 21/11/2026 | Có hiệu lực (theo báo chí), riêng khoản 4 Điều 35 từ 1/7/2027 | PL3 |
 | 2027-2035 | Quy định (EU) 2025/327 (Không gian Dữ liệu Y tế châu Âu) | Áp dụng theo đợt: 26/3/2027, 2029, 2031; một phần từ 26/3/2035 | 4 |
 | 30/6/2027 | Nghị định 320/2026/NĐ-CP | Hạn liên kết, xác thực tài khoản giao dịch điện tử thuộc lĩnh vực ngân hàng tạo lập trước 28/9/2026 | 7 (NCTH 7.5.2) |
-| 1/7/2027 | Luật sửa đổi Luật Cạnh tranh và ba luật khác (trong đó có Luật Thương mại) | Hiệu lực chung (thông cáo báo chí); mốc 1/1/2028 cho phần bãi bỏ ở Luật Thương mại (tin báo chí) chưa đối chiếu được | 6 (NCTH 6.5.4), 10 |
+| 1/7/2027 | Luật số 27/2026/QH16 sửa Luật Cạnh tranh và ba luật khác (khoản 1 Điều 5) | Có hiệu lực, trừ phần bãi bỏ Điều 24, Điều 74, Mục 2 Chương II, Mục 2 Chương III và Chương VII Luật Thương mại, áp dụng từ 1/1/2028 (khoản 2 Điều 5) | 6 (NCTH 6.5.4), 10 |
 | 1/7/2027 | Luật An ninh dữ liệu (khoản 1 Điều 27); Luật Định danh và xác thực điện tử (khoản 1 Điều 44) | Có hiệu lực: phân cấp rủi ro an ninh dữ liệu, thẩm định hệ thống cấp 4, 5, đánh giá an ninh dữ liệu với hệ thống AI từ cấp 3 (Bộ Công an); liên kết tài khoản ở lĩnh vực rủi ro cao với danh tính điện tử quốc gia theo lộ trình; đồng bộ nhật ký xác thực và khai thác danh tính điện tử về hệ thống quốc gia | 7, 10, 11, 12 |
 | 2/8/2027 | Đạo luật AI của EU | Hạn cho mô hình AI đa dụng ra thị trường trước 2/8/2025 | 5 |
 | 1/9/2027 | Luật 134/2025/QH15 (Điều 35); Quyết định 33/2026/QĐ-TTg (Điều 4) | Hạn tuân thủ của hệ thống AI trong y tế, giáo dục, tài chính hoạt động trước 1/3/2026 (Luật 134) hoặc thuộc Danh mục và hoạt động trước 15/8/2026 (điểm a khoản 1 Điều 4) | 5, 11, 12, KL |
@@ -241,8 +241,9 @@ C của danh mục tài liệu tham khảo.*
 ## D. Dữ kiện chưa đối chiếu với bản chính thức
 
 *Ngoài những dữ kiện ghi ở Phụ lục 2, mục E của sách (hai bản án trong nước chưa tìm được toàn
-văn, ba luật thông qua tháng 11 năm 2026), những văn bản và tài liệu sau cũng chưa được đối chiếu
-với bản chính thức, nên được viết theo mức chắc chắn của nguồn tốt nhất hiện có.*
+văn, hai luật thông qua tháng 11 năm 2026 đọc theo dự thảo và Luật số 27/2026/QH16 đọc theo bản
+trên trang tra cứu pháp luật), những văn bản và tài liệu sau cũng chưa được đối chiếu với bản
+chính thức, nên được viết theo mức chắc chắn của nguồn tốt nhất hiện có.*
 
 - Quy định của Tổng thống Indonesia số 27 năm 2026 (Peraturan Presiden 27/2026; riêng mức trần phí
   cho xe máy áp dụng từ ngày 1 tháng 7 năm 2026 thì dẫn theo thông cáo của Bộ Thư ký Nhà nước) và
@@ -257,8 +258,8 @@ với bản chính thức, nên được viết theo mức chắc chắn của n
   luật sửa Bộ luật Lao động;
 - Quyết định 1223/QĐ-BNV, chưa tìm được bản gốc trên trang của Bộ Nội vụ; số hiệu khớp với báo cáo
   tóm tắt Chỉ số cải cách hành chính 2025 của Bộ Nội vụ đăng lại trên cổng của một địa phương;
-- đọc qua bản sao trên các trang tra cứu pháp luật hay án lệ: Luật Cạnh tranh 2018, Nghị định
-  35/2020, Luật An ninh mạng 2018, Nghị định 53/2022, Luật Bảo vệ quyền lợi người tiêu dùng 2023
+- đọc qua bản sao trên các trang tra cứu pháp luật hay án lệ: Luật Cạnh tranh 2018,
+  Luật số 27/2026/QH16 (LuatVietnam), Nghị định 35/2020, Luật An ninh mạng 2018, Nghị định 53/2022, Luật Bảo vệ quyền lợi người tiêu dùng 2023
   (Điều 3, Điều 34 và Điều 35), Luật Ban hành văn bản quy phạm pháp luật 2025 (Điều 58), cơ cấu
   người trả lời điều tra xã hội học theo Quyết định 1223/QĐ-BNV, Quyết định 2345/QĐ-NHNN (việc
   bãi bỏ quyết định này được đối chiếu với Quyết định 2872/QĐ-NHNN trên trang tra cứu pháp
