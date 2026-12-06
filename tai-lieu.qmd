@@ -375,7 +375,7 @@ and technology*. Edward Elgar. <https://doi.org/10.4337/9781849808774>
 Hồ Tú Bảo, & Nguyễn Nhật Quang. (2022). *Chuyển đổi số thế nào?* Nhà xuất bản Thông tin và
 Truyền thông.
 
-Holmstrom, B., & Milgrom, P. (1991). Multitask principal-agent analyses: Incentive contracts, asset ownership,
+Holmström, B., & Milgrom, P. (1991). Multitask principal-agent analyses: Incentive contracts, asset ownership,
 and job design. *Journal of Law, Economics, & Organization, 7*(Special issue), 24-52.
 <https://doi.org/10.1093/jleo/7.special_issue.24>
 

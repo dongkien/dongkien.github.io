@@ -91,7 +91,7 @@ mục 11.4)
 **Đa kết nối**: *multi-homing*
 
 **Đa nhiệm vụ**: *multitask* (mô hình trong đó thưởng mạnh cho phần việc đo được sẽ khiến người
-làm lơ là phần không đo được; Holmstrom và Milgrom, 1991; mục 12.3)
+làm lơ là phần không đo được; Holmström và Milgrom, 1991; mục 12.3)
 
 **Điểm nghẽn**: *bottleneck* (mục 12.3)
 

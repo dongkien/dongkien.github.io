@@ -68,7 +68,7 @@ hiệu lực từ ngày 1 tháng 3 năm 2027 (theo báo chí); sách chưa đọ
 ## B. Kiểm thử đối kháng cho trí tuệ nhân tạo
 
 Kịch bản này gắn hai thực hành kỹ thuật đã phổ biến trong ngành vào các nghĩa vụ minh bạch, an
-toàn và chế độ thanh tra, kiểm tra mà Luật Trí tuệ nhân tạo 2025 đặt cho AI rủi ro cao. Thứ nhất
+toàn và chế độ thanh tra, kiểm tra mà Luật 134 đặt cho AI rủi ro cao. Thứ nhất
 là *kiểm thử đối kháng* (red-teaming): chủ động tấn công mô hình của chính mình bằng những đầu vào
 bất lợi nhất để tìm điểm gãy *trước khi* hệ thống gây hại. Khung quản lý rủi ro AI tạo sinh của
 Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ đã đưa kỹ thuật này vào các hành động đo lường (NIST,
