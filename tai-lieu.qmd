@@ -902,7 +902,7 @@ Department of Homeland Security. <https://www.cisa.gov/news-events/ics-alerts/ir
 Infocomm Media Development Authority [IMDA], & Personal Data Protection Commission [PDPC].
 (2020). *Model artificial intelligence governance framework* (ấn bản 2). Singapore.
 
-Information-technology Promotion Agency, Japan [IPA]. (2020, 15 tháng 5). *Thành lập Trung tâm Thiết kế Kiến trúc Số* [thông cáo báo chí]. <https://www.ipa.go.jp/en/about/org/dadc/index.html>
+Information-technology Promotion Agency, Japan [IPA]. (2020, 15 tháng 5). *Thành lập Trung tâm Thiết kế Kiến trúc Số* [Thông cáo báo chí]. <https://www.ipa.go.jp/en/about/org/dadc/index.html>
 
 Innovation Platform Agency, Japan [IPA]. (2026a, 5 tháng 6). *Burando aidentiti no sasshin ni tsuite* [Về việc đổi mới bộ nhận diện thương hiệu; thông cáo báo chí; tên tiếng Anh mới, tên tiếng Nhật và chữ viết tắt IPA giữ nguyên]. <https://www.ipa.go.jp/pressrelease/2026/press20260605-2.html>
 
@@ -1317,7 +1317,7 @@ bản đối với thiết bị đọc chip trên thẻ căn cước (phiên b�
 Bộ Văn hóa, Thể thao và Du lịch. (2026). *Quyết định số 423/QĐ-BVHTTDL ngày 5/3/2026 ban hành Bộ Quy tắc ứng xử văn hóa trên môi trường số* [thay thế Bộ Quy tắc ban hành kèm Quyết định số 874/QĐ-BTTTT].
 
 Bộ Y tế. (2026). *Quyết định số 31/QĐ-BYT ngày 6/1/2026 về việc công bố dữ liệu, hướng dẫn khai
-thác, sử dụng dữ liệu Sổ sức khoẻ điện tử tích hợp trên VNeID thay thế sổ giấy trong giải quyết
+thác, sử dụng dữ liệu Sổ sức khỏe điện tử tích hợp trên VNeID thay thế sổ giấy trong giải quyết
 thủ tục hành chính*.
 <https://kcb.vn/upload/2005611/20260106/Quyet_dinh_Cong_bo_du_lieu_So_SK_T_VNeID_signed__1__cee6c.pdf>
 
@@ -1752,13 +1752,13 @@ Hiệp hội Ngân hàng Việt Nam. (2024, 23 tháng 12). Người Việt Nam �
 học ngân hàng như thế nào? [theo Markettimes].
 <https://vnba.org.vn/vi/nguoi-viet-nam-o-nuoc-ngoai-xac-thuc-sinh-trac-hoc-ngan-hang-nhu-the-nao-16323.htm>
 
-Larson, J., Mattu, S., Kirchner, L., & Angwin, J. (2016, 23 tháng 5). How we analyzed the COMPAS
-recidivism algorithm. *ProPublica*.
-<https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm>
-
 Johari, A. (2017, 16 tháng 10). Denied food because she did not have Aadhaar-linked ration card,
 Jharkhand girl dies of starvation. *Scroll.in*.
 <https://scroll.in/article/854225/denied-food-because-she-did-not-have-aadhaar-linked-ration-card-jharkhand-girl-dies-of-starvation>
+
+Larson, J., Mattu, S., Kirchner, L., & Angwin, J. (2016, 23 tháng 5). How we analyzed the COMPAS
+recidivism algorithm. *ProPublica*.
+<https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm>
 
 Luật sư Việt Nam. (2026a, 13 tháng 10). Lãnh đạo GSM: Gần 100% "bác tài Xanh" được bảo hiểm tích
 lũy để bảo vệ... *Tạp chí Luật sư Việt Nam điện tử*.
