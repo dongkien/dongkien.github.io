@@ -232,6 +232,8 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Quy định trước / thực thi sau**: *ex-ante / ex-post*
 
+**Quy nạp ngược**: *backward induction* (Phụ lục 3, mục E)
+
 **Quy tắc không chuyển nhượng**: *inalienability rule*
 
 **Quy tắc tài sản**: *property rule* (Calabresi và Melamed, 1972)

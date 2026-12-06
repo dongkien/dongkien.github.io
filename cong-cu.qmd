@@ -32,7 +32,7 @@ chỉ bằng thông tin công khai.
 số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ số đánh giá thành công của đợt thử nghiệm
 được đặt ra từ đầu, trước khi biết kết quả. *Dấu hiệu bốn*, có báo cáo đánh giá công khai khi đợt
 thử nghiệm kết thúc, nêu cả những gì không đạt. *Dấu hiệu năm*, có kịch bản thoát và cơ sở pháp lý
-rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi thời hạn hết: chuyển thành khung chính
+rõ cho kịch bản ấy, tức là biết trước việc gì xảy ra khi hết thời hạn: chuyển thành khung chính
 thức, gia hạn theo điều kiện nào hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới,
 thiếu lối ra định trước thì sandbox khó tạo ra thay đổi nào, dù kéo dài bao lâu.
 
@@ -55,7 +55,7 @@ tin* (cơ chế có thể đang vận hành nhưng không có kết quả công 
 đạt* (dạng thứ nhất); *thực hiện đủ mà công cụ không hiệu quả* (dạng thứ hai). Phép tách này giúp
 tránh hai kết luận vội: không tìm thấy kết quả công khai chỉ cho thấy giới hạn về minh bạch, chưa
 chứng minh hành vi không đổi; một chỉ số xấu đi chưa chứng minh thực thi kém nếu rủi ro nền đang
-tăng. Trạng thái thiết kế thiếu, khi văn bản vẫn được tính là đã có khung, cũng sinh ra hình thức (mục 2.1, Bảng 12.1).
+tăng. Trạng thái thiết kế thiếu, khi văn bản vẫn được tính là đã có khung, cũng sinh ra tình trạng hình thức (mục 2.1, Bảng 12.1).
 
 
 ## Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)
@@ -94,7 +94,7 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4
 và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4.
 
-## Phiếu rà dự thảo (Phụ lục 5 của sách)
+## Phiếu rà soát dự thảo (Phụ lục 5 của sách)
 
 *Phiếu này gom vào một chỗ các câu hỏi kiểm tra nằm rải trong sách và xếp chúng theo các bước của
 quy trình xây dựng văn bản. Người dùng có thể đi lần lượt từng nhóm khi chuẩn bị hồ sơ hoặc chỉ
