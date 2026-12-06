@@ -82,9 +82,7 @@ mục 11.4)
 
 **Dịch vụ tin cậy**: *trust services*
 
-**Dựa trên hiệu năng**: *performance-based*
-
-**Dựa trên mục tiêu / dựa trên kết quả**: *goal-based / outcome-based*
+**Dựa trên mục tiêu / dựa trên kết quả**: *goal-based / outcome-based, performance-based*
 
 **Dựa trên quy tắc**: *rule-based*
 

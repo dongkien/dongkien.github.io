@@ -55,7 +55,7 @@ tin* (cơ chế có thể đang vận hành nhưng không có kết quả công 
 đạt* (dạng thứ nhất); *thực hiện đủ mà công cụ không hiệu quả* (dạng thứ hai). Phép tách này giúp
 tránh hai kết luận vội: không tìm thấy kết quả công khai chỉ cho thấy giới hạn về minh bạch, chưa
 chứng minh hành vi không đổi; một chỉ số xấu đi chưa chứng minh thực thi kém nếu rủi ro nền đang
-tăng.
+tăng. Trạng thái thiết kế thiếu, khi văn bản vẫn được tính là đã có khung, cũng sinh ra hình thức (mục 2.1, Bảng 12.1).
 
 
 ## Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)
@@ -75,7 +75,7 @@ ra dạng hình thức riêng mà giữ cho các dạng kia tồn tại.
 | Thử nghiệm không công bố kết quả | Sandbox ngân hàng mới công bố số hồ sơ, chưa công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
 | Quyền gỡ không kèm nghĩa vụ khôi phục | Đồng hồ 6 giờ, 24 giờ, 48 giờ để gỡ, không đồng hồ nào để khôi phục nội dung gỡ nhầm | NCTH 9.4.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
 | Khoảng giữa các luật | Hai phép phân loại rủi ro (từ 1/7/2027 có thể là ba) cho cùng một hệ thống AI; văn bản gộp hồ sơ, chưa nối kết quả | 10.3, NCTH 10.4.4 | Tầng điều phối kỹ thuật thường trực, trung lập |
-| Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ, tự báo cáo sự cố | 11.1, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng |
+| Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ (theo cách đọc ở mục 11.4), tự báo cáo sự cố | 11.1, 11.4, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng |
 | Thước đo đếm đầu ra | Chỉ số cải cách hành chính chấm kế hoạch văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến | 12.3 | Đo kết quả đã kiểm chứng |
 
 : Bảng 12.1. Các cơ chế sinh cấu trúc quản trị hình thức. Nguồn: tác giả tổng hợp từ các chương.
