@@ -45,9 +45,7 @@ với dữ liệu gốc, xem bài học của đợt thử có dẫn tới thay 
 ## Phép tách bốn trạng thái (mục 12.2)
 
 Khi xem xét một cơ chế qua dữ liệu công khai, cần phân biệt bốn
-trạng thái: *thiết kế thiếu* (nguồn thứ ba); *chưa đủ thông
-tin* (cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá); *thực hiện không
-đạt* (nguồn thứ nhất); *thực hiện đủ mà công cụ không hiệu quả* (nguồn thứ hai). Xếp một cơ chế vào trạng thái chưa đủ thông tin chỉ có nghĩa là người quan sát chưa có dữ liệu để nhận định; xếp vào một trong ba trạng thái còn lại là đã nhận định về chính cơ chế. Phép tách này giúp
+trạng thái: *thiết kế thiếu*; *chưa đủ thông tin* (cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá); *thực hiện không đạt*; *thực hiện đủ mà công cụ không hiệu quả*. Xếp một cơ chế vào trạng thái chưa đủ thông tin chỉ có nghĩa là người quan sát chưa có dữ liệu để nhận định; xếp vào một trong ba trạng thái còn lại là đã nhận định về chính cơ chế. Phép tách này giúp
 tránh hai kết luận vội: không tìm thấy kết quả công khai chỉ cho thấy giới hạn về minh bạch, chưa
 chứng minh hành vi không đổi; một chỉ số xấu đi chưa chứng minh thực thi kém nếu rủi ro nền đang
 tăng.

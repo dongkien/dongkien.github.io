@@ -66,8 +66,6 @@ không xử lý một hành vi có hại / trừng phạt một hành vi thực 
 
 **Chủ thể (của quản trị)**: *actor*
 
-**Chuẩn mực chung**: *standard* (đối lập với quy tắc, *rule*, theo Kaplow, 1992)
-
 **Chuẩn mực xã hội**: *social norms* (một trong bốn phương thức điều tiết của Lessig, phương thức
 duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mục 2.4)
 
@@ -315,6 +313,8 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Thực thi có chọn lọc**: *selective enforcement* (một trong tám cách giải thích được đặt cạnh giả thuyết thước đo để lý giải vì sao tình trạng hình thức kéo dài; theo cách giải thích này, cường độ kiểm tra chênh nhau nhiều giữa các doanh nghiệp cùng ngành
 và cùng quy mô nhưng không đổi khi bộ tiêu chí đổi; mục 12.3)
+
+**Tiêu chuẩn chung**: *standard* (đối lập với quy tắc, *rule*, theo Kaplow, 1992)
 
 **Tính bất định**: *uncertainty*
 
