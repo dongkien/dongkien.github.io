@@ -23,7 +23,7 @@ Câu 1-5 là năm dấu hiệu ở mục 8.11; câu 6-8 là ba câu hỏi ở L�
 
 ## Năm dấu hiệu kiểm tra từ bên ngoài
 
-Trước khi hỏi một cơ chế được làm thật hay làm cho có, cần biết thông tin công khai có đủ để đánh giá hay không. Năm dấu hiệu dưới đây giúp biết thông tin công khai đã đủ hay chưa, mà dấu hiệu nào cũng kiểm chứng được từ nguồn công khai.
+Trước khi hỏi một cơ chế được làm thật hay làm cho có, cần biết thông tin công khai có đủ để đánh giá hay không. Năm dấu hiệu dưới đây giúp trả lời câu hỏi ấy. Dấu hiệu nào cũng kiểm chứng được từ nguồn công khai.
 
 *Dấu hiệu một*, điều kiện tham gia được công bố trước, đủ cụ thể để doanh nghiệp tự biết mình có
 đủ điều kiện hay không. *Dấu hiệu hai*, kết quả áp dụng được công bố định kỳ; với sandbox, đó là

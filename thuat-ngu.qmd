@@ -25,6 +25,8 @@ Sabel và Zeitlin, 2010; mục 12.6)
 đứng yên hoặc sa sút suốt nhiều năm dù cải cách vẫn diễn ra; bắt chước đồng dạng là một cơ chế dẫn
 tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017; Dẫn nhập mục 4, mục 12.2)
 
+**Bên ngăn được rủi ro với chi phí thấp nhất**: *cheapest cost avoider* (bên nên chịu chi phí tai nạn theo tiêu chí của Calabresi (1970); mục 5.3, 5.6, 11.5)
+
 **Bí danh**: *pseudonym* (mã thay cho số định danh trong nhật ký xác thực, riêng cho mỗi cặp người dùng và bên chấp nhận; mục 7.6)
 
 **Bỏ lọt vi phạm / xử lý nhầm**: *false negative / false positive* (âm tính giả / dương tính giả;
@@ -72,7 +74,7 @@ duy nhất không có đòn bẩy riêng trong ba đòn bẩy thiết kế; mụ
 **Con đường lai**: *hybrid path* (cách Việt Nam kết hợp yếu tố của cả ba mô hình điều tiết công nghệ
 mà Bradford (2023) phân biệt: do thị trường, do quyền, do nhà nước dẫn dắt; NCTH 10.4.3)
 
-**Con người trong vòng lặp**: *human-in-the-loop*
+**Con người tham gia quyết định**: *human-in-the-loop* (người có thẩm quyền xem xét, can thiệp vào quyết định của hệ thống AI và dừng được hệ thống; mục 5.4, NCTH 5.5.4, mục 11.3)
 
 **Công nghệ pháp quy**: *regtech*
 
@@ -169,6 +171,8 @@ tăng theo số người dùng, ở cùng phía hay ở phía bên kia của n�
 
 **Kiểm toán thuật toán**: *algorithmic audit*
 
+**Kiểm tra thuật toán từ bên ngoài**: *external algorithmic audit* (giới nghiên cứu, nhà báo dữ liệu và xã hội dân sự tự kiểm tra một hệ thống thuật toán từ đầu ra của hệ thống, không cần bên vận hành hợp tác; gọn là kiểm tra từ bên ngoài; NCTH 9.4.4, mục 11.8)
+
 **Kiến trúc lựa chọn**: *choice architecture*
 
 **Kiến trúc như hạ tầng xã hội**: *architecture as social infrastructure*
@@ -176,8 +180,6 @@ tăng theo số người dùng, ở cùng phía hay ở phía bên kia của n�
 **Lấy con người làm trung tâm**: *human-centred*
 
 **Liên thông**: *interoperability*
-
-**Lớp chắn tự động**: *guardrails*
 
 **Mã là luật**: *code is law*
 
@@ -206,8 +208,7 @@ dịch gây ra cho người ngoài cuộc và không được phản ánh trong 
 
 **Người gác cổng**: *gatekeeper*
 
-**Người tránh chi phí rẻ nhất**: *cheapest cost avoider* (bên có thể tránh tổn thất với chi phí
-thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Calabresi (1970); mục 5.3, 5.6)
+**Người gánh lỗi thay hệ thống**: *moral crumple zone* (người vận hành gần nhất phải chịu trách nhiệm thay cho hệ thống kỹ thuật mà họ không kiểm soát được; NCTH 5.5.4)
 
 **Nhà quản trị mới**: *the new governors*
 
@@ -241,7 +242,7 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Quản trị số**: *digital governance*
 
-**Quản trị thích ứng**: *adaptive governance* (cơ chế mà cuốn sách đề xuất, mục 8.5)
+**Quản trị thích ứng**: *adaptive governance* (tên một dòng tài liệu có sẵn, khởi đầu từ quản trị tài nguyên chung; sách dùng theo nghĩa hẹp: theo dõi kết quả liên tục để điều chỉnh, mục 8.5)
 
 **Quản trị thử nghiệm**: *experimentalist governance*
 
@@ -259,6 +260,8 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Quyền lực phân tán**: *polyarchic distribution of power* (tình trạng không chủ thể nào đủ sức áp
 đặt lời giải của mình lên các bên còn lại; Sabel và Zeitlin, 2010; mục 12.6)
+
+**Rào chắn tự động**: *guardrails*
 
 **Riêng tư sai biệt**: *differential privacy* (tên khác thường gặp: riêng tư vi phân)
 
@@ -358,8 +361,6 @@ xem mục 9.3; khác với *comply or explain*, tức tuân thủ hoặc giải 
 **Ví danh tính số**: *digital identity wallet*
 
 **Vị trí nút**: *nodality* (mục 8.7)
-
-**Vùng hấp thụ trách nhiệm**: *moral crumple zone*
 
 **Vùng xám pháp lý**: *regulatory grey area*
 

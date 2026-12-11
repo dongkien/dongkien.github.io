@@ -71,8 +71,8 @@ là *kiểm thử đối kháng* (red-teaming): chủ động tấn công mô h�
 bất lợi nhất để tìm điểm gãy *trước khi* hệ thống gây hại. Khung quản lý rủi ro AI tạo sinh của
 Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ đã đưa kỹ thuật này vào các hành động đo lường (NIST,
 2024), còn Đạo luật AI của EU buộc mô hình đa dụng có rủi ro hệ thống phải qua kiểm thử đối kháng
-và lưu hồ sơ kiểm thử. Thứ hai là *lớp chắn tự động* (guardrails), lọc đầu vào bất
-thường và chặn đầu ra vượt ngưỡng an toàn. Lớp chắn không thay được "con người trong vòng lặp". Nó
+và lưu hồ sơ kiểm thử. Thứ hai là *rào chắn tự động* (guardrails), lọc đầu vào bất
+thường và chặn đầu ra vượt ngưỡng an toàn. Rào chắn không thay được việc con người tham gia quyết định. Rào chắn
 chỉ gắn với con người khi cảnh báo được chuyển cho người xử lý, theo "cơ chế bảo đảm khả năng giám
 sát và can thiệp của con người" mà báo cáo đánh giá tác động theo Nghị định 142/2026 (mục A) phải
 nêu.
