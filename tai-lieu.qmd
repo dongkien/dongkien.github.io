@@ -406,6 +406,9 @@ Kaplow, L. (1992). Rules versus standards: An economic analysis. *Duke Law Journ
 Kaplow, L., & Shavell, S. (1994). Optimal law enforcement with self-reporting of behavior. *Journal of Political
 Economy, 102*(3), 583-606. <https://doi.org/10.1086/261947>
 
+Katsh, E., & Rabinovich-Einy, O. (2017). *Digital justice: Technology and the internet of disputes*.
+Oxford University Press. <https://doi.org/10.1093/acprof:oso/9780190464585.001.0001>
+
 Kattel, R., & Mergel, I. (2019). Estonia's digital transformation: Mission mystique and the hiding
 hand. Trong M. E. Compton & P. 't Hart (Biên tập), *Great policy successes* (tr. 143-160). Oxford
 University Press. <https://doi.org/10.1093/oso/9780198843719.003.0008>
@@ -620,8 +623,6 @@ party audit ecosystem for AI governance. Trong *Proceedings of the 2022 AAAI/ACM
 AI, Ethics, and Society (AIES '22)* (tr. 557-571). ACM. <https://doi.org/10.1145/3514094.3534181>
 
 Ranchordás, S. (2021). Experimental regulations and regulatory sandboxes: Law without order? *Law and Method*. <https://doi.org/10.5553/REM/.000064>
-
-Rasul, I., & Rogger, D. (2018). Management of bureaucrats and public service delivery: Evidence from the Nigerian civil service. *The Economic Journal, 128*(608), 413-446. <https://doi.org/10.1111/ecoj.12418>
 
 Raudla, R., Juuse, E., Kuokštis, V., Cepilovs, A., Cipinys, V., & Ylönen, M. (2025). To sandbox
 or not to sandbox? Diverging strategies of regulatory responses to FinTech. *Regulation &
@@ -1020,7 +1021,7 @@ OECD Publishing. <https://doi.org/10.1787/de36fa62-en>
 
 Organisation for Economic Co-operation and Development [OECD]. (2026). *Tax challenges arising
 from the digitalisation of the economy: Global anti-base erosion model rules (Pillar Two),
-side-by-side package* [Khung bao trùm OECD/G20 về BEPS thông qua ngày 5/1/2026]. OECD.
+side-by-side package* [Khuôn khổ hợp tác toàn diện OECD/G20 về BEPS thông qua ngày 5/1/2026]. OECD.
 <https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/side-by-side-package.pdf>
 
 Organisation for Economic Co-operation and Development [OECD], & Korea Development Institute [KDI]. (2021).
@@ -1149,7 +1150,7 @@ European Union. (2024b). *Regulation (EU) 2024/1689 ngày 13/6/2024, Artificial 
 đổi bởi Regulation (EU) 2026/1744).
 
 European Union. (2024c). *Directive (EU) 2024/2831 ngày 23/10/2024 về cải thiện điều kiện làm
-việc trong lao động nền tảng* (hạn chuyển hóa vào nội luật: 2/12/2026).
+việc trong lao động nền tảng* (hạn nội luật hóa: 2/12/2026).
 
 European Union. (2024d). *Directive (EU) 2024/2853 ngày 23/10/2024 về trách nhiệm đối với sản phẩm
 có khuyết tật* (thay thế Chỉ thị 85/374/EEC; áp dụng với sản phẩm đưa ra thị trường hay đưa vào sử dụng sau
@@ -1540,6 +1541,10 @@ Quốc hội. (2015c). *Luật Tố tụng hành chính (Luật số 93/2015/QH1
 lực 1/7/2016; sửa đổi, bổ sung bởi Luật số 55/2019/QH14, Luật số 34/2024/QH15 và Luật số
 85/2025/QH15).
 
+Quốc hội. (2017). *Luật Trách nhiệm bồi thường của Nhà nước (Luật số 10/2017/QH14)*, thông qua
+20/6/2017 (hiệu lực 1/7/2018; sửa đổi, bổ sung bởi Luật số 81/2025/QH15 và Luật số 15/2026/QH16;
+đối chiếu trên Văn bản hợp nhất số 161/2026/VBHN-LQ-VPQH).
+
 Quốc hội. (2018a). *Luật Cạnh tranh (Luật số 23/2018/QH14)*, thông qua 12/6/2018 (hiệu lực
 1/7/2019; được sửa đổi, bổ sung bởi Luật số 27/2026/QH16, hiệu
 lực 1/7/2027).
@@ -1587,8 +1592,8 @@ ninh dữ liệu thông qua ngày 20/11/2026 sửa một số điều từ 1/7/2
 
 Quốc hội. (2025a). *Luật Ban hành văn bản quy phạm pháp luật (Luật số 64/2025/QH15)*, thông qua
 19/2/2025 (hiệu lực 1/4/2025; được sửa đổi, bổ sung bởi Luật số 87/2025/QH15; Quốc hội thông qua
-Luật Văn bản quy phạm pháp luật ngày 20/11/2026, hiệu lực 1/3/2027, văn bản được giới thiệu là sẽ
-thay luật này).
+Luật Văn bản quy phạm pháp luật, Luật số 32/2026/QH16, ngày 20/11/2026, hiệu lực 1/3/2027, thay
+luật này theo Điều 81).
 
 Quốc hội. (2025b). *Luật Công nghiệp công nghệ số (Luật số 71/2025/QH15)*, thông qua 14/6/2025
 (hiệu lực 1/1/2026; Chương IV về trí tuệ nhân tạo đã được Luật số 134/2025/QH15 bãi bỏ và thay
@@ -1718,7 +1723,10 @@ Business Today. (2024, 31 tháng 12). NPCI extends 30% UPI market share cap dead
 apps to December 2026. *Business Today*.
 <https://www.businesstoday.in/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31>
 
-Công an nhân dân. (2025, 20 tháng 8). Khi dữ liệu cá nhân thành hàng hóa. *Báo Công an nhân dân
+Công an nhân dân. (2025a, 13 tháng 8). Xét xử đường dây mua bán hơn 53 triệu dữ liệu thông tin cá nhân. *Báo Công an nhân dân
+điện tử*. <https://cand.com.vn/Ban-tin-113/xet-xu-duong-day-mua-ban-hon-53-trieu-du-lieu-thong-tin-ca-nhan--i777930>
+
+Công an nhân dân. (2025b, 20 tháng 8). Khi dữ liệu cá nhân thành hàng hóa. *Báo Công an nhân dân
 điện tử*. <https://cand.com.vn/Ho-so-Interpol/khi-du-lieu-ca-nhan-thanh-hang-hoa-i778679/>
 
 Đại biểu Nhân dân. (2023, 16 tháng 3). Nhóm đối tượng thu tiền tỷ từ bán thông tin cá nhân của khách hàng lĩnh án. *Báo Đại biểu Nhân dân*. <https://daibieunhandan.vn/tin-phap-luat/pho-truong-trung-tam-an-ninh-mang-thuoc-vnpt-cung-nhom-dong-pham-thu-tien-ty-tu-ban-thong-tin-ca-nhan-cua-khach-hang-i318971/>

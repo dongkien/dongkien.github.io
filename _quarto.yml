@@ -5,7 +5,7 @@ project:
 website:
   title: "Quản trị số"
   site-url: "https://dongkien.github.io/quantriso/"
-  description: "Trang đồng hành của sách chuyên khảo Quản trị số (Bùi Thị Lý, Đỗ Ngọc Kiên; NXB Kinh tế - Tài chính, 2026)"
+  description: "Trang web của sách chuyên khảo Quản trị số (Bùi Thị Lý, Đỗ Ngọc Kiên; NXB Kinh tế - Tài chính, 2026)"
   navbar:
     left:
       - href: index.qmd
@@ -21,7 +21,7 @@ website:
       - href: tai-lieu.qmd
         text: Tài liệu tham khảo
   page-footer:
-    center: "© 2026 Bùi Thị Lý và Đỗ Ngọc Kiên · Trang đồng hành của sách *Quản trị số* (Nhà xuất bản Kinh tế - Tài chính)"
+    center: "© 2026 Bùi Thị Lý và Đỗ Ngọc Kiên · Trang web của sách *Quản trị số* (Nhà xuất bản Kinh tế - Tài chính)"
 
 lang: vi
 format:

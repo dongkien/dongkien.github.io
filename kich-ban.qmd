@@ -1,11 +1,12 @@
 ---
-title: "Hai kịch bản phân tích bổ sung"
-subtitle: "Bản đầy đủ của Phụ lục 3, mục A và B"
+title: "Phụ lục 3: kịch bản, thiết kế kiểm định, độ trễ ban hành"
+subtitle: "Bản đầy đủ của Phụ lục 3, mục A đến D (bản in giữ Bảng PL3.1 và mục E)"
 ---
 
-Hai kịch bản dưới đây bổ sung cho mục 12.5 của sách, được xây dựng từ khung phân tích của sách chứ
-không gắn với doanh nghiệp hay cơ quan nào. Trích dẫn tác giả-năm tra ở trang
-[Tài liệu tham khảo](tai-lieu.qmd).
+Hai kịch bản A và B bổ sung cho mục 12.5 của sách, được xây dựng từ khung phân tích của sách chứ
+không gắn với doanh nghiệp hay cơ quan nào. Mục C trình bày chi tiết thiết kế kiểm định nêu ở Kết
+luận, mục 5. Mục D trình bày độ trễ ban hành văn bản hướng dẫn, làm số liệu mô tả cho mục 12.3.
+Trích dẫn tác giả-năm tra ở trang [Tài liệu tham khảo](tai-lieu.qmd).
 
 ## A. Quyền riêng tư như lợi thế cạnh tranh
 
@@ -41,7 +42,6 @@ phương thức và tên tổ chức đánh giá, tức một xếp hạng đạ
 chiều để so sánh hai hệ thống cùng đạt. Nhãn cũng chỉ nên xác nhận những chiều đo được, kèm kiểm
 tra lại định kỳ.
 
-: Nghị định số 142/2026/NĐ-CP, khoản 6 Điều 13 (Chính phủ, 2026b).
 
 Đòn bẩy đáng nhấn mạnh nhất là mua sắm công, vì nhà nước là một trong những khách hàng lớn nhất
 của dịch vụ số, nhưng cơ sở pháp lý cho đòn bẩy này mới có một nửa. Nghị định 142/2026 buộc cơ
@@ -59,13 +59,11 @@ mua, kiểm chứng được và có đủ nhà cung cấp đáp ứng. Với d�
 việc khai thác dữ liệu, phần thưởng từ thị trường yếu hơn, nên thị trường chỉ gánh bớt một phần
 việc của thanh tra.
 
-: Nghị định 142/2026, Điều 20.
 
-: Luật Đấu thầu (Luật số 22/2023/QH15), khoản 3 Điều 44, theo bản sửa đổi bởi Luật
 số 90/2025/QH15 (Quốc hội, 2023c). Luật Đấu thầu (sửa đổi) thông qua ngày 21 tháng 11 năm 2026, có
 hiệu lực từ ngày 1 tháng 3 năm 2027 (theo báo chí); sách chưa đọc điều tương ứng của luật này.
 
-## B. Kiểm thử đối kháng cho trí tuệ nhân tạo
+## B. Kiểm thử đối kháng và kiểm chứng độc lập cho trí tuệ nhân tạo
 
 Kịch bản này gắn hai thực hành kỹ thuật đã phổ biến trong ngành vào các nghĩa vụ minh bạch, an
 toàn và chế độ thanh tra, kiểm tra mà Luật 134 đặt cho AI rủi ro cao. Thứ nhất
@@ -79,10 +77,8 @@ chỉ gắn với con người khi cảnh báo được chuyển cho người x�
 sát và can thiệp của con người" mà báo cáo đánh giá tác động theo Nghị định 142/2026 (mục A) phải
 nêu.
 
-: Đạo luật AI của Liên minh châu Âu, Điều 55, áp dụng từ tháng 8 năm 2025 (European
 Union, 2024b).
 
-: Nghị định 142/2026, Điều 20.
 
 Hai kỹ thuật ấy biến "độ bền và an toàn của AI" từ *lời hứa* thành một đại lượng *đo được*, có kết
 quả để báo cáo và kiểm toán. Nhà nước không phải tự viết chi tiết kỹ thuật mà có thể yêu cầu "phải
@@ -93,30 +89,157 @@ thử đối kháng và trách nhiệm giải trình kiểm chứng được và
 điều kiện dùng AI rủi ro cao trong khu vực công. Thiếu nội dung ấy, đánh giá
 sự phù hợp dễ thành một bước làm hồ sơ, tức dạng khoảng cách ẩn thứ hai (mục 12.2).
 
-: Nghị định 142/2026, khoản 4 Điều 13.
 
-Gần với kịch bản B là phương án thí điểm nguyên tắc hai ở mục 12.4 (đơn vị kiểm toán dùng chung)
-trên hệ thống chấm điểm tín dụng bằng AI (Bảng PL3.1), không gồm sandbox Nghị định 94/2025 vì tới
-đợt tổng kết tháng 6 năm 2026 sandbox ấy chưa có thử nghiệm nào để đo (mục 8.1). Hai mốc trong bảng
-bám hai cách hiểu hạn tuân thủ mà Quyết định 33/2026 đặt cho hệ thống thuộc Danh mục đã hoạt động
-từ trước (mục 11.2): đo trạng thái ban đầu trước mốc sớm, lập thiết chế trước mốc muộn.
+Bảng PL3.1 nêu phương án áp dụng thí điểm nguyên tắc hai ở mục 12.4 (đơn vị kiểm toán dùng chung) cho hệ thống chấm điểm tín dụng bằng AI. Kịch bản 12.5.1 cũng áp dụng thử khung cho hệ
+thống ấy, nhưng đặt hệ thống trong sandbox theo Nghị định 94/2025.
+Phương án ở đây không gồm sandbox, vì tới đợt tổng kết tháng 6 năm 2026 sandbox chưa có thử
+nghiệm nào để đo (mục 8.1).
+Hai mốc chuẩn bị trong bảng được thiết kế tương đối theo lộ trình tuân thủ của từng nhóm hệ thống
+(mục 11.2, 12.4).
 
 | Hạng mục | Phương án |
 |--------------------|------------------------------------------------------------|
-| Lĩnh vực và phạm vi | Hệ thống chấm điểm tín dụng bằng AI ở tổ chức tín dụng, kể cả hệ thống ra ngoài nhóm rủi ro cao nhờ phê duyệt độc lập hoặc ngưỡng 50 triệu đồng (mục 11.4); mẫu gồm hệ thống tự nguyện và hệ thống được chỉ định ngẫu nhiên (nhóm sau cần văn bản giao nhiệm vụ, mục 12.4), đánh giá tách riêng nhóm tự nguyện |
+| Lĩnh vực và phạm vi | Hệ thống chấm điểm tín dụng bằng AI ở tổ chức tín dụng, kể cả hệ thống đã ra khỏi Danh mục (NCTH 5.5.1, mục 11.4). Mẫu gồm hệ thống do tổ chức tín dụng tự nguyện đưa vào và hệ thống được chỉ định ngẫu nhiên (nhóm sau cần văn bản giao nhiệm vụ, mục 12.4), đánh giá tách riêng nhóm tự nguyện |
 | Chủ thể | Ngân hàng Nhà nước chủ trì, cùng Bộ Khoa học và Công nghệ và cơ quan chuyên trách bảo vệ dữ liệu cá nhân; đơn vị kiểm toán dùng chung lo phần kỹ thuật |
-| Chuẩn bị | Đo trạng thái ban đầu (tỷ lệ cán bộ đổi quyết định của máy, số khiếu nại) bằng quyền thanh tra sẵn có, xong trước 1/3/2027; lập thiết chế kiểm chứng (văn bản, phương pháp, quy chế tài trợ và xung đột lợi ích, tiếp cận dữ liệu), xong trước 1/9/2027 |
-| Vận hành | Đối chiếu hồ sơ vay chọn ngẫu nhiên, cả duyệt lẫn từ chối, với nhật ký hệ thống; kiểm thử thiên lệch; kiểm tra phê duyệt "độc lập" qua tỷ lệ đổi quyết định và thời gian xem xét; ít nhất một chu kỳ báo cáo |
+| Chuẩn bị | Trước ngày 1 tháng 3 năm 2027 (mốc sớm hơn trong hai cách hiểu ở mục 11.2), dùng quyền thanh tra sẵn có để chuẩn hóa cấu trúc nhật ký ghi đè tại 2-3 ngân hàng tiên phong và đo trạng thái ban đầu (tỷ lệ đề xuất của máy bị người ghi đè, số khiếu nại). Lập thiết chế kiểm chứng (văn bản, phương pháp, quy chế tài trợ và xung đột lợi ích, tiếp cận dữ liệu) trước hạn tuân thủ của nhóm y tế, giáo dục, tài chính |
+| Vận hành | Đối chiếu hồ sơ vay chọn ngẫu nhiên, cả duyệt lẫn từ chối, với nhật ký hệ thống có gắn mã băm mật mã của phiên bản mô hình (*model version hash*) để chống đánh tráo mô hình khi kiểm toán; kiểm thử thiên lệch bằng cặp hồ sơ giả lập trong phân phối dữ liệu thật; kiểm tra phê duyệt "độc lập" qua tỷ lệ ghi đè và thời gian xem xét; ít nhất một chu kỳ báo cáo |
 | Đánh giá | Báo cáo công khai, nêu cả phần không đạt (dấu hiệu bốn, mục 8.11); quyết định mở rộng, sửa hay dừng, kèm lý do |
-| Nhân sự theo chức năng | Phân tích dữ liệu, kiểm toán mô hình; pháp lý; nghiệp vụ tín dụng; đại diện người vay; thư ký, quản lý dữ liệu |
-| Kinh phí | Ngân sách cố định từ nhiệm vụ chi sẵn có, không thu phí theo vụ; tài trợ hợp tác, nếu có, chỉ bù giai đoạn đầu |
-| Dữ liệu | Nhận trong cuộc thanh tra, kiểm tra của cơ quan có thẩm quyền hoặc theo văn bản giao nhiệm vụ (điều kiện ở nguyên tắc hai), cùng nghĩa vụ bảo mật; dữ liệu người vay khử nhận dạng ở mức đủ cho kiểm toán |
+| Nhân sự theo chức năng | Phân tích dữ liệu, kiểm toán mô hình; kỹ sư vận hành mô hình học máy và an toàn thông tin; pháp lý; nghiệp vụ tín dụng; đại diện người vay; thư ký, quản lý dữ liệu |
+| Kinh phí | Ngân sách cố định từ nhiệm vụ chi sẵn có (hoặc đặt hàng dịch vụ công với mạng lưới phòng thí nghiệm đại học), không thu phí theo vụ; tài trợ hợp tác, nếu có, chỉ bù chi phí giai đoạn đầu |
+| Dữ liệu | Nhận trong cuộc thanh tra, kiểm tra của cơ quan có thẩm quyền hoặc theo văn bản giao nhiệm vụ (điều kiện ở nguyên tắc hai), cùng nghĩa vụ bảo mật; ưu tiên kiểm toán tại chỗ qua môi trường phòng sạch dữ liệu (*on-premise clean room*) khi dữ liệu vi mô giữ thuộc tính nhóm có rủi ro tái nhận dạng cao |
 | Xử lý bất đồng | Doanh nghiệp phản đối qua cơ quan yêu cầu kiểm toán; bất đồng giữa các cơ quan đưa lên diễn đàn của nguyên tắc bốn |
-| Chỉ báo ba cấp | Như hàng hai của Bảng 12.3; với người vay: quyết định từ chối bị đảo khi xem xét lại, khiếu nại được giải quyết |
-| Mở rộng | Khi phương pháp đã được dùng thử, công bố và có cơ quan ngoài Ngân hàng Nhà nước gửi yêu cầu; tới y tế, giáo dục |
-| Kết thúc hoặc thiết kế lại | Phải sống bằng phí theo từng vụ; không cơ quan nào gửi yêu cầu; báo cáo không được công bố |
+| Chỉ báo ba cấp | Như hàng hai của Bảng 12.3; với người vay: tỷ lệ quyết định từ chối sai được phát hiện qua mẫu kiểm tra độc lập, khiếu nại được giải quyết |
+| Mở rộng | Sang y tế, giáo dục, khi phương pháp đã được dùng thử, công bố và có cơ quan ngoài Ngân hàng Nhà nước gửi yêu cầu |
+| Kết thúc hoặc thiết kế lại | Khi đơn vị phải trông vào phí thu theo từng vụ, khi không cơ quan nào gửi yêu cầu, hay khi báo cáo không được công bố |
 
 : Bảng PL3.1. Phương án thí điểm kiểm chứng độc lập hệ thống chấm điểm tín dụng bằng AI. Các ô là giả
 thuyết thiết kế. Nguồn: tác giả lập từ mục 8.1, mục 12.4, Bảng 12.2, Bảng 12.3; mốc tuân thủ theo
 Quyết định 33/2026, khoản 1 Điều 4.
+
+## C. Thiết kế kiểm định mệnh đề hẹp về thước đo
+
+Mục này trình bày chi tiết thiết kế kiểm định mệnh đề hẹp về thước đo (mục 12.3) mà Kết
+luận, mục 5 nêu tóm tắt. Thiết kế dùng hai ranh giới của đợt thí điểm chấm điểm công tác xây dựng
+pháp luật theo Quyết định 1205. Ranh giới thứ nhất là danh mục văn bản được chấm, gồm luật, pháp
+lệnh, nghị quyết do Chính phủ trình, văn bản quy định chi tiết được Thủ tướng phân công và văn bản
+quy định biện pháp thi hành được giao trong chương trình công tác. Ranh giới thứ
+hai là cấp ban hành: văn bản quy định chi tiết của chính quyền cấp tỉnh nằm ngoài phạm vi Đề án
+thí điểm theo Quyết định 1205. Công điện 36 lại chỉ gửi bộ trưởng, thủ trưởng cơ quan ngang
+bộ. Vì vậy nhóm văn bản cấp tỉnh không trực tiếp chịu sự điều chỉnh của Quyết định 1205 hay Công điện 36. Dù vậy, nhóm
+ấy vẫn chịu tác động của bộ tiêu chí cấp tỉnh trong Chỉ số cải cách hành chính, nên phép so sánh với nhóm này chỉ có giá trị nếu bộ tiêu chí ấy không đổi trong thời gian thí điểm. Phép so sánh chính nằm ngay trong từng văn bản. Lấy chênh lệch giữa phần được chấm (tiến độ, tính hợp pháp) và phần không được chấm (văn bản
+có chỉ ra cách kiểm chứng nghĩa vụ hay không, có phải sửa vì khó thi hành hay không) của cùng văn
+bản, rồi xem chênh lệch ấy đổi thế nào từ trước sang sau khi bắt đầu chấm điểm. Sau đó đối chiếu mức thay đổi này với mức thay đổi của cùng chênh lệch ấy ở văn bản cấp tỉnh. Đó là thiết kế sai biệt ba lớp
+(*triple differences*). Lớp so sánh trong từng văn bản giúp loại bỏ những yếu tố tác động như nhau lên cả hai phần của một văn bản, như độ khó của lĩnh vực hay năng lực của đơn vị soạn thảo. Thay đổi của phần không
+được chấm cần được báo cáo riêng, vì chênh lệch có thể tăng chỉ do phần được chấm khá lên (mục E).
+Số văn bản đã ít, sai số chuẩn lại phải tính theo cụm cấp bộ, vì điểm được tính ở cấp bộ mà chỉ có
+chưa tới hai chục bộ, cơ quan ngang bộ. Với số cụm ít như vậy, kiểm định dùng sai số chuẩn theo
+cụm thông thường bác bỏ giả thuyết không với tần suất cao hơn mức ý nghĩa danh nghĩa, nên cần dùng
+phương pháp bootstrap theo cụm kiểu "wild" (*wild cluster bootstrap*; Cameron và cộng sự, 2008).
+Dù dùng cách ấy, độ mạnh của kiểm định vẫn thấp, nên một kết quả không có ý nghĩa thống kê chưa đủ
+để bác bỏ mệnh đề. Các biến đo phần không được chấm cũng chỉ là biến thay thế: chúng dựa trên
+chính văn bản, chưa đo trực tiếp việc kiểm chứng tuân thủ trên thực tế (mục 12.3).
+
+Thiết kế ấy cần lịch sử ban hành và sửa đổi của từng văn bản, danh mục văn bản được chấm và điểm
+số (có thể phải xin, vì Quyết định 1205 chỉ buộc công bố hệ số điều chỉnh từng kỳ). Thiết kế cũng
+cần dữ liệu về những phần không được chấm của từng văn bản, do hai người mã hóa độc lập từ toàn
+văn theo bảng mã soạn trước. Bảng mã, giả thuyết và cách ước lượng cần được đăng ký trước khi thu
+thập dữ liệu, để kết quả không phụ thuộc vào những lựa chọn đưa ra sau khi đã thấy số liệu. Văn
+bản vào danh mục không được chọn ngẫu nhiên, nên phải kiểm tra xu hướng song song trên số liệu
+nhiều năm trước 2026. Quyết định 1205 ký ngày 6 tháng 7 năm 2026 và giao Bộ Tư pháp ra hướng dẫn
+trước ngày 15 tháng 8, nên quý III năm 2026 chỉ là kỳ xử lý một phần. Các bộ lại đã biết trước
+việc chấm điểm từ tháng 7. Do đó, khi ước lượng nên lấy quý IV năm 2026 làm kỳ xử lý đầy đủ, kèm kiểm tra xem văn bản có được dồn về trước kỳ chấm hay không. Công điện 36 ra trước kỳ chấm đầu
+tiên chỉ hơn hai tháng và nhắm vào văn bản quy định chi tiết, một nhóm lớn trong danh mục, nên ở
+cấp bộ khó tách tác động của hai văn bản. Chỗ lệch phạm vi giữa hai văn bản cho phép tách được một
+phần. Dự án luật và văn bản quy định biện pháp thi hành trong danh mục chịu sự điều chỉnh của Quyết định 1205 nhưng
+không thuộc tiêu chí bắt buộc của Công điện, dù Công điện vẫn nhắc trách nhiệm của người đứng đầu
+với cả hai nhóm văn bản này. Thiết kế có thể dùng hai nhóm so sánh, nhóm nào cũng có chỗ yếu. Nhóm thứ nhất là văn bản ngoài danh mục của cùng bộ. Nhóm này không hẳn nằm ngoài tác động của việc chấm điểm: nếu cơ chế đa nhiệm vụ thật sự vận hành, bộ sẽ bớt công sức
+dành cho những văn bản này. Khi ấy, chênh lệch đo được về tiến độ bị phóng đại theo chiều ủng hộ mệnh
+đề, còn chênh lệch ở phần không được chấm lại bị thu hẹp. Ngoài ra, Quyết định 1205 cộng điểm
+thưởng tiến độ cho văn bản phát sinh ngoài danh mục và khuyến khích các bộ tự chấm điểm trong lĩnh
+vực của mình. Vì những lý do ấy, văn bản ngoài danh mục của cùng bộ chỉ dùng cho phép kiểm tra phụ. Nhóm thứ hai là văn bản cấp tỉnh, do những bộ máy có
+năng lực soạn thảo khác hẳn cấp bộ làm ra, nên chênh lệch trong từng văn bản ở hai nhóm có thể đổi
+theo những xu hướng khác nhau ngay cả khi không có chấm điểm. Sau cùng, thí điểm chỉ kéo dài từ
+quý III năm 2026 đến quý III năm 2027 nên số văn bản ít, còn việc sửa đổi vì khó thi hành phải
+nhiều năm sau mới đo được.
+
+## D. Độ trễ ban hành văn bản hướng dẫn các luật về không gian số
+
+Mục 12.3 cho thấy Công điện 36 coi kết quả ban hành văn bản quy định chi tiết là tiêu chí bắt buộc
+khi đánh giá các bộ, còn Quyết định 1205 dành nửa số điểm cho tiến độ. Ở mục này, chúng tôi tính thử một chỉ báo gần với chỉ báo tiến độ ấy, dựa trên ngày ký và ngày có hiệu lực của chính những văn bản mà sách dẫn. Đây là bằng chứng mô tả. Mục này không kiểm định giả thuyết
+về thước đo nêu ở mục 12.3; thiết kế kiểm định là phần việc của mục C.
+
+Mẫu gồm các luật về không gian số có hiệu lực từ tháng 7 năm 2025 đến tháng 7 năm 2026 và có ít
+nhất một văn bản hướng dẫn được sách dẫn. Với mỗi luật, chúng tôi lấy những văn bản hướng dẫn mà
+sách phân tích, rồi ghi ngày ban hành và ngày có hiệu lực theo bảng tình trạng văn bản của sách
+(bản đầy đủ ở trang web của sách). Một văn bản được gắn với một luật khi luật giao trực tiếp việc ban
+hành văn bản đó hay khi tên văn bản chỉ rõ lĩnh vực của luật; phần căn cứ không dùng làm tiêu chí,
+vì một văn bản thường căn cứ vào nhiều luật. Độ trễ ban hành là số ngày từ ngày
+luật có hiệu lực đến ngày ký văn bản hướng dẫn; số âm nghĩa là văn bản được ký trước. Văn bản được
+coi là đúng hạn nếu được ký không muộn hơn ngày luật có hiệu lực. Bảng cũng ghi độ trễ hiệu lực,
+tức số ngày từ ngày luật có hiệu lực đến ngày văn bản có hiệu lực. Chỉ báo thứ hai sát với yêu cầu
+của Công điện 36 hơn, vì Công điện nhắc lại rằng văn bản quy định chi tiết phải có hiệu lực cùng
+thời điểm với luật. Mốc ngày luật có hiệu lực là quy ước để so sánh. Với một số
+văn bản chuyên đề, luật không đặt hạn ban hành, nên độ trễ chỉ là khoảng cách đến mốc ấy, không
+phải số ngày quá hạn. Văn bản được chia làm ba loại: nghị định quy định chi tiết luật, văn bản
+chuyên đề (kể cả văn bản sửa đổi) và nghị định xử phạt vi phạm hành chính. Tên Nghị định 330/2026
+nêu cả lĩnh vực an ninh mạng lẫn bảo vệ dữ liệu cá nhân, nên nghị định này được tính thành hai
+cặp. Các thống kê dưới đây tính theo cặp luật và văn bản (Bảng PL3.2).
+
+| Luật (ngày hiệu lực) | Văn bản hướng dẫn | Loại | Ban hành | Hiệu lực | Trễ ban hành (ngày) | Trễ hiệu lực (ngày) |
+|:--|:--|:--|:--|:--|--:|--:|
+| Luật Dữ liệu 2024 (1/7/2025) | Nghị định 165/2025/NĐ-CP | Chi tiết | 30/6/2025 | 1/7/2025 | -1 | 0 |
+| | Nghị định 169/2025/NĐ-CP | Chuyên đề | 30/6/2025 | 1/7/2025 | -1 | 0 |
+| | Nghị định 278/2025/NĐ-CP | Chuyên đề | 22/10/2025 | 22/10/2025 | 113 | 113 |
+| | Nghị định 314/2026/NĐ-CP | Chuyên đề | 8/8/2026 | 25/9/2026 | 403 | 451 |
+| | Nghị định 347/2026/NĐ-CP | Chuyên đề | 8/9/2026 | 15/9/2026 | 434 | 441 |
+| | Nghị định 363/2026/NĐ-CP | Xử phạt | 19/9/2026 | 11/11/2026 | 445 | 498 |
+| Luật Bảo vệ dữ liệu cá nhân 2025 (1/1/2026) | Nghị định 356/2025/NĐ-CP | Chi tiết | 31/12/2025 | 1/1/2026 | -1 | 0 |
+| | Nghị định 330/2026/NĐ-CP | Xử phạt | 19/8/2026 | 19/8/2026 | 230 | 230 |
+| Luật Công nghiệp công nghệ số 2025 (1/1/2026) | Nghị định 401/2026/NĐ-CP | Xử phạt | 4/11/2026 | 22/12/2026 | 307 | 355 |
+| Luật Trí tuệ nhân tạo 2025 (1/3/2026) | Thông tư 05/2026/TT-BKHCN | Chuyên đề | 10/3/2026 | 10/3/2026 | 9 | 9 |
+| | Nghị định 142/2026/NĐ-CP | Chi tiết | 30/4/2026 | 1/5/2026 | 60 | 61 |
+| | Quyết định 33/2026/QĐ-TTg | Chuyên đề | 30/6/2026 | 15/8/2026 | 121 | 167 |
+| | Thông tư 53/2026/TT-NHNN | Chuyên đề | 30/9/2026 | 15/11/2026 | 213 | 259 |
+| | Nghị định xử phạt riêng | Xử phạt | chưa thấy | chưa thấy | ≥ 274 | chưa thấy |
+| Luật An ninh mạng 2025 (1/7/2026) | Nghị định 333/2026/NĐ-CP | Chi tiết | 19/8/2026 | 19/8/2026 | 49 | 49 |
+| | Nghị định 330/2026/NĐ-CP | Xử phạt | 19/8/2026 | 19/8/2026 | 49 | 49 |
+| Luật 118/2025/QH15 sửa Luật Căn cước (1/7/2026) | Nghị định 320/2026/NĐ-CP | Chuyên đề | 13/8/2026 | 28/9/2026 | 43 | 89 |
+
+: Bảng PL3.2. Độ trễ giữa ngày luật có hiệu lực và ngày ban hành, ngày có hiệu lực của các văn bản hướng dẫn do sách dẫn, tính đến ngày 30 tháng 11 năm 2026. Nguồn: tác giả tính từ ngày ban hành và ngày hiệu lực ghi ở bảng tình trạng văn bản và Danh mục tài liệu tham khảo. Số âm nghĩa là văn bản được ký trước ngày luật có hiệu lực. Tên Nghị định 330/2026 nêu cả hai lĩnh vực nên nghị định được tính hai lần. Dòng nghị định xử phạt riêng của Luật Trí tuệ nhân tạo 2025 chỉ ghi số ngày đã qua tính đến ngày 30 tháng 11 năm 2026 và không được đưa vào thống kê. Luật Thương mại điện tử 2025 và Luật Chuyển đổi số 2025 không có dòng vì sách không dẫn văn bản quy định chi tiết của hai luật này. Luật Giao dịch điện tử 2023 và Luật Căn cước 2023 có hiệu lực từ ngày 1 tháng 7 năm 2024, ngoài khoảng thời gian của mẫu.
+
+Mẫu có 16 cặp đã có ngày ban hành, thuộc sáu luật. Ba cặp đúng hạn, cả ba được ký trước ngày luật
+có hiệu lực một ngày và có hiệu lực cùng ngày với luật. Đó là hai nghị định hướng dẫn Luật Dữ liệu
+2024 và nghị định quy định chi tiết Luật Bảo vệ dữ liệu cá nhân 2025. Trung vị độ trễ ban hành của
+toàn mẫu là 86,5 ngày, khoảng từ -1 đến 445 ngày. Con số chung này phụ thuộc nhiều vào việc sách
+chọn dẫn văn bản nào, nên cần đọc theo từng loại.
+
+Xét theo từng loại, trong bốn nghị định quy định chi tiết có hai văn bản đúng hạn. Hai văn bản còn lại
+là Nghị định 142/2026 hướng dẫn Luật 134 (trễ 60 ngày) và Nghị định 333/2026
+hướng dẫn Luật An ninh mạng 2025 (trễ 49 ngày). Tám văn bản chuyên đề có một văn bản đúng hạn,
+trung vị 117 ngày, khoảng từ -1 đến 434 ngày. Bốn cặp xử phạt đều trễ, trung vị 268,5 ngày, khoảng
+từ 49 đến 445 ngày. Riêng với Luật 134, đến ngày 30 tháng 11 năm 2026 chúng tôi chưa
+thấy nghị định xử phạt riêng nào, tức độ trễ ban hành ít nhất là 274 ngày.
+
+Hai nghị định quy định chi tiết bị trễ đều hướng dẫn luật được thông qua ngày 10 tháng 12 năm 2025.
+Luật 134 chỉ có 81 ngày từ khi thông qua đến khi có hiệu lực, ngắn hơn hẳn các
+luật khác trong mẫu. Công điện 36 cũng nêu rằng một phần nguyên nhân của tình trạng chậm ban hành
+văn bản quy định chi tiết là thời điểm có hiệu lực của luật được xác định chưa phù hợp. Lý do ấy có
+thể đúng với Luật 134, nhưng không giải thích được trường hợp Luật An ninh mạng
+2025, vốn có 203 ngày từ khi thông qua đến khi có hiệu lực, tương đương phần lớn các luật khác. Vì
+mẫu chỉ có bốn nghị định quy định chi tiết, nhận xét này mới dừng ở mức gợi ý.
+
+Các con số trên có bốn giới hạn. Thứ nhất, mẫu nhỏ. Thứ hai, mẫu chỉ gồm văn bản sách dẫn, mà sách
+chủ yếu phân tích văn bản đã ban hành. Phần lớn văn bản còn nợ đọng nằm ngoài bảng, nên độ trễ thật của
+từng luật có thể lớn hơn mức bảng cho thấy. Chẳng hạn, ngày 25 tháng 4 năm 2026 Công điện 36 ghi
+bốn văn bản quá hạn của Luật 134, còn bảng chỉ có hai trong số đó. Thứ ba, việc
+gắn văn bản với luật và việc xếp loại dựa trên tên văn bản và điều luật giao ban hành. Xếp theo
+cách khác thì trung vị từng loại có thể đổi. Thứ tư, chỉ báo đúng hạn chỉ đo đầu ra. Việc một văn bản ra kịp hạn không cho biết bên bị điều tiết có thay đổi hành vi hay không, cũng không cho biết nghĩa vụ trong văn bản có kiểm chứng được hay không. Điều bảng cho thấy chỉ là sự chênh lệch giữa các loại văn
+bản: trong mẫu này, nghị định quy định chi tiết ra sát mốc hơn nghị định xử phạt. Cả hai loại đều
+là đầu ra mà Công điện 36 yêu cầu, nên chênh lệch ấy không nói lên điều gì về mô hình đa nhiệm vụ ở mục
+12.3. Với 16 quan sát không được chọn ngẫu nhiên, bảng cũng không cho phép kết luận về nguyên nhân của chênh lệch.
+
+Danh mục hệ thống AI có rủi ro cao; khoản 5 Điều 26 giao Bộ trưởng Bộ Khoa học và Công nghệ ban
+hành khung đạo đức. Hai văn bản tương ứng là Quyết định 33/2026/QĐ-TTg và Thông tư
+05/2026/TT-BKHCN.
+
 

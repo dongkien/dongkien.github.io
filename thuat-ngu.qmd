@@ -7,6 +7,10 @@ in nghiêng là dạng gốc trong tài liệu nghiên cứu quốc tế.*
 
 **AI đáng tin cậy**: *trustworthy AI*
 
+**AI tác tử**: *AI agent* (hệ thống AI tự sử dụng các công cụ phần mềm khác để thực hiện một chuỗi hành động; mục 11.3)
+
+**Ẩn danh hóa**: *anonymisation* (xử lý để dữ liệu không còn gắn được với một người; khác với khử nhận dạng, vì dữ liệu đã khử nhận dạng vẫn mang rủi ro tái nhận dạng; NCTH 3.5.2, mục 4.2)
+
 **Ba đòn bẩy thiết kế**: *three design levers* (pháp luật, kiến trúc kỹ thuật, thị trường: ba nhóm
 công cụ mà nhà nước có thể dùng để chủ động đặt yêu cầu; Dẫn nhập mục 3, mục 2.4)
 
@@ -21,6 +25,8 @@ Sabel và Zeitlin, 2010; mục 12.6)
 đứng yên hoặc sa sút suốt nhiều năm dù cải cách vẫn diễn ra; bắt chước đồng dạng là một cơ chế dẫn
 tới bẫy này; Pritchett và cộng sự, 2013; Andrews và cộng sự, 2017; Dẫn nhập mục 4, mục 12.2)
 
+**Bí danh**: *pseudonym* (mã thay cho số định danh trong nhật ký xác thực, riêng cho mỗi cặp người dùng và bên chấp nhận; mục 7.6)
+
 **Bỏ lọt vi phạm / xử lý nhầm**: *false negative / false positive* (âm tính giả / dương tính giả;
 không xử lý một hành vi có hại / trừng phạt một hành vi thực ra là cạnh tranh lành mạnh; mục 6.3)
 
@@ -32,13 +38,13 @@ không xử lý một hành vi có hại / trừng phạt một hành vi thực 
 
 **Cấu trúc quản trị**: *governance structure*
 
-**Cấu trúc quản trị hình thức**: *decoupled governance structure* (nhãn phân tích của cuốn sách, gần với *decoupling* và *symbolic compliance* trong lý thuyết thể chế; không đồng nghĩa với *formal governance*, tức quản trị đã được chính thức hóa)
+**Cấu trúc quản trị hình thức**: *decoupled governance structure* (tình trạng luật đã ban hành, trông đầy đủ, mà không làm thay đổi được hành vi luật nhắm tới; sách coi đây là nguy cơ, chưa kết luận đã xảy ra; Dẫn nhập, mục 1; nhãn phân tích của cuốn sách, gần với *decoupling* và *symbolic compliance* trong lý thuyết thể chế; không đồng nghĩa với *formal governance*, tức quản trị đã được chính thức hóa)
 
 **Cấu trúc quản trị thích ứng**: *adaptive governance structure*
 
 **Chấm điểm xã hội**: *social scoring*
 
-**Chế độ điều tiết đa tâm**: *polycentric regulatory regime*
+**Chế độ điều tiết đa trung tâm**: *polycentric regulatory regime*
 
 **Chế tài dựa trên khuyến khích**: *incentive-based sanction*
 
@@ -78,6 +84,8 @@ mà Bradford (2023) phân biệt: do thị trường, do quyền, do nhà nướ
 trong danh mục thì không thuộc diện, như Danh mục hệ thống AI rủi ro cao theo Nghị định 142/2026;
 mục 11.4)
 
+**Deepfake**: *deepfake* (ảnh, video giả do AI tạo; có thể được chèn thẳng vào luồng hình ảnh mà không qua camera; NCTH 7.5.2, mục 11.3)
+
 **Dịch chuyển dữ liệu**: *data portability*
 
 **Dịch vụ tin cậy**: *trust services*
@@ -88,8 +96,7 @@ mục 11.4)
 
 **Đa kết nối**: *multi-homing*
 
-**Đa nhiệm vụ**: *multitask* (mô hình trong đó thưởng mạnh cho phần việc đo được sẽ khiến người
-làm lơ là phần không đo được; Holmström và Milgrom, 1991; mục 12.3)
+**Đa nhiệm vụ**: *multitask* (mô hình trong đó thưởng mạnh cho phần việc đo được sẽ khiến người được giao việc lơ là phần không đo được; Holmström và Milgrom, 1991; mục 12.3)
 
 **Điểm nghẽn**: *bottleneck* (mục 12.3)
 
@@ -114,7 +121,9 @@ cơ quan theo đuổi nhiều sứ mệnh; Dewatripont và cộng sự, 1999; m�
 
 **Đơn kết nối**: *single-homing*
 
-**Gánh việc khi chưa đủ sức**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt năng lực hiện có; Pritchett và cộng sự, 2013; mục 12.4)
+**Gánh việc khi chưa đủ sức**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt quá năng lực hiện có; Pritchett và cộng sự, 2013; mục 12.4)
+
+**Giao diện lập trình ứng dụng mở**: *open API*
 
 **Hạ tầng số công**: *digital public infrastructure (DPI)*
 
@@ -142,9 +151,11 @@ tăng theo số người dùng, ở cùng phía hay ở phía bên kia của n�
 
 **Khả năng dự đoán**: *foreseeability*
 
-**Khóa chân**: *lock-in*
+**Khóa chặt**: *lock-in*
 
 **Khoảng cách ẩn**: *hidden implementation gap*
+
+**Khoảng trống kiểm chứng**: *verification gap* (trường hợp văn bản giao nghĩa vụ hoặc dựa vào thông tin tự khai báo mà chưa có kênh kiểm chứng hoặc chế tài đi kèm; khoảng trống này thấy được trên điều khoản và mở ra nguy cơ cấu trúc quản trị rơi vào tình trạng hình thức; là một dạng của khoảng trống quản trị; Dẫn nhập, mục 1; mục 12.1)
 
 **Khoảng trống quản trị**: *governance gap*
 
@@ -172,6 +183,8 @@ tăng theo số người dùng, ở cùng phía hay ở phía bên kia của n�
 
 **Mệnh lệnh và kiểm soát**: *command-and-control*
 
+**Mô hình AI đa dụng**: *general-purpose AI model*
+
 **Môi giới dữ liệu**: *data broker*
 
 **Mục đích / phương tiện**: *ends / means*
@@ -198,7 +211,9 @@ thấp nhất, là bên nên chịu chi phí tai nạn theo tiêu chí của Cal
 
 **Nhà quản trị mới**: *the new governors*
 
-**Nút cổ chai cạnh tranh**: *competitive bottleneck* (cấu hình thị trường hai phía trong đó một
+**Nhật ký chỉ cho ghi thêm**: *append-only log* (nhật ký chỉ cho thêm dòng mới, không cho sửa, xóa dòng cũ; ở mục 10.5, loại nhật ký này đi kèm chuỗi băm, tức mỗi dòng mang mã băm của dòng trước)
+
+**Nút cổ chai cạnh tranh**: *competitive bottleneck* (dạng thị trường hai phía trong đó một
 phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, nên mỗi nền tảng giữ độc quyền cục bộ
 đối với quyền tiếp cận phía thứ nhất; Armstrong, 2006; NCTH 6.5.4)
 
@@ -245,7 +260,7 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 **Quyền lực phân tán**: *polyarchic distribution of power* (tình trạng không chủ thể nào đủ sức áp
 đặt lời giải của mình lên các bên còn lại; Sabel và Zeitlin, 2010; mục 12.6)
 
-**Riêng tư sai biệt**: *differential privacy*
+**Riêng tư sai biệt**: *differential privacy* (tên khác thường gặp: riêng tư vi phân)
 
 **Riêng tư theo thiết kế**: *privacy by design*
 
@@ -255,9 +270,9 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Sáu trụ cột**: *six pillars* (nhãn của cuốn sách cho khung quản trị linh hoạt của METI, *Governance Innovation*; mục 8.6)
 
-**Siêu điều tiết**: *meta-regulation*
+**Siêu cú hích**: *hypernudge*
 
-**Siêu thúc đẩy**: *hypernudge*
+**Siêu điều tiết**: *meta-regulation*
 
 **Society 5.0**: *Society 5.0*
 
@@ -271,8 +286,9 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Tài sản mã hóa**: *crypto-assets*
 
-**Tầng nền**: *rails* (lớp hạ tầng dùng chung, như giao diện thanh toán hợp nhất UPI, mà các ứng
-dụng được xây dựng trên đó; NCTH 7.5.4, mục 7.6)
+**Tấn công chèn lệnh**: *prompt injection* (cài chỉ dẫn vào nội dung mà hệ thống AI sẽ đọc, qua đó điều khiển chính hệ thống ấy; mục 11.3)
+
+**Tầng nền**: *rails* (lớp hạ tầng dùng chung, như giao diện thanh toán hợp nhất UPI, để các ứng dụng được xây dựng bên trên; NCTH 7.5.4, mục 7.6)
 
 **Thái độ thiết kế**: *design attitude*
 
@@ -294,8 +310,7 @@ dụng được xây dựng trên đó; NCTH 7.5.4, mục 7.6)
 
 **Thử nghiệm có kiểm soát**: *regulatory sandbox*
 
-**Thực thi có chọn lọc**: *selective enforcement* (cách giải thích cạnh tranh với giả thuyết thước
-đo; theo cách giải thích này, cường độ kiểm tra chênh nhau nhiều giữa các doanh nghiệp cùng ngành
+**Thực thi có chọn lọc**: *selective enforcement* (một trong tám cách giải thích được đặt cạnh giả thuyết thước đo để lý giải vì sao tình trạng hình thức kéo dài; theo cách giải thích này, cường độ kiểm tra chênh nhau nhiều giữa các doanh nghiệp cùng ngành
 và cùng quy mô nhưng không đổi khi bộ tiêu chí đổi; mục 12.3)
 
 **Tính bất định**: *uncertainty*
@@ -335,6 +350,8 @@ xem mục 9.3; khác với *comply or explain*, tức tuân thủ hoặc giải 
 **Tự khai báo**: *self-reporting* (Chương 11; Kaplow và Shavell, 1994)
 
 **Tự ưu đãi**: *self-preferencing*
+
+**Tỷ lệ từ chối sai / tỷ lệ chấp nhận sai**: *false rejection rate / false acceptance rate* (tỷ lệ người chính chủ bị hệ thống đối chiếu sinh trắc từ chối / tỷ lệ người không phải chính chủ được chấp nhận; NCTH 7.5.2)
 
 **Vấn đề nhịp độ**: *the pacing problem*
 
