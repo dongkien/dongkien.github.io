@@ -112,6 +112,8 @@ mục 11.4)
 
 **Định danh số gốc**: *foundational digital identity*
 
+**Độ vênh giữa luật với thực tế**: *regulatory disconnection*
+
 **Đồng điều tiết**: *co-regulation*
 
 **Đồng kiến tạo**: *co-create*
@@ -276,8 +278,6 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 **Siêu điều tiết**: *meta-regulation*
 
 **Society 5.0**: *Society 5.0*
-
-**Sự đứt kết nối pháp lý**: *regulatory disconnection*
 
 **Tách bạch cấu trúc**: *structural separation*
 
