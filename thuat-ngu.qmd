@@ -125,7 +125,7 @@ cơ quan theo đuổi nhiều sứ mệnh; Dewatripont và cộng sự, 1999; m�
 
 **Gánh việc khi chưa đủ sức**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt quá năng lực hiện có; Pritchett và cộng sự, 2013; mục 12.4)
 
-**Giao diện lập trình ứng dụng mở**: *open API*
+**Giao diện lập trình ứng dụng mở**: *Open API*
 
 **Hạ tầng số công**: *digital public infrastructure (DPI)*
 
@@ -146,8 +146,6 @@ tăng theo số người dùng, ở cùng phía hay ở phía bên kia của n�
 **Hội tụ thực - số**: *cyber-physical convergence*
 
 **Hộp đen**: *black box*
-
-**Kẻ thắng ăn cả**: *winner-take-all*
 
 **Khả dụng và quy mô**: *availability and scale*
 
@@ -234,7 +232,7 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Quản trị đa bên**: *multistakeholder governance*
 
-**Quản trị đón đầu**: *anticipatory governance*
+**Quản trị đón đầu**: *anticipatory governance* (Guston, 2014; mục 8.8)
 
 **Quản trị không cần chính quyền**: *governing without government*
 
@@ -298,6 +296,8 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 **Thế độc quyền mua**: *monopsony*
 
 **Thế lưỡng nan Collingridge**: *Collingridge dilemma*
+
+**Thị trường dồn về một doanh nghiệp**: *winner-take-all*
 
 **Thị trường nhiều phía**: *multi-sided market*
 

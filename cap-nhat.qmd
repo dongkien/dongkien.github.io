@@ -14,7 +14,7 @@ tra cuối chưa có số hiệu và chưa đăng Công báo:
 
 | Luật | Ngày thông qua | Sách phân tích theo | Các mục của sách cần đối chiếu | Tình trạng |
 |---|---|---|---|---|
-| Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng | 13/11/2026 | Dự thảo lấy ý kiến tháng 6/2026 | Chương 2; Chương 6 (NCTH 6.5.4, mục 6.6); Chương 10 | Chờ Công báo (tra 2/12/2026); theo báo Đại biểu Nhân dân, bản thông qua chỉnh lý khoản 2 Điều 17 Luật Bảo vệ quyền lợi người tiêu dùng |
+| Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng | 13/11/2026 | Toàn văn Luật số 27/2026/QH16 đăng trên trang tra cứu văn bản (4/12/2026) | Chương 2; Chương 6 (NCTH 6.5.4, mục 6.6); Chương 10; Chương 12 | Đã có số hiệu 27/2026/QH16, chưa đối chiếu Công báo (tra 5/12/2026) |
 | Luật An ninh dữ liệu | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 10, 11; Kết luận | Chờ Công báo (tra 2/12/2026); kiểm lại dẫn chiếu khoản 8, khoản 9 Điều 22 tại điểm b khoản 2 Điều 27 |
 | Luật Định danh và xác thực điện tử | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 7, 10, 11 | Chờ Công báo (tra 2/12/2026) |
 
@@ -42,6 +42,12 @@ Các mốc và văn bản khác đang theo dõi (tra 2/12/2026):
 
 ## Nhật ký cập nhật
 
+- **5/12/2026.** Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý
+  ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng có số hiệu 27/2026/QH16 (trùng số với Nghị
+  quyết 27/2026/QH16). Sách nay phân tích theo toàn văn đăng ngày 4/12/2026 thay cho dự thảo: NCTH
+  6.5.4 và mục 6.6 viết lại ở ba chỗ (thị trường và thị phần; các yếu tố xác định vị trí thống lĩnh; bốn hành vi
+  lạm dụng mới ở điểm g, h, i, k khoản 1 Điều 27), Chương 12 thêm khoản 6c Điều 45 về giao diện thao
+  túng. Chưa đối chiếu với bản đăng Công báo.
 - **2/12/2026.** Tra Cơ sở dữ liệu văn bản Chính phủ và Công báo (số 593 ngày 2/12/2026): Luật An
   ninh dữ liệu, Luật Định danh và xác thực điện tử (thông qua 20/11/2026) và luật sửa Luật Thương
   mại, Luật Cạnh tranh, Luật Quản lý ngoại thương, Luật Bảo vệ quyền lợi người tiêu dùng (thông qua

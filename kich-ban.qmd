@@ -92,16 +92,15 @@ sự phù hợp dễ thành một bước làm hồ sơ, tức dạng khoảng c
 
 Bảng PL3.1 nêu phương án áp dụng thí điểm nguyên tắc hai ở mục 12.4 (đơn vị kiểm toán dùng chung) cho hệ thống chấm điểm tín dụng bằng AI. Kịch bản 12.5.1 cũng áp dụng thử khung cho hệ
 thống ấy, nhưng đặt hệ thống trong sandbox theo Nghị định 94/2025.
-Phương án ở đây không gồm sandbox, vì tới đợt tổng kết tháng 6 năm 2026 sandbox chưa có thử
-nghiệm nào để đo (mục 8.1).
-Hai mốc chuẩn bị trong bảng được thiết kế tương đối theo lộ trình tuân thủ của từng nhóm hệ thống
+Phương án ở đây không dùng sandbox, vì tới đợt tổng kết tháng 6 năm 2026 sandbox chưa có thử nghiệm nào để đánh giá (NCTH 8.10.1).
+Hai mốc chuẩn bị trong bảng được đặt theo lộ trình tuân thủ của từng nhóm hệ thống
 (mục 11.2, 12.4).
 
 | Hạng mục | Phương án |
 |--------------------|------------------------------------------------------------|
 | Lĩnh vực và phạm vi | Hệ thống chấm điểm tín dụng bằng AI ở tổ chức tín dụng, kể cả hệ thống đã ra khỏi Danh mục (NCTH 5.5.1, mục 11.4). Mẫu gồm hệ thống do tổ chức tín dụng tự nguyện đưa vào và hệ thống được chỉ định ngẫu nhiên (nhóm sau cần văn bản giao nhiệm vụ, mục 12.4), đánh giá tách riêng nhóm tự nguyện |
 | Chủ thể | Ngân hàng Nhà nước chủ trì, cùng Bộ Khoa học và Công nghệ và cơ quan chuyên trách bảo vệ dữ liệu cá nhân; đơn vị kiểm toán dùng chung lo phần kỹ thuật |
-| Chuẩn bị | Trước ngày 1 tháng 3 năm 2027 (mốc sớm hơn trong hai cách hiểu ở mục 11.2), dùng quyền thanh tra sẵn có để chuẩn hóa cấu trúc nhật ký ghi đè tại 2-3 ngân hàng tiên phong và đo trạng thái ban đầu (tỷ lệ đề xuất của máy bị người ghi đè, số khiếu nại). Lập thiết chế kiểm chứng (văn bản, phương pháp, quy chế tài trợ và xung đột lợi ích, tiếp cận dữ liệu) trước hạn tuân thủ của nhóm y tế, giáo dục, tài chính |
+| Chuẩn bị | Trước ngày 1 tháng 3 năm 2027 (mốc sớm hơn trong hai cách hiểu ở mục 11.2), cùng 2-3 ngân hàng tự nguyện, dựa vào mục quản lý rủi ro mô hình của Thông tư 83/2025 (mục 12.4), chuẩn hóa cấu trúc nhật ký ghi đè và đo trạng thái ban đầu (tỷ lệ đề xuất của máy bị người ghi đè, số khiếu nại). Lập thiết chế kiểm chứng (văn bản, phương pháp, quy chế tài trợ và xung đột lợi ích, tiếp cận dữ liệu) trước hạn tuân thủ của nhóm y tế, giáo dục, tài chính |
 | Vận hành | Đối chiếu hồ sơ vay chọn ngẫu nhiên, cả duyệt lẫn từ chối, với nhật ký hệ thống có gắn mã băm mật mã của phiên bản mô hình (*model version hash*) để chống đánh tráo mô hình khi kiểm toán; kiểm thử thiên lệch bằng cặp hồ sơ giả lập trong phân phối dữ liệu thật; kiểm tra phê duyệt "độc lập" qua tỷ lệ ghi đè và thời gian xem xét; ít nhất một chu kỳ báo cáo |
 | Đánh giá | Báo cáo công khai, nêu cả phần không đạt (dấu hiệu bốn, mục 8.11); quyết định mở rộng, sửa hay dừng, kèm lý do |
 | Nhân sự theo chức năng | Phân tích dữ liệu, kiểm toán mô hình; kỹ sư vận hành mô hình học máy và an toàn thông tin; pháp lý; nghiệp vụ tín dụng; đại diện người vay; thư ký, quản lý dữ liệu |

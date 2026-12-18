@@ -168,7 +168,7 @@ chúng (nhất là ở Chương 5, Chương 11 và NCTH 6.5.4) cần được đ
 |:-------------------|:--------------------------|:----------------------------------------|:---------------|
 | 2/12/2026 | Chỉ thị (EU) 2024/2831 về lao động nền tảng | Hạn nội luật hóa | 1 |
 | 2/12/2026 | Đạo luật AI của EU, sửa theo Quy định (EU) 2026/1744 (khoản 4 Điều 111) | Hệ thống AI tạo nội dung tổng hợp, kể cả AI đa dụng, đã ra thị trường trước 2/8/2026 phải đánh dấu nội dung (khoản 2 Điều 50) | 11 |
-| 9/12/2026 | Chỉ thị (EU) 2024/2853 về sản phẩm có khuyết tật | Áp dụng với sản phẩm đưa ra thị trường hay đưa vào sử dụng từ ngày này (khoản 1 Điều 2 theo đính chính ngày 7/5/2026) | 11 |
+| 8/12/2026 | Chỉ thị (EU) 2024/2853 về sản phẩm có khuyết tật | Áp dụng với sản phẩm đưa ra thị trường hay đưa vào sử dụng sau ngày này (khoản 1 Điều 2 theo đính chính ngày 7/5/2026) | 11 |
 | 22/12/2026 | Nghị định 401/2026/NĐ-CP | Có hiệu lực; không lấy Luật Trí tuệ nhân tạo làm căn cứ | 11 |
 | Cuối năm 2026 (24/12/2026) | Quy định (EU) 2024/1183 (eIDAS 2) | Mỗi nước thành viên cung cấp Ví danh tính số châu Âu cho mọi cá nhân, pháp nhân | 7 (NCTH 7.5.2) |
 | 31/12/2026 | Nghị định 320/2026/NĐ-CP | Tài khoản giao dịch điện tử tạo lập trước 28/9/2026 thuộc 11 lĩnh vực ngoài ngân hàng (trong 12 lĩnh vực ở khoản 9 Điều 40 Nghị định 69/2024/NĐ-CP, do Nghị định 320 bổ sung) phải liên kết, xác thực với tài khoản định danh điện tử | 7 (NCTH 7.5.2), 10 (NCTH 10.4.1) |
@@ -223,7 +223,7 @@ C của danh mục tài liệu tham khảo.*
 | Đạo luật AI, Quy định (EU) 2024/1689 | 2024; hiệu lực 1/8/2024, lệnh cấm từ 2/2/2025 (hai lệnh cấm do Quy định (EU) 2026/1744 bổ sung áp dụng từ 2/12/2026), AI đa dụng từ 2/8/2025, áp dụng chung từ 2/8/2026 | Áp dụng theo lộ trình; sửa theo Quy định (EU) 2026/1744, nhóm rủi ro cao còn treo (mục B) | DN, 2, 3, 5, 11 |
 | Quy định (EU) 2026/1744 sửa Đạo luật AI (gói Digital Omnibus) | 8/7/2026; 27/7/2026 | Đang hiệu lực; lùi mốc rủi ro cao (mục B) | 5 |
 | Chỉ thị (EU) 2024/2831 về lao động nền tảng | 23/10/2024; hạn nội luật hóa 2/12/2026 | Chưa ràng buộc trực tiếp | 1, 8 |
-| Chỉ thị (EU) 2024/2853 về trách nhiệm đối với sản phẩm có khuyết tật | 23/10/2024; sản phẩm ra thị trường từ 9/12/2026 (đính chính 7/5/2026) | Chưa áp dụng; dự thảo chỉ thị về trách nhiệm AI đã bị rút tháng 10/2025 | 2, 11 |
+| Chỉ thị (EU) 2024/2853 về trách nhiệm đối với sản phẩm có khuyết tật | 23/10/2024; sản phẩm ra thị trường sau 8/12/2026 (đính chính 7/5/2026) | Chưa áp dụng; dự thảo chỉ thị về trách nhiệm AI đã bị rút tháng 10/2025 | 2, 11 |
 | Quy định (EU) 2025/327, Không gian Dữ liệu Y tế châu Âu | 11/2/2025; lộ trình 2027-2031, một phần từ 2035 | Chưa áp dụng | không còn dẫn ở bản in |
 | Công ước khung của Hội đồng châu Âu về AI (CETS No. 225) | Mở ký 5/9/2024; chưa có hiệu lực | Chưa có hiệu lực; Liên minh châu Âu phê chuẩn 15/5/2026, Bosnia và Herzegovina phê chuẩn 28/10/2026 | không còn dẫn ở bản in |
 | CPTPP, Chương 14 Thương mại điện tử | Ký 8/3/2018; ân hạn Điều 14.18 cho Việt Nam hết từ 14/1/2021 | Đang ràng buộc Việt Nam | 10 |

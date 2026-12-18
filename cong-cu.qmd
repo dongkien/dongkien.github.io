@@ -23,7 +23,9 @@ Câu 1-5 là năm dấu hiệu ở mục 8.11; câu 6-8 là ba câu hỏi ở L�
 
 ## Năm dấu hiệu kiểm tra từ bên ngoài
 
-Trước khi hỏi một cơ chế được làm thật hay làm cho có, cần biết thông tin công khai có đủ để đánh giá hay không. Năm dấu hiệu dưới đây giúp trả lời câu hỏi ấy. Dấu hiệu nào cũng kiểm chứng được từ nguồn công khai.
+Trước khi hỏi một cơ chế được làm thật hay chỉ có trên giấy, cần biết thông tin công khai có đủ để
+đánh giá hay không. Năm dấu hiệu dưới đây giúp trả lời câu hỏi ấy. Dấu hiệu nào cũng kiểm chứng được
+từ nguồn công khai.
 
 *Dấu hiệu một*, điều kiện tham gia được công bố trước, đủ cụ thể để doanh nghiệp tự biết mình có
 đủ điều kiện hay không. *Dấu hiệu hai*, kết quả áp dụng được công bố định kỳ; với sandbox, đó là
@@ -60,15 +62,15 @@ khi đo kết quả còn tốn kém.
 | Cơ chế | Dấu hiệu hiện ra ở đâu | Mục | Hướng chữa |
 |----------------------|------------------------------------------|------------|----------------------------|
 | Thiếu kênh phát hiện | Cho vay ngang hàng trước Nghị định 94/2025: có quy tắc, không có nghĩa vụ báo cáo dư nợ hay cơ quan theo dõi | 2.1, NCTH 2.5.1 | Nghĩa vụ báo cáo, cơ quan theo dõi |
-| Thủ tục bảo vệ quyền thành mẫu | Lý do gỡ nội dung trong cơ sở dữ liệu DSA gần như chỉ là một câu mẫu | NCTH 3.5.3 | Người ngoài được hỏi và được trả lời |
+| Thủ tục bảo vệ quyền thành mẫu | Trong cơ sở dữ liệu DSA, nhiều nền tảng điền phần mô tả dữ kiện của lý do gỡ nội dung bằng gần như một câu mẫu | NCTH 3.5.3 | Người ngoài được hỏi và được trả lời |
 | Đồng ý thay cho quyền | Chuyển giao dữ liệu cá nhân, kể cả có thu phí, không bị coi là mua bán khi luật cho phép; căn cứ rộng nhất để chuyển giao là sự đồng ý | 4.1, 4.3 | Giới hạn mục đích, đánh giá tác động, đại diện cho nhóm |
 | Chữ ký thay giám sát | Phê duyệt "độc lập" đưa hệ thống tín dụng ra khỏi Danh mục rủi ro cao mà văn bản không nói ai kiểm tra tính độc lập | 5.1, NCTH 5.5.1, 5.5.4 | Tiêu chí đo được cho giám sát của con người; trách nhiệm theo khả năng kiểm soát rủi ro |
-| Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi pháp nhân (theo báo chí), vụ Meta ở câu hỏi Meta còn giữ vị thế độc quyền hay không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu tiền kiểm; đảo nghĩa vụ chứng minh; lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
+| Chi phí chứng minh nằm trong từng vụ | Vụ Grab và Uber dừng ở câu hỏi pháp nhân (theo báo chí), vụ Meta ở câu hỏi Meta còn giữ vị thế độc quyền hay không | 6.1, NCTH 6.5.4 | Chuyển chi phí chứng minh sang khâu tiền kiểm; đảo nghĩa vụ chứng minh (mục 6.4); lạm dụng sự phụ thuộc kinh tế (mục 6.6) |
 | Kiến trúc đi trước luật | Aadhaar: luật đến sau kiến trúc; đếm lần xác thực, không đếm người bị bỏ lại | NCTH 7.5.1 | Đặt yêu cầu cho kiến trúc ngay từ khâu thiết kế |
-| Thử nghiệm không công bố kết quả | Sandbox ngân hàng mới công bố số hồ sơ, chưa công bố đánh giá kết quả | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
+| Thử nghiệm không công bố kết quả | Sandbox ngân hàng mới công bố số hồ sơ, chưa có thử nghiệm nào để đánh giá | 8.1, NCTH 8.10.1 | Tiêu chí vào, ra và công bố kết quả |
 | Quyền gỡ không kèm nghĩa vụ khôi phục | Có hạn 6, 24, 48 giờ để gỡ, không có hạn nào để khôi phục nội dung gỡ nhầm | NCTH 9.4.3 | Nghĩa vụ hai chiều, khiếu nại có thời hạn |
 | Khoảng giữa các luật | Hai phép phân loại rủi ro (từ 1/7/2027 có thể là ba) cho cùng một hệ thống AI; văn bản cho gộp hồ sơ nhưng chưa liên thông kết quả phân loại | 10.3, NCTH 10.4.4 | Cơ chế điều phối kỹ thuật thường trực, trung lập |
-| Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ (theo cách hiểu ở mục 11.4), tự báo cáo sự cố | 11.1, 11.4, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, kiểm thử đối kháng |
+| Tự khai báo thay kiểm chứng | Nhà cung cấp tự phân loại, tự đối chiếu điều kiện loại trừ (theo cách hiểu ở mục 11.4), tự báo cáo sự cố | 11.1, 11.4, 11.7 | Năng lực kiểm chứng thông tin tự khai báo, chuẩn đo, hồ sơ thử cài sẵn sai sót |
 | Thước đo đếm đầu ra | Chỉ số cải cách hành chính chấm mức hoàn thành kế hoạch xây dựng văn bản, tỷ lệ đúng hạn, tỷ lệ trực tuyến | 12.3 | Hạ chi phí đo; đo kết quả đã kiểm chứng |
 
 : Bảng 12.1. Các cơ chế có thể sinh ra cấu trúc quản trị hình thức. Nguồn: tác giả tổng hợp từ các chương.
@@ -77,10 +79,10 @@ khi đo kết quả còn tốn kém.
 
 | Nguyên tắc | Chủ thể và căn cứ hiện có | Phần cần sửa văn bản và nguồn lực tối thiểu | Dấu hiệu phải dừng hoặc điều chỉnh |
 |--------------|------------------------|------------------------|--------------------|
-| Một. Năng lực thực thi trong lập pháp | Cơ quan chủ trì soạn thảo; hồ sơ đánh giá tác động chính sách | Mục bắt buộc về cách kiểm chứng nghĩa vụ mới; nhân lực phân tích dữ liệu | Nghĩa vụ mới ban hành mà không có kế hoạch kiểm chứng |
+| Một. Năng lực thực thi trong lập pháp | Cơ quan chủ trì soạn thảo; cơ quan thẩm tra của Quốc hội; hồ sơ đánh giá tác động chính sách | Mục bắt buộc về cách kiểm chứng nghĩa vụ mới; nhân lực phân tích dữ liệu | Nghĩa vụ mới ban hành mà không có kế hoạch kiểm chứng |
 | Hai. Hai trụ cột yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Điều khoản trong nghị định hướng dẫn Luật 134 (tiếp cận hồ sơ, tài trợ, xung đột lợi ích, suất tham gia của bên yếu thế); nhóm chuyên gia nhỏ dùng chung, kinh phí từ nhiệm vụ chi sẵn có | Thiết chế sống bằng phí theo từng vụ; suất tham gia của bên yếu thế bị bỏ trống |
 | Ba. Trình tự ở khâu thực thi | Thủ tướng (Danh mục); Bộ Khoa học và Công nghệ (Nghị định 142/2026) | Không cần sửa luật: điều chỉnh Danh mục và hướng dẫn đánh giá; đủ tổ chức đánh giá | Danh mục mở nhanh hơn năng lực đánh giá hoặc giữ hẹp khi sự cố ngoài danh mục tăng |
-| Bốn. Điều phối thường trực | Chính phủ, Thủ tướng (Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025 | Quy chế phối hợp liên bộ ở cấp kỹ thuật; ràng buộc doanh nghiệp qua nghị định, thông tư; thư ký là đơn vị sẵn có không vận hành hệ thống dữ liệu | Họp mà không ra hướng dẫn hoặc thành thêm một khâu xin ý kiến |
+| Bốn. Điều phối thường trực | Chính phủ, Thủ tướng (Luật Tổ chức Chính phủ 2025; Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025 | Quy chế phối hợp liên bộ ở cấp kỹ thuật; ràng buộc doanh nghiệp qua nghị định, thông tư; thư ký là đơn vị sẵn có không vận hành hệ thống dữ liệu | Họp mà không ra hướng dẫn hoặc thành thêm một khâu xin ý kiến |
 | Năm. Đổi thước đo đánh giá cơ quan | Bộ Nội vụ (Quyết định 1187/QĐ-BNV); Bộ Công an với các đơn vị của mình; Thủ tướng (Công điện 36, Quyết định 1205) | Không cần sửa luật: vài chỉ báo kết quả trung gian, trọng số vừa phải, một phần dựa trên nhận định của người chấm | Điểm chỉ báo mới tăng nhanh mà vi phạm sâu trong hệ thống vẫn không bị phát hiện |
 
 : Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là
@@ -93,13 +95,13 @@ Phiếu rà soát tập hợp các câu hỏi kiểm tra nằm rải rác trong 
 trình xây dựng văn bản quy phạm pháp luật. Mã câu hỏi được nhắc trong chính văn, chẳng hạn "câu hỏi
 B4", gồm chữ cái của nhóm và số thứ tự trong nhóm.
 
-Mỗi câu hỏi có ghi mục gốc trong sách để tra lại lập luận đầy đủ. Các câu hỏi là công cụ rà soát
-chung, không phải kết luận về một văn bản cụ thể nào. Một câu trả lời "chưa" chỉ báo hiệu chỗ cần
+Mỗi câu hỏi có ghi mục gốc để tra lại lập luận. Các câu hỏi là công cụ rà soát
+chung, không phải kết luận về một văn bản cụ thể. Một câu trả lời "chưa" chỉ báo hiệu chỗ cần
 xem kỹ hơn trước khi trình ban hành.
 
 ### Cách dùng nhanh trên bàn soạn thảo (hai phần)
 
-Không cần rà cả 50 câu cho mọi dự thảo. Chuyên viên soạn thảo và thẩm định có thể rà trước **Phần một (12 câu hỏi cốt lõi)**, gắn với cấu trúc Báo cáo đánh giá tác động chính sách theo Nghị định 78/2025/NĐ-CP, rồi chỉ mở thêm các **mô-đun chuyên đề ở Phần hai** tương ứng với phạm vi dự thảo.
+Chuyên viên soạn thảo, thẩm định và cơ quan thẩm tra của Quốc hội có thể rà trước **Phần một (12 câu hỏi cốt lõi)**, gắn với cấu trúc Báo cáo đánh giá tác động chính sách theo Nghị định 78/2025/NĐ-CP, rồi chỉ mở thêm các **mô-đun chuyên đề ở Phần hai** tương ứng với phạm vi dự thảo.
 
 | Phần / Mô-đun | Phạm vi áp dụng | Mã câu hỏi cần rà |
 |:---|:---|:---|
