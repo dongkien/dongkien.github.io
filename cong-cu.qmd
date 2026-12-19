@@ -55,8 +55,7 @@ tăng.
 
 ## Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)
 
-Bảng 12.1 tập hợp các dấu hiệu hình thức mà những chương trước đã phân tích, phần lớn thuộc trạng
-thái thiết kế thiếu. Theo giả thuyết ở mục 12.3, cơ chế ở dòng cuối giữ cho các dấu hiệu kia tồn tại
+Bảng 12.1 tập hợp các cơ chế mà những chương trước đã phân tích, phần lớn thuộc trạng thái thiết kế thiếu. Theo giả thuyết ở mục 12.3, cơ chế ở dòng cuối giữ cho các cơ chế kia tồn tại
 khi đo kết quả còn tốn kém.
 
 | Cơ chế | Dấu hiệu hiện ra ở đâu | Mục | Hướng chữa |

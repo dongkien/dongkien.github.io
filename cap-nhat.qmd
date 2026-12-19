@@ -14,9 +14,9 @@ tra cuối chưa có số hiệu và chưa đăng Công báo:
 
 | Luật | Ngày thông qua | Sách phân tích theo | Các mục của sách cần đối chiếu | Tình trạng |
 |---|---|---|---|---|
-| Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng | 13/11/2026 | Toàn văn Luật số 27/2026/QH16 đăng trên trang tra cứu văn bản (4/12/2026) | Chương 2; Chương 6 (NCTH 6.5.4, mục 6.6); Chương 10; Chương 12 | Đã có số hiệu 27/2026/QH16, chưa đối chiếu Công báo (tra 5/12/2026) |
-| Luật An ninh dữ liệu | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 10, 11; Kết luận | Chờ Công báo (tra 2/12/2026); kiểm lại dẫn chiếu khoản 8, khoản 9 Điều 22 tại điểm b khoản 2 Điều 27 |
-| Luật Định danh và xác thực điện tử | 20/11/2026 | Toàn văn dự thảo trình Quốc hội thông qua | Chương 4, 7, 10, 11 | Chờ Công báo (tra 2/12/2026) |
+| Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng | 13/11/2026 | Toàn văn Luật số 27/2026/QH16 đăng trên trang tra cứu văn bản (4/12/2026) | Chương 2; Chương 6 (NCTH 6.5.4, mục 6.6); Chương 10; Chương 12 | Lệnh công bố 32/2026/L-CTN (20/11/2026); chưa đăng Công báo (tra 19/12/2026) |
+| Luật An ninh dữ liệu (Luật số 39/2026/QH16) | 20/11/2026 | Toàn văn đăng trên trang tra cứu văn bản | Chương 4, 10, 11; Kết luận | Lệnh công bố 53/2026/L-CTN (3/12/2026); chưa đăng Công báo (tra 19/12/2026) |
+| Luật Định danh và xác thực điện tử (Luật số 43/2026/QH16) | 20/11/2026 | Toàn văn đăng trên trang tra cứu văn bản | Chương 4, 7, 10, 11 | Lệnh công bố 49/2026/L-CTN (3/12/2026); chưa đăng Công báo (tra 19/12/2026) |
 
 Các luật khác của kỳ họp có sửa hay thay văn bản sách dẫn (Bộ luật Hình sự sửa đổi, Luật Văn bản
 quy phạm pháp luật, Luật Đấu thầu sửa đổi, luật sửa Luật Đầu tư, luật sửa Luật Sở hữu trí tuệ,
@@ -42,6 +42,16 @@ Các mốc và văn bản khác đang theo dõi (tra 2/12/2026):
 
 ## Nhật ký cập nhật
 
+- **19/12/2026.** Luật An ninh dữ liệu mang số 39/2026/QH16 (Lệnh công bố 53/2026/L-CTN ngày
+  3/12/2026), Luật Định danh và xác thực điện tử mang số 43/2026/QH16 (Lệnh công bố 49/2026/L-CTN
+  ngày 3/12/2026); Luật số 27/2026/QH16 được công bố theo Lệnh 32/2026/L-CTN ngày 20/11/2026. Tra
+  Công báo ngày 19/12/2026: cả ba luật chưa được đăng. Sách nay phân tích hai luật thông qua ngày
+  20/11 theo toàn văn bản thông qua thay cho dự thảo; bố cục và số điều không đổi. Ba chỗ đã sửa
+  theo bản thông qua: hạn kiểm toán an ninh dữ liệu lần đầu và hạn được giám sát đối với hệ thống
+  cấp độ 4, 5 đang vận hành là 24 tháng kể từ 1/7/2027 (điểm b khoản 2 Điều 27 Luật An ninh dữ
+  liệu; Phụ lục 1 bỏ mốc 1/7/2028); khoản 10 Điều 4 Luật Định danh và xác thực điện tử nay nói
+  "người bị hạn chế về năng lực số hoặc điều kiện tiếp cận công nghệ số" (Chương 7); khoản 4
+  Điều 39 nói "dữ liệu nhật ký xác thực" (Chương 10).
 - **5/12/2026.** Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý
   ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng có số hiệu 27/2026/QH16 (trùng số với Nghị
   quyết 27/2026/QH16). Sách nay phân tích theo toàn văn đăng ngày 4/12/2026 thay cho dự thảo: NCTH
