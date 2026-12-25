@@ -3,7 +3,7 @@ title: "Công cụ rà dự thảo"
 subtitle: "Trích nguyên văn từ mục 8.11, 12.2 và 12.4 của sách"
 ---
 
-Ba công cụ dưới đây dùng được khi soạn, thẩm định hay góp ý một văn bản về không gian số. Câu chữ
+Các công cụ dưới đây dùng được khi soạn, thẩm định hay góp ý một văn bản về không gian số. Câu chữ
 giữ nguyên như trong sách; số mục và số bảng trỏ về bản in.
 
 ## Danh mục câu hỏi rút gọn (in ra được)
@@ -29,8 +29,7 @@ từ nguồn công khai.
 
 *Dấu hiệu một*, điều kiện tham gia được công bố trước, đủ cụ thể để doanh nghiệp tự biết mình có
 đủ điều kiện hay không. *Dấu hiệu hai*, kết quả áp dụng được công bố định kỳ; với sandbox, đó là
-số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ số đánh giá thành công của đợt thử nghiệm
-được đặt ra từ đầu, trước khi biết kết quả. *Dấu hiệu bốn*, có báo cáo đánh giá công khai khi đợt
+số hồ sơ nộp và số được chấp thuận. *Dấu hiệu ba*, chỉ số đánh giá thành công của đợt thử nghiệm được công bố từ đầu, trước khi biết kết quả. *Dấu hiệu bốn*, có báo cáo đánh giá công khai khi đợt
 thử nghiệm kết thúc, nêu cả những gì không đạt. *Dấu hiệu năm*, có lối ra và cơ sở pháp lý rõ cho lối ra ấy, tức là biết trước việc gì xảy ra khi hết thời hạn: chuyển thành khung chính
 thức, gia hạn theo điều kiện nào hay dừng. Vì một đợt thử hiếm khi dẫn thẳng tới quy định mới,
 thiếu lối ra định trước thì sandbox kéo dài bao lâu cũng khó dẫn tới thay đổi trong khung pháp lý.
@@ -46,8 +45,13 @@ với dữ liệu gốc, xem bài học của đợt thử có dẫn tới thay 
 
 ## Phép tách bốn trạng thái (mục 12.2)
 
-Khi xem xét một cơ chế qua dữ liệu công khai, cần phân biệt bốn
-trạng thái: *thiết kế thiếu*; *chưa đủ thông tin* (cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá); *thực hiện không đạt*; *thực hiện đủ mà công cụ không hiệu quả*. Xếp một cơ chế vào trạng thái chưa đủ thông tin chỉ có nghĩa là người quan sát chưa có dữ liệu để nhận định; xếp vào một trong ba trạng thái còn lại là đã nhận định về chính cơ chế. Phép tách này giúp
+Khi nghĩa vụ không ai kiểm chứng và quyền không có cơ chế thực thi, đạo luật có nguy cơ chỉ còn giá trị biểu tượng mà ít giá trị điều tiết. Đáng lo nhất là khoảng cách không lộ ra. *Khoảng cách công
+khai*, khi hành vi mới nằm hẳn ngoài phạm vi của luật, tự bộc lộ và tạo áp lực sửa luật. *Khoảng
+cách ẩn* thì không: luật trông đầy đủ trên giấy, được tính là "đã có khung", mà hành vi không đổi.
+
+Khoảng cách ẩn có ba nguồn. Hai nguồn đầu ứng với hai kiểu tách rời của Bromley và Powell: *thực hiện không đạt* (luật có mà không được thi hành, cần bổ sung năng lực thực thi); *thực hiện đủ mà công cụ không hiệu quả* (thủ tục đủ mà hành vi vẫn như cũ, cần thước đo kết quả). Nguồn thứ ba là *thiết kế thiếu*: văn bản chưa có mắt xích cần thiết mà vẫn được tính là đã có khung (mục 2.1; dòng đầu Bảng 12.1).
+
+Khi xem xét một cơ chế qua dữ liệu công khai, ba nguồn ấy ứng với ba trạng thái, nhưng còn phải tính tới trạng thái thứ tư, *chưa đủ thông tin*: cơ chế có thể đang vận hành nhưng không có kết quả công khai để đánh giá. Phép tách bốn trạng thái ấy giúp
 tránh hai kết luận vội: không tìm thấy kết quả công khai chỉ cho thấy giới hạn về minh bạch, chưa
 chứng minh hành vi không đổi; một chỉ số xấu đi chưa chứng minh thực thi kém nếu rủi ro nền đang
 tăng.
@@ -55,8 +59,8 @@ tăng.
 
 ## Các cơ chế sinh cấu trúc quản trị hình thức (Bảng 12.1)
 
-Bảng 12.1 tập hợp các cơ chế mà những chương trước đã phân tích, phần lớn thuộc trạng thái thiết kế thiếu. Theo giả thuyết ở mục 12.3, cơ chế ở dòng cuối giữ cho các cơ chế kia tồn tại
-khi đo kết quả còn tốn kém.
+Bảng 12.1 tập hợp các cơ chế mà những chương trước đã phân tích, phần lớn thuộc trạng thái thiết kế thiếu. Theo giả thuyết ở mục 12.3, chừng nào đo kết quả còn tốn kém, cơ chế ở dòng cuối
+có thể khiến các cơ chế khác ở Việt Nam kéo dài.
 
 | Cơ chế | Dấu hiệu hiện ra ở đâu | Mục | Hướng chữa |
 |----------------------|------------------------------------------|------------|----------------------------|
@@ -79,13 +83,13 @@ khi đo kết quả còn tốn kém.
 | Nguyên tắc | Chủ thể và căn cứ hiện có | Phần cần sửa văn bản và nguồn lực tối thiểu | Dấu hiệu phải dừng hoặc điều chỉnh |
 |--------------|------------------------|------------------------|--------------------|
 | Một. Năng lực thực thi trong lập pháp | Cơ quan chủ trì soạn thảo; cơ quan thẩm tra của Quốc hội; hồ sơ đánh giá tác động chính sách | Mục bắt buộc về cách kiểm chứng nghĩa vụ mới; nhân lực phân tích dữ liệu | Nghĩa vụ mới ban hành mà không có kế hoạch kiểm chứng |
-| Hai. Hai trụ cột yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Điều khoản trong nghị định hướng dẫn Luật 134 (tiếp cận hồ sơ, tài trợ, xung đột lợi ích, suất tham gia của bên yếu thế); nhóm chuyên gia nhỏ dùng chung, kinh phí từ nhiệm vụ chi sẵn có | Thiết chế sống bằng phí theo từng vụ; suất tham gia của bên yếu thế bị bỏ trống |
+| Hai. Hai trụ cột yếu nhất và đơn vị kiểm toán dùng chung | Bộ Khoa học và Công nghệ (Nghị định 142/2026); cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Nghị định 356/2025); Luật 134 | Điều khoản trong nghị định hướng dẫn Luật 134 (tiếp cận hồ sơ, tài trợ, xung đột lợi ích, suất tham gia của bên yếu thế); chế tài riêng cho hành vi phân loại sai (mục 11.7, 11.9; có thể phải sửa luật, Bảng PL4.2); nhóm chuyên gia nhỏ dùng chung, kinh phí từ nhiệm vụ chi sẵn có | Thiết chế sống bằng phí theo từng vụ; suất tham gia của bên yếu thế bị bỏ trống |
 | Ba. Trình tự ở khâu thực thi | Thủ tướng (Danh mục); Bộ Khoa học và Công nghệ (Nghị định 142/2026) | Không cần sửa luật: điều chỉnh Danh mục và hướng dẫn đánh giá; đủ tổ chức đánh giá | Danh mục mở nhanh hơn năng lực đánh giá hoặc giữ hẹp khi sự cố ngoài danh mục tăng |
 | Bốn. Điều phối thường trực | Chính phủ, Thủ tướng (Luật Tổ chức Chính phủ 2025; Quy định 215-QĐ/TW); ba cực, hai đầu mối ngành (mục 10.3); Nghị định 356/2025 | Quy chế phối hợp liên bộ ở cấp kỹ thuật; ràng buộc doanh nghiệp qua nghị định, thông tư; thư ký là đơn vị sẵn có không vận hành hệ thống dữ liệu | Họp mà không ra hướng dẫn hoặc thành thêm một khâu xin ý kiến |
-| Năm. Hạ chi phí đo rồi đổi thước đo đánh giá cơ quan | Bộ Nội vụ (Quyết định 1187/QĐ-BNV); Bộ Công an với các đơn vị của mình; Thủ tướng (Công điện 36, Quyết định 1205) | Không cần sửa luật: vài chỉ báo kết quả trung gian, trọng số vừa phải, một phần dựa trên nhận định của người chấm | Điểm chỉ báo mới tăng nhanh mà vi phạm sâu trong hệ thống vẫn không bị phát hiện |
+| Năm. Hạ chi phí đo rồi đổi thước đo đánh giá cơ quan | Bộ Nội vụ (Quyết định 1187/QĐ-BNV); Bộ Công an với các đơn vị của mình; Thủ tướng (Công điện 36, Quyết định 1205) | Không cần sửa luật: vài chỉ báo kết quả trung gian, trọng số vừa phải, một phần dựa trên phán đoán của người có chuyên môn | Điểm chỉ báo mới tăng nhanh mà đợt kiểm tra lại độc lập trên mẫu vẫn thấy tỷ lệ sai lệch không giảm |
 
 : Bảng 12.2. Năm nguyên tắc của lộ trình: chủ thể, căn cứ, điều kiện và dấu hiệu phải dừng. Các ô là
-giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ mục 12.3, mục 12.4
+giả thuyết thiết kế, chưa phải kế hoạch đã được thẩm định. Nguồn: tác giả lập từ các mục 11.7, 11.9, 12.3, 12.4
 và các văn bản dẫn trong bảng; điều khoản căn cứ ghi ở chú thích mục 12.4.
 
 ## Phiếu rà soát dự thảo (Phụ lục 5 của sách)
@@ -100,7 +104,7 @@ xem kỹ hơn trước khi trình ban hành.
 
 ### Cách dùng nhanh trên bàn soạn thảo (hai phần)
 
-Chuyên viên soạn thảo, thẩm định và cơ quan thẩm tra của Quốc hội có thể rà trước **Phần một (12 câu hỏi cốt lõi)**, gắn với cấu trúc Báo cáo đánh giá tác động chính sách theo Nghị định 78/2025/NĐ-CP, rồi chỉ mở thêm các **mô-đun chuyên đề ở Phần hai** tương ứng với phạm vi dự thảo.
+Chuyên viên soạn thảo, thẩm định và cơ quan thẩm tra của Quốc hội có thể rà trước **Phần một (12 câu hỏi cốt lõi)**, gắn với cấu trúc Báo cáo đánh giá tác động chính sách theo Nghị định 78/2025/NĐ-CP (từ ngày 1 tháng 3 năm 2027, đối chiếu theo văn bản hướng dẫn luật mới), rồi chỉ mở thêm các **mô-đun chuyên đề ở Phần hai** tương ứng với phạm vi dự thảo.
 
 | Phần / Mô-đun | Phạm vi áp dụng | Mã câu hỏi cần rà |
 |:---|:---|:---|
@@ -204,7 +208,7 @@ Câu đầu là phép thử tương xứng, áp dụng cho mọi điều khoản
 
 1. Với một điều khoản hạn chế quyền: hạn chế có căn cứ luật không, có cần thiết cho một mục tiêu
    chính đáng không, có phương án nào ít hạn chế quyền hơn mà đạt cùng mục tiêu không và có tương xứng với lợi ích thu được không? (mục 3.1; Bảng 3.1)
-2. Với một nghĩa vụ tự khai báo, văn bản đã có chế tài riêng cho hành vi khai sai (trong mức trần của Luật Xử lý vi phạm hành chính hoặc, nếu cần, đề xuất vượt trần) cùng tần suất kiểm tra định kỳ đủ răn đe để khai sai không còn có lợi về chi phí chưa? (mục 11.7)
+2. Với một nghĩa vụ tự khai báo, văn bản đã có chế tài riêng cho hành vi khai sai (trong mức trần của Luật Xử lý vi phạm hành chính hoặc, nếu cần, đề xuất vượt trần) và đã công bố trước một tỷ lệ kiểm tra chọn mẫu đủ cao để khai sai không còn có lợi về chi phí chưa? (mục 11.7)
 3. Cơ chế tự khai có đi kèm năng lực kiểm chứng thông tin tự khai báo, chuẩn đo và kiểm thử đối kháng không? (Bảng 12.1; mục 11.1, 11.7)
 4. Với từng loại rủi ro trong một điều khoản bồi thường, bên nắm thông tin và quyết định được mức
    phòng ngừa có phải là bên chịu chi phí sau cùng không? (mục 5.3)
@@ -228,7 +232,7 @@ Câu đầu là phép thử tương xứng, áp dụng cho mọi điều khoản
 
 1. Mọi nghĩa vụ mới được ban hành đều đã kèm kế hoạch kiểm chứng chưa? (mục 12.4; Bảng 12.2)
 2. Việc theo dõi có đo kết quả thực tế, như hành vi có đổi không và quyền có được bảo vệ thật
-   không, hay chỉ đếm số văn bản, số hồ sơ? (mục 12.2; Bảng 12.1)
+   không, hay chỉ đếm số văn bản, số hồ sơ? (mục 12.2, 12.3; Bảng 12.1)
 3. Số liệu công bố có được đối chiếu với dữ liệu gốc không và bài học của đợt thử nghiệm có dẫn
    tới thay đổi quy định không? (mục 8.11)
 4. Mỗi lần gia hạn ngoại lệ thử nghiệm có dựa trên một đánh giá công khai không? (mục 12.4)

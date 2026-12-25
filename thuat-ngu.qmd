@@ -125,6 +125,8 @@ cơ quan theo đuổi nhiều sứ mệnh; Dewatripont và cộng sự, 1999; m�
 
 **Gánh việc khi chưa đủ sức**: *premature load bearing* (đặt lên một hệ thống non trẻ khối việc vượt quá năng lực hiện có; Pritchett và cộng sự, 2013; mục 12.4)
 
+**Giả thuyết thước đo**: *measurement hypothesis* (khi đo kết quả còn tốn kém, tình trạng hình thức được duy trì qua cách chấm điểm cơ quan; giả thuyết của sách, chưa kiểm định; mục 12.3)
+
 **Giao diện lập trình ứng dụng mở**: *Open API*
 
 **Hạ tầng số công**: *digital public infrastructure (DPI)*
@@ -228,7 +230,7 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 
 **Quản trị bằng thiết kế**: *governance by design*
 
-**Quản trị dữ liệu quan hệ**: *relational data governance* (Viljoen, 2021; mục 4.5, Kết luận mục 5)
+**Quản trị dữ liệu quan hệ**: *relational data governance* (Viljoen, 2021; mục 3.3, Kết luận mục 5)
 
 **Quản trị đa bên**: *multistakeholder governance*
 
@@ -292,6 +294,8 @@ phía chỉ dùng một nền tảng còn phía kia dùng nhiều nền tảng, 
 **Thái độ thiết kế**: *design attitude*
 
 **Thâu tóm triệt tiêu**: *killer acquisition*
+
+**Thế cân bằng ba tầng**: *three-tier equilibrium* (trạng thái mà trung ương, cơ quan quản lý và doanh nghiệp đều không có lợi khi đơn phương đổi cách làm; mục 12.3; Phụ lục 3, mục E)
 
 **Thế độc quyền mua**: *monopsony*
 

@@ -11,15 +11,15 @@ của Việt Nam còn được sửa đổi, thay thế và hướng dẫn thêm
 
 - [Tình trạng văn bản](van-ban.qmd): số hiệu, ngày hiệu lực và tình trạng của các văn bản sách dẫn.
 - [Cập nhật và đính chính](cap-nhat.qmd): thay đổi pháp lý sau mốc chốt và ảnh hưởng tới từng mục của sách.
-- [Công cụ rà soát dự thảo](cong-cu.qmd): phiếu rà soát dự thảo 47 câu hỏi (Phụ lục 5), năm dấu hiệu kiểm tra từ bên ngoài, phép tách bốn trạng thái, các cơ chế sinh cấu trúc quản trị hình thức.
+- [Công cụ rà soát dự thảo](cong-cu.qmd): phiếu rà soát dự thảo 50 câu hỏi (Phụ lục 5), năm dấu hiệu kiểm tra từ bên ngoài, phép tách bốn trạng thái, các cơ chế sinh cấu trúc quản trị hình thức.
 - [Hai kịch bản phân tích bổ sung](kich-ban.qmd): bản đầy đủ của Phụ lục 3, mục A và B.
 - [Thuật ngữ Việt - Anh](thuat-ngu.qmd) và [Tài liệu tham khảo](tai-lieu.qmd).
 
 ## Từ Lời nói đầu
 
-Đem câu hỏi ấy về Việt Nam, chúng tôi gặp một tình thế khác. Trong ba năm 2023-2025, các đạo luật chủ chốt về không gian số ra đời gần như liên tiếp, trong khi cuộc thảo luận học thuật bằng tiếng Việt về chúng diễn ra chậm hơn nhiều. Vấn đề không còn là thiếu luật. Càng đọc kỹ từng điều khoản, chúng tôi càng thấy rõ một câu hỏi mà văn bản chưa trả lời: khi luật đã giao nghĩa vụ, ai sẽ biết nghĩa vụ ấy có được thực hiện thật hay không? Ở nhiều chỗ, luật dựa vào thông tin do chính bên bị điều tiết (doanh nghiệp, tổ chức chịu sự quản lý theo luật ấy) tự khai báo. Không ít chỗ, văn bản chưa cho thấy nhà nước đã chuẩn bị năng lực kiểm tra lại thông tin ấy; có chỗ văn bản chưa đặt chế tài riêng cho việc khai sai. Chúng tôi gọi chỗ hở này là *khoảng trống kiểm chứng*. Chỗ hở ấy thấy được ngay trên câu chữ của văn bản. Vì vậy, trong phạm vi các văn bản chúng tôi đã đối chiếu, đây là phần chắc chắn nhất trong chẩn đoán của cuốn sách.
+Đem câu hỏi ấy về Việt Nam, chúng tôi gặp một tình thế khác. Trong ba năm 2023-2025, các đạo luật chủ chốt về không gian số ra đời gần như liên tiếp, trong khi cuộc thảo luận học thuật bằng tiếng Việt về chúng diễn ra chậm hơn nhiều. Vấn đề không còn là thiếu luật. Càng đọc kỹ từng điều khoản, chúng tôi càng thấy rõ một câu hỏi mà văn bản chưa trả lời: khi luật đã giao nghĩa vụ, ai sẽ biết nghĩa vụ ấy có được thực hiện thật hay không? Ở nhiều chỗ, luật dựa vào thông tin do chính bên bị điều tiết (doanh nghiệp, tổ chức chịu sự quản lý theo luật ấy) tự khai báo. Không ít chỗ, văn bản chưa đặt kênh nào để kiểm tra lại thông tin ấy; có chỗ chưa đặt chế tài riêng cho việc khai sai. Chúng tôi gọi chỗ hở này là *khoảng trống kiểm chứng*. Chỗ hở ấy thấy được ngay trên câu chữ của văn bản. Vì vậy, trong phạm vi các văn bản chúng tôi đã đối chiếu, đây là phần chắc chắn nhất trong chẩn đoán của cuốn sách.
 
-Một câu hỏi khác chưa có lời đáp: khi yêu cầu của các luật vênh nhau thì ai phân xử? Các văn bản ấy chưa giao việc phân xử cho cơ quan hay đầu mối thường trực nào.
+Một câu hỏi khác mới có lời đáp một phần: khi yêu cầu của các luật vênh nhau thì ai xử lý? Pháp luật đã có quy tắc chọn văn bản để áp dụng và cơ chế giải thích luật, nhưng trong các văn bản chúng tôi đối chiếu, chưa có đầu mối thường trực nào làm việc ấy ở cấp kỹ thuật.
 
 Sách còn nêu một giả thuyết về việc vì sao tình trạng hình thức, nếu đã hình thành, có thể kéo dài. Theo giả thuyết ấy, chi phí đo kết quả thực tế còn cao hơn lợi ích ròng mà trung ương (các cơ quan đặt bộ tiêu chí đánh giá) thu được nhờ tuân thủ thực chất, nên cơ quan nhà nước được chấm điểm bằng những gì dễ đếm, như tiến độ ban hành văn bản hay tỷ lệ hồ sơ giải quyết đúng hạn. Các bộ tiêu chí chúng tôi đã đọc chưa dành điểm nào cho việc đối chiếu thông tin đã khai với thực tế. Vì thế, nếu tình trạng hình thức đã có, tình trạng ấy có thể kéo dài mà cơ quan vẫn được chấm đạt.
 

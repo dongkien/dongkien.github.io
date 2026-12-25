@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -35,18 +38,19 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ca88c1ef08ab62f081f459136bd5e805.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2aef800e2fa90ed452778cd60761fce2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-37366a84845d1e144d0a54f688a18900.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-c281d9f78c88122f1f27187d008d1407.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-37366a84845d1e144d0a54f688a18900.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,7 +83,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -102,6 +106,7 @@ ul.task-list li input[type="checkbox"] {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -131,13 +136,19 @@ ul.task-list li input[type="checkbox"] {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -231,6 +242,7 @@ ul.task-list li input[type="checkbox"] {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -245,15 +257,14 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Quản trị số</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -285,8 +296,9 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -295,7 +307,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Trong trang</h2>
    
   <ul>
@@ -308,7 +320,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -662,7 +674,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c.-văn-bản-pháp-luật-quốc-tế" class="level2">
 <h2 class="anchored" data-anchor-id="c.-văn-bản-pháp-luật-quốc-tế">C. Văn bản pháp luật quốc tế</h2>
-<p>Comprehensive and Progressive Agreement for Trans-Pacific Partnership [CPTPP]. (2018). Ký ngày 8/3/2018 tại Santiago, Chile; Chương 14 Thương mại điện tử (Điều 14.11, 14.13, 14.18).</p>
+<p>Comprehensive and Progressive Agreement for Trans-Pacific Partnership [CPTPP]. (2018). Ký ngày 8/3/2018 tại Santiago, Chile; Chương 14 Thương mại điện tử (Điều 14.11, 14.13, 14.18). Thư trao đổi giữa Việt Nam và New Zealand về an ninh mạng, ký cùng ngày: <a href="https://www.mfat.govt.nz/assets/Trade-agreements/CPTPP/Viet-Nam-New-Zealand-Cyber-Security.pdf" class="uri">https://www.mfat.govt.nz/assets/Trade-agreements/CPTPP/Viet-Nam-New-Zealand-Cyber-Security.pdf</a></p>
 <p>Council of Europe. (2024). <em>Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law</em> (CETS No.&nbsp;225), mở ký 5/9/2024; chưa có hiệu lực tại 30/11/2026.</p>
 <p>European Economic Community. (1992). <em>Council Directive 92/6/EEC of 10 February 1992 on the installation and use of speed limitation devices for certain categories of motor vehicles in the Community</em> (OJ L 57, 2/3/1992, tr. 27-28; sửa đổi bởi Directive 2002/85/EC).</p>
 <p>European Union. (2012). <em>Charter of Fundamental Rights of the European Union</em> (OJ C 326/391, 26/10/2012).</p>
@@ -696,7 +708,6 @@ ul.task-list li input[type="checkbox"] {
 <p>Tòa án Công lý Liên minh châu Âu. (2014). <em>Google Spain SL và Google Inc.&nbsp;kiện AEPD và Mario Costeja González</em>, vụ C-131/12, phán quyết ngày 13/5/2014.</p>
 <p>Tòa án Công lý Liên minh châu Âu. (2015). <em>Maximillian Schrems kiện Data Protection Commissioner</em>, vụ C-362/14, phán quyết ngày 6/10/2015, ECLI:EU:C:2015:650.</p>
 <p>Tòa án Công lý Liên minh châu Âu. (2016). <em>Eturas UAB và cộng sự kiện Lietuvos Respublikos konkurencijos taryba</em>, vụ C-74/14, phán quyết ngày 21/1/2016, ECLI:EU:C:2016:42.</p>
-<p>Tòa án Công lý Liên minh châu Âu. (2019). <em>Google LLC kiện CNIL</em>, vụ C-507/17, phán quyết ngày 24/9/2019.</p>
 <p>Tòa án Công lý Liên minh châu Âu. (2023). <em>OQ kiện Land Hessen (SCHUFA Holding)</em>, vụ C-634/21, phán quyết ngày 7/12/2023.</p>
 <p>Tòa án Công lý Liên minh châu Âu. (2024). <em>Google LLC và Alphabet Inc.&nbsp;kiện Ủy ban châu Âu (Google Shopping)</em>, vụ C-48/22 P, phán quyết ngày 10/9/2024, ECLI:EU:C:2024:726.</p>
 <p>Tòa án liên bang khu vực phía Đông bang Virginia, Hoa Kỳ [U.S. District Court for the Eastern District of Virginia]. (2026). <em>United States v. Google LLC</em>, Civil Action No.&nbsp;1:23-cv-108 (LMB/JFA), bản ý kiến về biện pháp khắc phục (ECF No.&nbsp;1858) và lệnh kèm theo (ECF No.&nbsp;1857) ngày 2/9/2026; gỡ niêm phong theo lệnh ngày 16/9/2026 (ECF No.&nbsp;1860).</p>
@@ -739,17 +750,18 @@ ul.task-list li input[type="checkbox"] {
 <p>Chính phủ. (2024c). <em>Nghị định số 158/2024/NĐ-CP ngày 18/12/2024 quy định về hoạt động vận tải đường bộ</em> (hiệu lực 1/1/2025; thay thế Nghị định số 10/2020/NĐ-CP; sửa đổi, bổ sung bởi Nghị định số 218/2026/NĐ-CP từ 10/8/2026).</p>
 <p>Chính phủ. (2025a). <em>Nghị định số 43/2025/NĐ-CP ngày 28/2/2025 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Văn hóa, Thể thao và Du lịch</em> (hiệu lực 1/3/2025; được thay thế bởi Nghị định số 298/2026/NĐ-CP từ 28/7/2026).</p>
 <p>Chính phủ. (2025b). <em>Nghị định số 55/2025/NĐ-CP ngày 2/3/2025 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ</em> (hiệu lực 1/3/2025; được thay thế bởi Nghị định số 225/2026/NĐ-CP từ 1/7/2026).</p>
-<p>Chính phủ. (2025c). <em>Nghị định số 94/2025/NĐ-CP ngày 29/4/2025 quy định về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng</em> (hiệu lực 1/7/2025; sửa đổi, bổ sung bởi Nghị định số 382/2026/NĐ-CP từ 6/10/2026; văn bản hợp nhất số 119/2026/VBHN-NĐ-NHNN ngày 12/11/2026).</p>
-<p>Chính phủ. (2025d). <em>Nghị định số 117/2025/NĐ-CP ngày 9/6/2025 quy định quản lý thuế đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số của hộ, cá nhân</em> (hiệu lực 1/7/2025; hết hiệu lực từ 1/7/2026, được thay thế bởi Nghị định số 252/2026/NĐ-CP).</p>
-<p>Chính phủ. (2025e). <em>Nghị định số 165/2025/NĐ-CP ngày 30/6/2025 quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu</em> (hiệu lực 1/7/2025; khoản 1, khoản 2 Điều 14 sửa đổi bởi Nghị định số 278/2025/NĐ-CP, khoản 2 Điều 16 sửa đổi bởi Nghị định số 356/2025/NĐ-CP).</p>
-<p>Chính phủ. (2025f). <em>Nghị định số 169/2025/NĐ-CP ngày 30/6/2025 quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu</em> (hiệu lực 1/7/2025; sửa đổi, bổ sung bởi Nghị định số 347/2026/NĐ-CP từ 15/9/2026).</p>
-<p>Chính phủ. (2025g). <em>Nghị định số 236/2025/NĐ-CP ngày 29/8/2025 quy định chi tiết một số điều của Nghị quyết số 107/2023/QH15 về thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu</em>.</p>
-<p>Chính phủ. (2025h). <em>Nghị quyết số 05/2025/NQ-CP ngày 9/9/2025 về việc triển khai thí điểm thị trường tài sản mã hóa tại Việt Nam</em>.</p>
-<p>Chính phủ. (2025i). <em>Nghị định số 273/2025/NĐ-CP ngày 16/10/2025 quy định về tổ chức và hoạt động thanh tra Công an nhân dân</em> (hiệu lực 20/10/2025).</p>
-<p>Chính phủ. (2025j). <em>Nghị định số 278/2025/NĐ-CP ngày 22/10/2025 quy định về kết nối, chia sẻ dữ liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị</em> (hiệu lực từ ngày ký).</p>
-<p>Chính phủ. (2025k). <em>Báo cáo số 1145/BC-CP ngày 3/12/2025 về việc tiếp thu, giải trình và chỉnh lý dự thảo Luật Trí tuệ nhân tạo</em> [gửi Ủy ban Thường vụ Quốc hội]. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1145-bc.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1145-bc.signed.pdf</a></p>
-<p>Chính phủ. (2025l). <em>Báo cáo tóm tắt số 1246/BC-CP ngày 10/12/2025 về việc tiếp thu, giải trình, chỉnh lý và hoàn thiện dự thảo Luật Trí tuệ nhân tạo</em> [gửi Quốc hội]. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1246-bc.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1246-bc.signed.pdf</a></p>
-<p>Chính phủ. (2025m). <em>Nghị định số 356/2025/NĐ-CP ngày 31/12/2025 quy định chi tiết một số điều và biện pháp thi hành Luật Bảo vệ dữ liệu cá nhân</em> (hiệu lực 1/1/2026; thay thế Nghị định số 13/2023/NĐ-CP).</p>
+<p>Chính phủ. (2025c). <em>Nghị định số 78/2025/NĐ-CP ngày 1/4/2025 quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp luật</em> (sửa đổi, bổ sung bởi Nghị định số 187/2025/NĐ-CP ngày 1/7/2025).</p>
+<p>Chính phủ. (2025d). <em>Nghị định số 94/2025/NĐ-CP ngày 29/4/2025 quy định về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng</em> (hiệu lực 1/7/2025; sửa đổi, bổ sung bởi Nghị định số 382/2026/NĐ-CP từ 6/10/2026; văn bản hợp nhất số 119/2026/VBHN-NĐ-NHNN ngày 12/11/2026).</p>
+<p>Chính phủ. (2025e). <em>Nghị định số 117/2025/NĐ-CP ngày 9/6/2025 quy định quản lý thuế đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số của hộ, cá nhân</em> (hiệu lực 1/7/2025; hết hiệu lực từ 1/7/2026, được thay thế bởi Nghị định số 252/2026/NĐ-CP).</p>
+<p>Chính phủ. (2025f). <em>Nghị định số 165/2025/NĐ-CP ngày 30/6/2025 quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu</em> (hiệu lực 1/7/2025; khoản 1, khoản 2 Điều 14 sửa đổi bởi Nghị định số 278/2025/NĐ-CP, khoản 2 Điều 16 sửa đổi bởi Nghị định số 356/2025/NĐ-CP).</p>
+<p>Chính phủ. (2025g). <em>Nghị định số 169/2025/NĐ-CP ngày 30/6/2025 quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu</em> (hiệu lực 1/7/2025; sửa đổi, bổ sung bởi Nghị định số 347/2026/NĐ-CP từ 15/9/2026).</p>
+<p>Chính phủ. (2025h). <em>Nghị định số 236/2025/NĐ-CP ngày 29/8/2025 quy định chi tiết một số điều của Nghị quyết số 107/2023/QH15 về thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu</em>.</p>
+<p>Chính phủ. (2025i). <em>Nghị quyết số 05/2025/NQ-CP ngày 9/9/2025 về việc triển khai thí điểm thị trường tài sản mã hóa tại Việt Nam</em>.</p>
+<p>Chính phủ. (2025j). <em>Nghị định số 273/2025/NĐ-CP ngày 16/10/2025 quy định về tổ chức và hoạt động thanh tra Công an nhân dân</em> (hiệu lực 20/10/2025).</p>
+<p>Chính phủ. (2025k). <em>Nghị định số 278/2025/NĐ-CP ngày 22/10/2025 quy định về kết nối, chia sẻ dữ liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị</em> (hiệu lực từ ngày ký).</p>
+<p>Chính phủ. (2025l). <em>Báo cáo số 1145/BC-CP ngày 3/12/2025 về việc tiếp thu, giải trình và chỉnh lý dự thảo Luật Trí tuệ nhân tạo</em> [gửi Ủy ban Thường vụ Quốc hội]. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1145-bc.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1145-bc.signed.pdf</a></p>
+<p>Chính phủ. (2025m). <em>Báo cáo tóm tắt số 1246/BC-CP ngày 10/12/2025 về việc tiếp thu, giải trình, chỉnh lý và hoàn thiện dự thảo Luật Trí tuệ nhân tạo</em> [gửi Quốc hội]. <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1246-bc.signed.pdf" class="uri">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/1246-bc.signed.pdf</a></p>
+<p>Chính phủ. (2025n). <em>Nghị định số 356/2025/NĐ-CP ngày 31/12/2025 quy định chi tiết một số điều và biện pháp thi hành Luật Bảo vệ dữ liệu cá nhân</em> (hiệu lực 1/1/2026; thay thế Nghị định số 13/2023/NĐ-CP).</p>
 <p>Chính phủ. (2026a). <em>Nghị quyết số 22/2026/NQ-CP ngày 29/4/2026 về cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính và cắt giảm, đơn giản hóa điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công an</em> (hiệu lực 29/4/2026 đến hết 1/3/2027). <a href="https://vanban.chinhphu.vn/?docid=217978&amp;pageid=27160" class="uri">https://vanban.chinhphu.vn/?docid=217978&amp;pageid=27160</a></p>
 <p>Chính phủ. (2026b). <em>Nghị định số 142/2026/NĐ-CP ngày 30/4/2026 quy định chi tiết một số điều và biện pháp thi hành Luật Trí tuệ nhân tạo</em> (hiệu lực 1/5/2026).</p>
 <p>Chính phủ. (2026c). <em>Nghị quyết số 66.18/2026/NQ-CP ngày 18/5/2026 về phân quyền, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh</em> (ngưỡng thông báo tập trung kinh tế mới áp dụng từ 1/7/2026 đến 28/2/2027). <a href="https://vanban.chinhphu.vn/?docid=218181&amp;pageid=27160" class="uri">https://vanban.chinhphu.vn/?docid=218181&amp;pageid=27160</a></p>
@@ -857,7 +869,6 @@ ul.task-list li input[type="checkbox"] {
 <p>MediaNama. (2026, 24 tháng 10). PhonePe &amp; Google Pay’s combined UPI app share fell to 77.8% in Sept 2026. <em>MediaNama</em>. <a href="https://www.medianama.com/2026/10/223-phonepe-google-pay-upi-share-sept-2026/" class="uri">https://www.medianama.com/2026/10/223-phonepe-google-pay-upi-share-sept-2026/</a></p>
 <p>Nhân Dân. (2023, 5 tháng 10). Bộ Thông tin và Truyền thông công bố kết luận kiểm tra TikTok Việt Nam. <em>Nhân Dân điện tử</em>. <a href="https://nhandan.vn/bo-thong-tin-va-truyen-thong-cong-bo-ket-luan-kiem-tra-tiktok-viet-nam-post776047.html" class="uri">https://nhandan.vn/bo-thong-tin-va-truyen-thong-cong-bo-ket-luan-kiem-tra-tiktok-viet-nam-post776047.html</a></p>
 <p>Nhân Dân. (2026, 7 tháng 6). Mở rộng hệ sinh thái tiện ích số trên VNeID. <em>Nhân Dân điện tử</em>. <a href="https://nhandan.vn/mo-rong-he-sinh-thai-tien-ich-so-tren-vneid-post967527.html" class="uri">https://nhandan.vn/mo-rong-he-sinh-thai-tien-ich-so-tren-vneid-post967527.html</a></p>
-<p>Niyonzima, O. (2018, 23 tháng 1). Rwanda adopts drone performance instrument. <em>KT Press</em>. <a href="https://www.ktpress.rw/2018/01/rwanda-adopts-drone-performance-instrument/" class="uri">https://www.ktpress.rw/2018/01/rwanda-adopts-drone-performance-instrument/</a></p>
 <p>Pháp Luật TP. Hồ Chí Minh. (2023, 7 tháng 12). TikTok đã thực hiện 4 trong 9 nội dung mà Bộ TT&amp;TT yêu cầu. <em>Pháp Luật TP. Hồ Chí Minh</em>. <a href="https://tuoitre.vn/plo/tiktok-da-thuc-hien-4-trong-9-noi-dung-ma-bo-tttt-yeu-cau-post765607.html" class="uri">https://tuoitre.vn/plo/tiktok-da-thuc-hien-4-trong-9-noi-dung-ma-bo-tttt-yeu-cau-post765607.html</a></p>
 <p>Sài Gòn Giải Phóng. (2023, 15 tháng 3). Tuyên án nhóm mua bán trái phép dữ liệu cá nhân. <em>Sài Gòn Giải Phóng Online</em>. <a href="https://www.sggp.org.vn/tuyen-an-nhom-mua-ban-trai-phep-du-lieu-ca-nhan-post682118.html" class="uri">https://www.sggp.org.vn/tuyen-an-nhom-mua-ban-trai-phep-du-lieu-ca-nhan-post682118.html</a></p>
 <p>Sài Gòn Giải Phóng. (2025, 18 tháng 8). Chính thức vận hành hệ thống cơ sở dữ liệu Trung tâm Dữ liệu quốc gia. <em>Sài Gòn Giải Phóng Online</em>. <a href="https://www.sggp.org.vn/chinh-thuc-van-hanh-he-thong-co-so-du-lieu-trung-tam-du-lieu-quoc-gia-post808994.html" class="uri">https://www.sggp.org.vn/chinh-thuc-van-hanh-he-thong-co-so-du-lieu-trung-tam-du-lieu-quoc-gia-post808994.html</a></p>
@@ -882,7 +893,6 @@ ul.task-list li input[type="checkbox"] {
 <p>VnExpress. (2026, 7 tháng 2). Mordor Intelligence: Xanh SM vượt 50% thị phần gọi xe công nghệ. <em>VnExpress</em>. <a href="https://vnexpress.net/mordor-intelligence-xanh-sm-vuot-50-thi-phan-goi-xe-cong-nghe-5015512.html" class="uri">https://vnexpress.net/mordor-intelligence-xanh-sm-vuot-50-thi-phan-goi-xe-cong-nghe-5015512.html</a></p>
 <p>VnExpress International. (2019, 25 tháng 6). Why Vietnam bucked the trend on Grab-Uber deal. <em>VnExpress International</em>. <a href="https://e.vnexpress.net/news/business/companies/why-vietnam-bucked-the-trend-on-grab-uber-deal-3942842.html" class="uri">https://e.vnexpress.net/news/business/companies/why-vietnam-bucked-the-trend-on-grab-uber-deal-3942842.html</a></p>
 <p>VOV. (2026, 30 tháng 9). Ngành công nghệ số tăng trưởng 36%, 4,86 tỷ giao dịch dữ liệu quốc gia. <em>VOV.VN</em>. <a href="https://vov.vn/xa-hoi/nganh-cong-nghe-so-tang-truong-36-486-ty-giao-dich-du-lieu-quoc-gia-post1337222.vov" class="uri">https://vov.vn/xa-hoi/nganh-cong-nghe-so-tang-truong-36-486-ty-giao-dich-du-lieu-quoc-gia-post1337222.vov</a></p>
-<p>Whittaker, S. (2018, 24 tháng 1). Zipline spearheads drone performance regulations in Rwanda. <em>Drone Below</em>. <a href="https://dronebelow.com/2018/01/24/zipline-spearheads-drone-performance-regulations-rwanda/" class="uri">https://dronebelow.com/2018/01/24/zipline-spearheads-drone-performance-regulations-rwanda/</a></p>
 
 
 </section>
@@ -892,15 +902,50 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -979,7 +1024,8 @@ ul.task-list li input[type="checkbox"] {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -988,8 +1034,69 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1003,6 +1110,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1165,44 +1273,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1300,6 +1418,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
